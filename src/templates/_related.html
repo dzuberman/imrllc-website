@@ -1,0 +1,4 @@
+{% if page.get('related') %}<section class="section alt related"><div class="wrap">
+<p class="label">{{ t.related }}</p>
+<div class="grid3">{% for r in page.get('related') %}{% set p = page_for(r, lang) %}<a class="card link" href="{{ link(r, lang) }}"><p class="card-k">{{ p.get('kicker') or p.get('eyebrow') or '' }}</p><h3>{{ p.get('short') or p.get('title') }}</h3><p>{{ p.get('summary') or p.get('description') }}</p></a>{% endfor %}</div>
+</div></section>{% endif %}

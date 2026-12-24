@@ -1,0 +1,220 @@
+# Interface texts, zh. Same keys as en.yaml.
+skip: 跳到正文
+menu: 菜单
+language: 语言
+home: 首页
+breadcrumb: 导航路径
+send_photos: 发送照片
+on_page: 本页内容
+at_a_glance: 概览
+related: 相关页面
+route: 路线
+faq_title: 常见问题
+nav:
+  polymers: 聚合物
+  fibers: 纤维
+  recycling: 回收
+  compounding: 改性造粒
+  products: 产品
+  library: 资料库
+  about: 关于我们
+fibers:
+  carbon: 碳纤维
+  aramid: 对位芳纶 · Kevlar®
+  pbo: PBO · Zylon®
+  preox: 预氧丝 · 氧化 PAN
+  other: 其他技术纤维
+explorer:
+  filter: 按类别筛选
+  all: 全部
+  grades: 常见牌号与形态
+  open: 数据、废料形态与回收
+  quote: 询价
+  cats:
+    aromatics: 芳香族
+    fluoropolymers: 氟聚合物
+    polyamides: 聚酰胺
+    polyketones: 脂肪族聚酮
+    polyesters: 聚酯
+    elastomers: 氟橡胶
+deal:
+  buy: 我们收购
+  supply: 我们供应
+  route: 回收方式
+  lot: 常规最小批量：
+data:
+  label: 数据
+  title: 附来源的参考值
+  note: 数据为生产商资料中的典型值，用于识别材料，不作为再生料的规格；再生料随附本批次检测结果。
+  more: 各类材料对照：<a href="/zh/materials-data/">材料数据</a>。材料不明？请使用<a href="/tools/" hreflang="en">识别工具（英文）</a>。
+  see_sources: 数值与来源
+  caption: 聚合物参考值
+  caption_fibers: 纤维参考值
+  polymer: 聚合物
+  fiber: 纤维
+  grade: 参考牌号
+  density: 密度
+  other: 其他数值
+  source: 来源
+  strength: 拉伸强度
+  modulus: 拉伸模量
+  elongation: 断裂伸长率
+  heat: 耐热与阻燃
+  fams:
+    paek: PAEK 家族
+    imidized: 聚酰亚胺 · PEI · PAI · PBI
+    sulfones: 砜类聚合物
+    others: PPS 与 LCP
+    polyamides: 特种聚酰胺
+    polyketone: 脂肪族聚酮
+    polyesters: 特种聚酯
+    fluoro: 氟聚合物
+thermal:
+  label: 温度图
+  title: 各聚合物的软化与熔融温度
+  intro: 这是我们收料时的第一项检查。DSC 曲线同时显示两个温度时，通常即可判定聚合物。点击任一行可进入对应页面。
+  tg: 玻璃化转变温度（Tg）
+  tm: 熔点（Tm）
+  alt: 高性能聚合物玻璃化转变温度与熔点图。相同数值见材料数据表。
+cta:
+  title: 有废料要处理，或需要材料？
+  text: 请发送照片和简短说明，我们在 24 小时内回复。
+contact:
+  label: 联系
+  title: 发送照片，24 小时内回复。
+  text: 几张手机照片加一行文字即可。知道原牌号更好，不知道也可以由我们判定。
+  email: 电子邮件
+  phone: 电话
+  whatsapp: 通过 WhatsApp 发送照片
+  response: 回复
+  response_val: 24 小时内
+  plants: 美国工厂
+  shots_title: 便于报价的四张照片
+  shots:
+  - 整批货物，便于估算数量
+  - 近景，旁边放硬币或直尺
+  - 标签、桶牌或牌号标记
+  - 非聚合物部分（金属、泡沫、其他塑料）
+  places:
+    hq: 总部与技术纤维中心
+    sumter: 工厂
+    charleston: 办公室与邮寄地址
+form:
+  topic: 我想
+  topics:
+    sell: 出售废料
+    buy: 购买材料
+    compound: 定制改性料
+    other: 其他事项
+  add_photos: 添加材料照片
+  files_hint: 最多 8 张照片或 PDF，大图发送前会自动压缩。
+  take_photo: 拍照
+  choose_files: 选择文件
+  material: 材料或牌号
+  material_hint: PEEK 450G 切屑、Torlon 4301、不明材料……
+  quantity: 数量
+  quantity_hint: 现有 300 公斤，每月 100 公斤
+  name: 姓名
+  email: 电子邮件
+  company: 公司
+  location: 材料所在地
+  location_hint: 城市、国家
+  message: 其他说明
+  message_hint: 形态、状况、接触过的物质、时间安排
+  submit: 发送
+  privacy: 您的信息仅用于回复。<a href="/privacy/" hreflang="en">隐私说明（英文）</a>
+  sending: 正在发送……
+  remove: 移除
+  copied: 已复制。
+  subject: IRM 询价
+  err_required: 请填写姓名和电子邮件，以便我们回复。
+  err_email: 请检查电子邮件地址。
+  err_files: 最多 8 个文件，总计 20 MB。其余请通过邮件发送。
+  ok_title: 已收到
+  ok: 谢谢。您的信息和照片已送达，我们将在 24 小时内回复。
+  mail_title: 还差一步
+  mail_text: 表单未能送达。邮件内容已准备好，请在邮件中附上照片后发送。
+  mail_button: 打开邮件
+  mail_share: 连同照片分享
+  mail_copy: 复制文字
+footer:
+  about: 高性能聚合物与技术纤维的收购、回收与改性企业。从废料到规格品。
+  tools: 工具
+  data: 材料数据
+  calc: 识别废料 · 计算器
+  services: 服务
+  company: 公司
+  links:
+    sell: 出售废料
+    recycling: 回收路线
+    compounding: 改性造粒
+    products: 成品
+    byproducts: 生产商副产品
+    trading: 材料贸易
+    about: 关于 IRM
+    network: 全球网络
+    library: 资料库
+    faq: 常见问题
+    contact: 联系
+    privacy: 隐私
+  tm: 所有品牌名称和商标归各自所有者所有。IRM LLC 与 GCMG S.L. 与本网站提及的供应商无隶属关系，未获其认可，也非其授权经销商；商品名仅用于识别材料。
+  rights: 版权所有。
+  group: GCMG 集团成员，Global Consulting & Manufacturing Group
+# Polymer explorer words and photo captions; anything missing here is shown in English.
+terms:
+  Density: 密度
+  Density GF33: 密度 GF33
+  Morphology: 形态
+  Amorphous: 非晶
+  Oxygen index: 氧指数
+  Tensile strength: 拉伸强度
+  Tensile modulus: 拉伸模量
+  Compressive strength: 压缩强度
+  Key variable: 关键变量
+  T/I ratio: T/I 比
+  Does not melt: 不熔融
+  Long-term use: 长期使用
+  Service: 使用温度
+  Processing: 加工
+  Structure: 结构
+  Crosslinked: 交联
+  Cryogenic grinding: 低温研磨
+  Route: 路线
+  Melt: 熔融
+  Flammability: 燃烧性
+  Inherently FR: 本质阻燃
+  Fluorine Viton™ A: Viton™ A 氟含量
+  Fluorine Viton™ F: Viton™ F 氟含量
+  to: 至
+  easy flow: 易流动
+  standard: 标准
+  high viscosity: 高粘度
+  low flow: 低流动
+  high flow: 高流动
+  medium: 中等
+  unfilled: 未填充
+  graphite + PTFE: 石墨 + PTFE
+  aircraft and 3D printing: 航空与 3D 打印
+  carbon filled: 碳纤填充
+  glass filled: 玻纤填充
+  lubricated: 润滑级
+  stock shapes: 型材
+  sintered: 烧结
+  15% graphite: 15% 石墨
+  40% graphite: 40% 石墨
+  Bearing grades: 轴承级
+  Carbon-fiber grades: 碳纤维牌号
+  Glass-, carbon-, bronze-filled: 玻纤、碳纤、青铜填充
+  Micropowder: 微粉
+  Molding powders: 模压粉
+  Skived film and sheet: 车削膜与板
+  Rods: 棒材
+  Fire blankets: 防火毯
+  Yarn: 纱线
+  Carbon: 碳纤维
+photos:
+  aramid-creel: 对位芳纶纱架与上浆槽
+  cf-bobbins: 到货状态的碳纤维纱筒
+  hybrid-jar: 碳纤维与对位芳纶混合束，已上浆切断
+  cf-chopped: 精密短切碳纤维
+  aramid-oversized: 二次上浆的对位芳纶粒

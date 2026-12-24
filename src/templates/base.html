@@ -1,0 +1,51 @@
+{% import '_macros.html' as m with context %}
+{% set seo = page.get('seo_title') or (page.get('title') ~ ' | IRM') %}
+{% set desc = page.get('description', '') %}
+{% set home = link('/', lang) %}
+<!DOCTYPE html>
+<html lang="{{ lang_meta[lang].hreflang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ seo }}</title>
+{% if desc %}<meta name="description" content="{{ desc }}">{% endif %}
+{% if page.get('noindex') %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="{{ site.base_url }}{{ page.url }}">{% endif %}
+{% if alternates|length > 1 %}{% for h, u in alternates %}<link rel="alternate" hreflang="{{ h }}" href="{{ site.base_url }}{{ u }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ site.base_url }}{{ link(page.key) }}">{% endif %}
+<meta name="theme-color" content="#080808">
+<meta property="og:type" content="{{ 'article' if page.get('template') == 'article' else 'website' }}">
+<meta property="og:site_name" content="IRM — International Resources Manufacturing LLC">
+<meta property="og:title" content="{{ seo }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ site.base_url }}{{ page.url }}">
+{% if page.get('photo') %}<meta property="og:image" content="{{ site.base_url }}/assets/img/photos/{{ photos[page.get('photo')].jpg }}"><meta property="og:image:alt" content="{{ photos[page.get('photo')].alt }}">{% else %}<meta property="og:image" content="{{ site.base_url }}/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{% endif %}
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/orbitron-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ asset('css/site.css') }}">
+{% include '_schema.html' %}
+{% block schema %}{% endblock %}
+</head>
+<body class="lang-{{ lang }}">
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="nav" id="nav"><div class="wrap nav-in">
+<a class="brand" href="{{ home }}"><img src="/assets/img/irm-cube-96.webp" width="44" height="44" alt=""><span>IRM LLC<small>International Resources Manufacturing</small></span></a>
+<nav class="nav-links" id="menu" aria-label="{{ t.menu }}">
+{% for n in site.nav %}<a href="{{ link(n.url, lang) }}"{% if page.key.startswith(n.url) %} aria-current="{{ 'page' if page.key == n.url else 'true' }}"{% endif %}{% if is_en(n.url, lang) %} hreflang="en"{% endif %}>{{ t.nav[n.t] }}</a>{% endfor %}
+<div class="langs-m">{% for l in site.languages %}<a href="{{ link(page.key, l.code) if page.key in by_key and l.code in by_key[page.key] else link('/', l.code) }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{{ ' aria-current="true"' if l.code == lang }}>{{ l.name }}</a>{% endfor %}</div>
+</nav>
+<a class="btn btn-line nav-cta" href="{{ link('/contact/', lang) }}#inquiry">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a>
+<details class="langs"><summary aria-label="{{ t.language }}">{{ lang_meta[lang].label }}</summary><div>{% for l in site.languages %}<a href="{{ link(page.key, l.code) if page.key in by_key and l.code in by_key[page.key] else link('/', l.code) }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{{ ' aria-current="true"' if l.code == lang }}>{{ l.name }}</a>{% endfor %}</div></details>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="{{ t.menu }}"><i></i><i></i><i></i></button>
+</div></header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+{% include '_footer.html' %}
+<div class="bar"><a class="btn btn-primary" href="{{ '#inquiry' if page.get('template') in ['contact', 'sell', 'home', 'material'] else link('/contact/', lang) ~ '#inquiry' }}">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a><a class="btn btn-ghost" href="mailto:{{ site.email }}">{{ m.icon('mail') }}<span>{{ t.contact.email }}</span></a>{% if site.phone %}<a class="btn btn-ghost" href="{{ site.phone_href }}">{{ m.icon('phone') }}</a>{% endif %}</div>
+<script src="{{ asset('js/site.js') }}" defer></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block main %}
+{% include '_pagehead.html' %}
+{% for r in network.regions %}<section class="section tight{{ ' alt' if loop.index is odd }}" id="{{ r.id }}"><div class="wrap">{{ m.head(r.tagline, r.name) }}
+<div class="{{ 'grid3' if r.sites|length != 2 else 'grid2' }}">{% for s in r.sites %}<div class="card"><p class="card-k">{{ s.type }}</p><h3>{{ s.name }}</h3><p class="mono-s">{{ s.loc|md }}</p><p>{{ s.text|md }}</p>{% if s.tags is defined %}<ul class="tags">{% for g in s.tags %}<li>{{ g }}</li>{% endfor %}</ul>{% endif %}{% if s.url is defined %}<a class="go" href="{{ link(s.url) }}">More about this plant{{ m.icon('arrow') }}</a>{% endif %}</div>{% endfor %}</div></div></section>{% endfor %}
+{% include '_cta.html' %}
+{% endblock %}

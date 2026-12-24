@@ -1,0 +1,220 @@
+# Interface texts, fr. Same keys as en.yaml.
+skip: Aller au contenu
+menu: Menu
+language: Langue
+home: Accueil
+breadcrumb: Fil d’Ariane
+send_photos: Envoyer des photos
+on_page: Sur cette page
+at_a_glance: En bref
+related: Pages associées
+route: Voie
+faq_title: Questions fréquentes
+nav:
+  polymers: Polymères
+  fibers: Fibres
+  recycling: Recyclage
+  compounding: Compounds
+  products: Produits
+  library: Bibliothèque
+  about: À propos
+fibers:
+  carbon: Fibre de carbone
+  aramid: Para-aramide · Kevlar®
+  pbo: PBO · Zylon®
+  preox: Preox · PAN oxydé
+  other: Autres fibres techniques
+explorer:
+  filter: Filtrer par famille
+  all: Tous
+  grades: Grades et formes courants
+  open: Données, formes de déchets et recyclage
+  quote: Demander un prix
+  cats:
+    aromatics: Aromatiques
+    fluoropolymers: Polymères fluorés
+    polyamides: Polyamides
+    polyketones: Polycétones aliphatiques
+    polyesters: Polyesters
+    elastomers: Élastomères fluorés
+deal:
+  buy: Nous achetons
+  supply: Nous fournissons
+  route: Mode de recyclage
+  lot: 'Lot minimum habituel :'
+data:
+  label: Données
+  title: Valeurs de référence avec leurs sources
+  note: Valeurs typiques tirées des fiches techniques des producteurs. Elles servent à identifier une matière et ne sont pas une spécification pour les lots recyclés, livrés avec leurs propres résultats d’essai.
+  more: 'Toutes les familles côte à côte : <a href="/fr/materials-data/">données matériaux</a>. Matière inconnue ? Essayez l’<a href="/tools/" hreflang="en">outil d’identification (en anglais)</a>.'
+  see_sources: Valeurs et sources
+  caption: Valeurs de référence des polymères
+  caption_fibers: Valeurs de référence des fibres
+  polymer: Polymère
+  fiber: Fibre
+  grade: Grade de référence
+  density: Densité
+  other: Autres valeurs
+  source: Source
+  strength: Résistance en traction
+  modulus: Module en traction
+  elongation: Allongement
+  heat: Chaleur et flamme
+  fams:
+    paek: Famille PAEK
+    imidized: Polyimides · PEI · PAI · PBI
+    sulfones: Polymères sulfonés
+    others: PPS et LCP
+    polyamides: Polyamides de spécialité
+    polyketone: Polycétone aliphatique
+    polyesters: Polyesters de spécialité
+    fluoro: Polymères fluorés
+thermal:
+  label: Carte thermique
+  title: Où chaque polymère ramollit et fond
+  intro: C’est notre premier contrôle à la réception. Une courbe DSC qui montre les deux points suffit souvent à nommer le polymère. Chaque ligne mène à sa page.
+  tg: Transition vitreuse (Tg)
+  tm: Point de fusion (Tm)
+  alt: Graphique des températures de transition vitreuse et de fusion des polymères haute performance. Les mêmes valeurs figurent dans les données matériaux.
+cta:
+  title: Des déchets à vendre, une matière à trouver ?
+  text: Envoyez des photos et une courte description. Nous répondons sous 24 heures.
+contact:
+  label: Contact
+  title: Envoyez des photos. Réponse sous 24 heures.
+  text: Quelques photos prises au téléphone et une ligne de texte suffisent pour commencer. Le nom du grade aide, mais nous pouvons aussi le retrouver.
+  email: E-mail
+  phone: Téléphone
+  whatsapp: Envoyer des photos par WhatsApp
+  response: Réponse
+  response_val: Sous 24 heures
+  plants: Sites aux États-Unis
+  shots_title: Quatre photos pour un prix
+  shots:
+  - Le lot entier, pour voir la quantité
+  - Un gros plan avec une pièce de monnaie ou une règle
+  - L’étiquette, la fiche du fût ou le marquage
+  - Tout ce qui n’est pas le polymère (métal, mousse, autres plastiques)
+  places:
+    hq: Siège et centre de fibres techniques
+    sumter: Usine
+    charleston: Bureau et courrier
+form:
+  topic: Je souhaite
+  topics:
+    sell: Vendre des déchets
+    buy: Acheter une matière
+    compound: Faire développer un compound
+    other: Autre chose
+  add_photos: Ajoutez des photos de votre matière
+  files_hint: Jusqu’à 8 photos ou PDF. Les grandes images sont réduites avant l’envoi.
+  take_photo: Prendre une photo
+  choose_files: Choisir des fichiers
+  material: Matière ou grade
+  material_hint: Copeaux de PEEK 450G, Torlon 4301, inconnu …
+  quantity: Quantité
+  quantity_hint: 300 kg maintenant, 100 kg par mois
+  name: Nom
+  email: E-mail
+  company: Société
+  location: Lieu de la matière
+  location_hint: Ville et pays
+  message: Autres informations
+  message_hint: Forme, état, contact avec d’autres produits, délai
+  submit: Envoyer
+  privacy: Vos données servent uniquement à vous répondre. <a href="/privacy/" hreflang="en">Confidentialité (en anglais)</a>
+  sending: Envoi …
+  remove: Supprimer
+  copied: Copié.
+  subject: Demande à IRM
+  err_required: Merci d’indiquer votre nom et votre e-mail pour que nous puissions répondre.
+  err_email: Merci de vérifier l’adresse e-mail.
+  err_files: 8 fichiers et 20 Mo au maximum. Envoyez le reste par e-mail.
+  ok_title: Bien reçu
+  ok: Merci. Votre message et vos photos nous sont parvenus ; nous répondons sous 24 heures.
+  mail_title: Encore une étape
+  mail_text: Le formulaire n’a pas pu transmettre votre message. Votre texte est prêt dans un e-mail ; joignez-y vos photos et envoyez-le.
+  mail_button: Ouvrir l’e-mail
+  mail_share: Partager avec les photos
+  mail_copy: Copier le texte
+footer:
+  about: Acheteur, recycleur et compoundeur de polymères haute performance et de fibres techniques. Du déchet à la spécification.
+  tools: Outils
+  data: Données matériaux
+  calc: Identifier un déchet · calculateur
+  services: Services
+  company: Société
+  links:
+    sell: Vendre des déchets
+    recycling: Voies de recyclage
+    compounding: Compounds
+    products: Produits finis
+    byproducts: Sous-produits de producteurs
+    trading: Négoce de matières
+    about: À propos d’IRM
+    network: Réseau mondial
+    library: Bibliothèque
+    faq: FAQ
+    contact: Contact
+    privacy: Confidentialité
+  tm: Toutes les marques appartiennent à leurs propriétaires respectifs. IRM LLC et GCMG S.L. ne sont ni affiliées aux fournisseurs cités sur ce site, ni recommandées par eux, ni leurs distributeurs agréés ; les noms commerciaux servent uniquement à identifier les matières.
+  rights: Tous droits réservés.
+  group: Membre du groupe GCMG, Global Consulting & Manufacturing Group
+# Polymer explorer words and photo captions; anything missing here is shown in English.
+terms:
+  Density: Densité
+  Density GF33: Densité GF33
+  Morphology: Morphologie
+  Amorphous: Amorphe
+  Oxygen index: Indice d’oxygène
+  Tensile strength: Résistance à la traction
+  Tensile modulus: Module en traction
+  Compressive strength: Résistance à la compression
+  Key variable: Variable clé
+  T/I ratio: Rapport T/I
+  Does not melt: Ne fond pas
+  Long-term use: Usage prolongé
+  Service: Service
+  Processing: Mise en œuvre
+  Structure: Structure
+  Crosslinked: Réticulé
+  Cryogenic grinding: Broyage cryogénique
+  Route: Voie
+  Melt: Fusion
+  Flammability: Tenue au feu
+  Inherently FR: Ignifuge par nature
+  Fluorine Viton™ A: Fluor Viton™ A
+  Fluorine Viton™ F: Fluor Viton™ F
+  to: jusqu’à
+  easy flow: fluide
+  standard: standard
+  high viscosity: haute viscosité
+  low flow: faible fluidité
+  high flow: haute fluidité
+  medium: moyen
+  unfilled: non chargé
+  graphite + PTFE: graphite + PTFE
+  aircraft and 3D printing: aéronautique et impression 3D
+  carbon filled: chargé carbone
+  glass filled: chargé verre
+  lubricated: lubrifié
+  stock shapes: semi-produits
+  sintered: fritté
+  15% graphite: 15 % graphite
+  40% graphite: 40 % graphite
+  Bearing grades: Grades paliers
+  Carbon-fiber grades: Grades fibre de carbone
+  Glass-, carbon-, bronze-filled: Chargé verre, carbone, bronze
+  Micropowder: Micropoudre
+  Molding powders: Poudres à mouler
+  Skived film and sheet: Film et feuille déroulés
+  Rods: Barres
+  Fire blankets: Couvertures anti-feu
+  Yarn: Fil
+  Carbon: Carbone
+photos:
+  aramid-creel: Cantre de para-aramide avant le bain d’ensimage
+  cf-bobbins: Bobines de fibre de carbone à la réception
+  hybrid-jar: Faisceaux hybrides carbone / para-aramide, ré-ensimés et coupés
+  cf-chopped: Fibre de carbone coupée avec précision
+  aramid-oversized: Pastilles de para-aramide ré-ensimées

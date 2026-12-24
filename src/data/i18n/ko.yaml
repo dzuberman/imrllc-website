@@ -1,0 +1,220 @@
+# Interface texts, ko. Same keys as en.yaml.
+skip: 본문으로 이동
+menu: 메뉴
+language: 언어
+home: 홈
+breadcrumb: 이동 경로
+send_photos: 사진 보내기
+on_page: 이 페이지의 내용
+at_a_glance: 한눈에 보기
+related: 관련 페이지
+route: 경로
+faq_title: 자주 묻는 질문
+nav:
+  polymers: 폴리머
+  fibers: 섬유
+  recycling: 재활용
+  compounding: 컴파운딩
+  products: 제품
+  library: 자료실
+  about: 회사 소개
+fibers:
+  carbon: 탄소섬유
+  aramid: 파라 아라미드 · Kevlar®
+  pbo: PBO · Zylon®
+  preox: 프리옥스 · 산화 PAN
+  other: 기타 기술 섬유
+explorer:
+  filter: 계열별 보기
+  all: 전체
+  grades: 대표 그레이드와 형태
+  open: 데이터, 스크랩 형태, 재활용
+  quote: 이 소재 문의하기
+  cats:
+    aromatics: 방향족
+    fluoropolymers: 불소수지
+    polyamides: 폴리아미드
+    polyketones: 지방족 폴리케톤
+    polyesters: 폴리에스터
+    elastomers: 불소고무
+deal:
+  buy: 매입 품목
+  supply: 공급 품목
+  route: 재활용 방법
+  lot: '일반 최소 물량:'
+data:
+  label: 데이터
+  title: 출처가 있는 참고값
+  note: 제조사 자료의 대표값입니다. 소재 식별을 위한 값이며 재생 소재의 규격이 아닙니다. 재생 소재에는 로트별 시험 결과를 첨부합니다.
+  more: 전체 소재 비교는 <a href="/ko/materials-data/">소재 데이터</a>에서 볼 수 있습니다. 소재를 모르시면 <a href="/tools/" hreflang="en">식별 도구(영어)</a>를 이용하세요.
+  see_sources: 수치와 출처
+  caption: 폴리머 참고값
+  caption_fibers: 섬유 참고값
+  polymer: 폴리머
+  fiber: 섬유
+  grade: 기준 그레이드
+  density: 밀도
+  other: 기타 값
+  source: 출처
+  strength: 인장강도
+  modulus: 인장탄성률
+  elongation: 신율
+  heat: 내열·난연
+  fams:
+    paek: PAEK 계열
+    imidized: 폴리이미드 · PEI · PAI · PBI
+    sulfones: 설폰계 폴리머
+    others: PPS 및 LCP
+    polyamides: 특수 폴리아미드
+    polyketone: 지방족 폴리케톤
+    polyesters: 특수 폴리에스터
+    fluoro: 불소수지
+thermal:
+  label: 온도 지도
+  title: 폴리머별 연화 온도와 융점
+  intro: 입고 시 가장 먼저 확인하는 항목입니다. DSC 곡선에 두 온도가 모두 나타나면 대부분 폴리머를 알 수 있습니다. 각 행을 누르면 해당 페이지로 이동합니다.
+  tg: 유리전이온도(Tg)
+  tm: 융점(Tm)
+  alt: 고성능 폴리머의 유리전이온도와 융점 그래프. 같은 값이 소재 데이터 표에 있습니다.
+cta:
+  title: 스크랩 판매 또는 소재 구매를 원하시나요?
+  text: 사진과 간단한 설명을 보내 주세요. 24시간 이내에 답변드립니다.
+contact:
+  label: 문의
+  title: 사진을 보내 주세요. 24시간 이내에 답변드립니다.
+  text: 휴대폰 사진 몇 장과 한 줄 설명이면 충분합니다. 원래 그레이드명을 알면 도움이 되지만, 몰라도 저희가 확인할 수 있습니다.
+  email: 이메일
+  phone: 전화
+  whatsapp: WhatsApp으로 사진 보내기
+  response: 답변
+  response_val: 24시간 이내
+  plants: 미국 사업장
+  shots_title: 견적에 필요한 사진 네 장
+  shots:
+  - 전체 물량이 보이는 사진
+  - 동전이나 자를 놓고 찍은 근접 사진
+  - 라벨, 드럼 표시 또는 그레이드 표기
+  - 폴리머가 아닌 것(금속, 폼, 다른 플라스틱)
+  places:
+    hq: 본사 및 기술 섬유 센터
+    sumter: 공장
+    charleston: 사무실 및 우편
+form:
+  topic: 문의 내용
+  topics:
+    sell: 스크랩 판매
+    buy: 소재 구매
+    compound: 컴파운드 개발 의뢰
+    other: 기타
+  add_photos: 소재 사진 추가
+  files_hint: 사진 또는 PDF 최대 8개. 큰 이미지는 전송 전에 축소됩니다.
+  take_photo: 사진 찍기
+  choose_files: 파일 선택
+  material: 소재 또는 그레이드
+  material_hint: PEEK 450G 절삭칩, Torlon 4301, 모름 등
+  quantity: 수량
+  quantity_hint: 현재 300 kg, 매월 100 kg
+  name: 이름
+  email: 이메일
+  company: 회사
+  location: 소재 위치
+  location_hint: 도시, 국가
+  message: 추가 설명
+  message_hint: 형태, 상태, 접촉 물질, 일정
+  submit: 보내기
+  privacy: 입력하신 정보는 답변에만 사용합니다. <a href="/privacy/" hreflang="en">개인정보 안내(영어)</a>
+  sending: 보내는 중…
+  remove: 삭제
+  copied: 복사했습니다.
+  subject: IRM 문의
+  err_required: 답변을 드릴 수 있도록 이름과 이메일을 입력해 주세요.
+  err_email: 이메일 주소를 확인해 주세요.
+  err_files: 최대 8개 파일, 총 20 MB까지 가능합니다. 나머지는 이메일로 보내 주세요.
+  ok_title: 접수되었습니다
+  ok: 감사합니다. 메시지와 사진을 받았으며 24시간 이내에 답변드리겠습니다.
+  mail_title: 한 단계 남았습니다
+  mail_text: 양식으로 전송하지 못했습니다. 내용이 이메일에 준비되어 있으니 사진을 첨부해 보내 주세요.
+  mail_button: 이메일 열기
+  mail_share: 사진과 함께 공유
+  mail_copy: 내용 복사
+footer:
+  about: 고성능 폴리머와 기술 섬유의 매입, 재활용, 컴파운딩 전문 기업. 스크랩에서 규격품까지.
+  tools: 도구
+  data: 소재 데이터
+  calc: 스크랩 식별 · 계산기
+  services: 서비스
+  company: 회사
+  links:
+    sell: 스크랩 판매
+    recycling: 재활용 경로
+    compounding: 컴파운딩
+    products: 완제품
+    byproducts: 제조사 부산물
+    trading: 소재 트레이딩
+    about: IRM 소개
+    network: 글로벌 네트워크
+    library: 자료실
+    faq: 자주 묻는 질문
+    contact: 문의
+    privacy: 개인정보
+  tm: 모든 상표는 각 소유자의 자산입니다. IRM LLC와 GCMG S.L.은 이 사이트에 언급된 공급사와 제휴 관계가 아니며, 승인을 받거나 공인 대리점으로 지정된 바 없습니다. 상품명은 소재 식별용으로만 사용합니다.
+  rights: 모든 권리 보유.
+  group: GCMG 그룹(Global Consulting & Manufacturing Group) 소속
+# Polymer explorer words and photo captions; anything missing here is shown in English.
+terms:
+  Density: 밀도
+  Density GF33: 밀도 GF33
+  Morphology: 형태
+  Amorphous: 비정질
+  Oxygen index: 산소지수
+  Tensile strength: 인장강도
+  Tensile modulus: 인장탄성률
+  Compressive strength: 압축강도
+  Key variable: 핵심 변수
+  T/I ratio: T/I 비율
+  Does not melt: 녹지 않음
+  Long-term use: 장기 사용
+  Service: 사용 온도
+  Processing: 가공
+  Structure: 구조
+  Crosslinked: 가교
+  Cryogenic grinding: 극저온 분쇄
+  Route: 경로
+  Melt: 용융
+  Flammability: 연소성
+  Inherently FR: 본질적 난연
+  Fluorine Viton™ A: Viton™ A 불소 함량
+  Fluorine Viton™ F: Viton™ F 불소 함량
+  to: 최대
+  easy flow: 고유동
+  standard: 표준
+  high viscosity: 고점도
+  low flow: 저유동
+  high flow: 고유동
+  medium: 중간
+  unfilled: 무충전
+  graphite + PTFE: 흑연 + PTFE
+  aircraft and 3D printing: 항공 및 3D 프린팅
+  carbon filled: 탄소 충전
+  glass filled: 유리 충전
+  lubricated: 윤활
+  stock shapes: 소재
+  sintered: 소결
+  15% graphite: 흑연 15%
+  40% graphite: 흑연 40%
+  Bearing grades: 베어링 그레이드
+  Carbon-fiber grades: 탄소섬유 그레이드
+  Glass-, carbon-, bronze-filled: 유리·탄소·청동 충전
+  Micropowder: 미분말
+  Molding powders: 성형 분말
+  Skived film and sheet: 스카이브 필름·시트
+  Rods: 봉재
+  Fire blankets: 방화 담요
+  Yarn: 실
+  Carbon: 탄소섬유
+photos:
+  aramid-creel: 오버사이즈 욕조로 들어가는 파라 아라미드 크릴
+  cf-bobbins: 입고 상태의 탄소섬유 보빈
+  hybrid-jar: 탄소섬유·파라 아라미드 혼합 다발, 오버사이징 후 절단
+  cf-chopped: 정밀 절단 탄소섬유
+  aramid-oversized: 오버사이징한 파라 아라미드 펠릿

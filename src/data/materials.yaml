@@ -1,0 +1,134 @@
+# Reference data behind /materials-data/, the material pages and the identification tool.
+# RULE: every number was read in the cited producer or distributor document (checked October–December 2026).
+# Values are typical properties of the named reference grade, not specifications.
+# Do not add a number here without a source that states it. Leave a field empty instead of estimating.
+#
+# tg / tm / density are the texts shown; n: holds the numbers used by the identification tool
+# (tg, tm, d — one number or [low, high]). page: the material page this row links to.
+
+families:
+  - id: paek
+    cat: aromatics
+    name: PolyArylEtherKetones (PAEK)
+    intro: >-
+      Semi-crystalline aromatic polyketones. The melting point rises with ketone content
+      (PEEK → PEK → PEKEKK), while PEKK's terephthalic/isophthalic ratio and LMPAEK's
+      copolymer design lower it. The DSC melting point is the first check on PAEK scrap;
+      close melting points need spectroscopy to separate.
+    rows:
+      - {id: peek, polymer: PEEK, page: /polymers/peek/, grade: "VICTREX PEEK 450G", tg: "143 (onset) / 150 (midpoint)", tm: "343", density: "1.30", n: {tg: [143, 150], tm: 343, d: 1.30}, other: "HDT 152 °C (1.8 MPa); tensile modulus 4.0 GPa; melt viscosity 350 Pa·s at 400 °C", source: {title: "Victrex 450G datasheet", url: "https://www.victrex.com/en/downloads/datasheets/victrex-peek-450g"}}
+      - {id: peek-150g, polymer: "PEEK, easy flow", page: /polymers/peek/, grade: "VICTREX PEEK 150G", tg: "", tm: "343", density: "1.30", other: "Tensile strength 105 MPa; tensile modulus 4.1 GPa; melt viscosity 130 Pa·s at 400 °C", source: {title: "Victrex 150G datasheet", url: "https://www.victrex.com/en/downloads/datasheets/victrex-peek-150g"}}
+      - {id: peek-cf30, polymer: "PEEK, 30% carbon fiber", page: /polymers/peek/, grade: "VICTREX PEEK 450CA30", tg: "", tm: "", density: "1.40", other: "Tensile strength 265 MPa; tensile modulus 28 GPa; HDT 336 °C (1.8 MPa)", source: {title: "Victrex 450CA30 datasheet", url: "https://www.victrex.com/en/downloads/datasheets/victrex-peek-450ca30"}}
+      - {id: pekk-6000, polymer: "PEKK, 6000 series", page: /polymers/pekk-paek/, grade: "Kepstan 6002", tg: "158", tm: "Lowest of the Kepstan range", density: "1.27 (amorphous)", n: {tg: 158, d: 1.27}, other: "Pseudo-amorphous: amorphous or semi-crystalline depending on processing; slowest to crystallize", source: {title: "Arkema Kepstan 6002 TDS", url: "https://hpp.arkema.com/assets/arkema/TDS_KEPSTAN%C2%AE%206002_en_WW.pdf"}}
+      - {id: pekk-7000, polymer: "PEKK, 7000 series", page: /polymers/pekk-paek/, grade: "Kepstan 7001 / 7002 / 7003", tg: "162", tm: "325 (7001); 336 (7002, 7003)", density: "1.29", n: {tg: 162, tm: [325, 336], d: 1.29}, other: "Slower crystallization; used where that helps, for example in thermoforming", source: {title: "Arkema Kepstan 7000 series TDS", url: "https://hpp.arkema.com/assets/arkema/TDS%20ARKEMA%20KEPSTAN%20serie%207000.pdf"}}
+      - {id: pekk-8000, polymer: "PEKK, 8000 series", page: /polymers/pekk-paek/, grade: "Kepstan 8001 / 8002 / 8003", tg: "165", tm: "355 (8001); 360 (8002, 8003)", density: "1.29", n: {tg: 165, tm: [355, 360], d: 1.29}, other: "Fastest-crystallizing Kepstan series", source: {title: "Arkema Kepstan 8000 series TDS", url: "https://hpp.arkema.com/assets/arkema/TDS%20ARKEMA%20KEPSTAN%20serie%208000.pdf"}}
+      - {id: pek, polymer: PEK, page: /polymers/pekk-paek/, grade: "VICTREX HT G22", tg: "152 (onset) / 160 (midpoint)", tm: "373", density: "1.30", n: {tg: [152, 160], tm: 373, d: 1.30}, other: "HDT 163 °C (1.8 MPa)", source: {title: "Victrex HT G22 datasheet", url: "https://victrex.com/downloads/datasheets/victrex-ht-g22"}}
+      - {id: pekekk, polymer: PEKEKK, page: /polymers/pekk-paek/, grade: "VICTREX ST G45", tg: "162 (onset) / 169 (midpoint)", tm: "387", density: "1.30", n: {tg: [162, 169], tm: 387, d: 1.30}, other: "HDT 172 °C (1.8 MPa)", source: {title: "Victrex ST G45 datasheet", url: "https://victrex.com/downloads/datasheets/victrex-st-g45"}}
+      - {id: lmpaek, polymer: LMPAEK, page: /polymers/pekk-paek/, grade: "VICTREX LMPAEK 101 GRA", tg: "153 (midpoint)", tm: "305", density: "1.25", n: {tg: 153, tm: 305, d: 1.25}, other: "Low-melt copolymer of the PAEK family", source: {title: "Victrex LMPAEK 101 GRA datasheet", url: "https://www.victrex.com/en/downloads/datasheets/victrex-lmpaek-polymer-101-gra"}}
+      - {id: avaspire, polymer: PAEK, page: /polymers/pekk-paek/, grade: "AvaSpire AV-651", tg: "158", tm: "345", density: "1.29", n: {tg: 158, tm: 345, d: 1.29}, other: "HDT 190 °C (1.8 MPa, annealed)", source: {title: "AvaSpire AV-651 datasheet (Drake Plastics)", url: "https://drakeplastics.com/wp-content/uploads/2025/05/AvaSpire-AV-651.pdf"}}
+
+  - id: imidized
+    cat: aromatics
+    name: Imidized polymers
+    intro: >-
+      Polymers built on imide or related heterocyclic rings. PEI and TPI are melt-processable;
+      thermoset polyimide and PBI are not. PAI is melt-processable before post-cure and
+      effectively not after it, which decides its recycling route.
+    rows:
+      - {id: pei, polymer: PEI, page: /polymers/pei-ultem/, grade: "ULTEM 1000", tg: "217", tm: "Amorphous", density: "1.27", n: {tg: 217, d: 1.27, am: true}, other: "Tensile strength (yield) 110 MPa; tensile modulus 3.58 GPa; HDT 201 °C (1.82 MPa); UL 94 V-0 at ≥0.75 mm; oxygen index 47%", source: {title: "ULTEM 1000 technical datasheet", url: "https://Protolabs.com/media/1020056/ultem-resin_1000_americas_technical_data_sheet.pdf"}}
+      - {id: tpi, polymer: "TPI (thermoplastic polyimide)", page: /polymers/polyimide-vespel/, grade: "AURUM (Mitsui Chemicals)", tg: "250", tm: "388 (JCN3030 grade, DSC)", density: "", n: {tg: 250, tm: 388}, other: "Mitsui states the material is usable up to 240 °C", source: {title: "Mitsui Chemicals AURUM page", url: "https://eu.mitsuichemicals.com/service/product/aurum.htm"}}
+      - {id: pi, polymer: Thermoset polyimide, page: /polymers/polyimide-vespel/, grade: "Vespel SP-1", tg: "", tm: "Does not melt", density: "", other: "Tensile strength 86.2 MPa at 23 °C; long-term performance up to 260 °C. SP-1 unfilled; SP-21 15% graphite; SP-22 40% graphite; SP-211 15% graphite + 10% PTFE", source: {title: "Vespel SP datasheet (Curbell)", url: "https://www.curbellplastics.com/wp-content/uploads/2024/09/Curbell-Plastics-DuPont-Vespel-SP-Data-Sheet.pdf"}}
+      - {id: pai, polymer: PAI, page: /polymers/pai-torlon/, grade: "Torlon 4203 / 4203L (extruded shapes)", tg: "275", tm: "Amorphous", density: "1.41", n: {tg: 275, d: 1.41, am: true}, other: "Tensile strength 165 MPa; tensile modulus 4.1 GPa. 4203L unfilled; 5030 30% glass fiber; 7130 30% carbon fiber; 4301 12% graphite + 3% PTFE", source: {title: "Torlon 4203/4203L datasheet (Drake Plastics)", url: "https://cn.drakeplastics.com/wp-content/uploads/2025/07/Torlon-4203_4203L-PAI_5.13.25-Datasheet.pdf"}}
+      - {id: pbi, polymer: PBI, page: /polymers/pbi-celazole/, grade: "Celazole U-60SD", tg: "427 (DMA)", tm: "Does not melt", density: "1.3", n: {tg: 427, d: 1.3}, other: "Tensile strength 160 MPa; compressive strength 390 MPa (yield); flexural modulus 6.5 GPa; HDT 435 °C (1.8 MPa); oxygen index 58%", source: {title: "Celazole U-60SD typical properties", url: "https://pbipolymer.com/wp-content/uploads/2019/04/CELAZOLE-U-60SD-Typical-Properties.pdf"}}
+
+  - id: sulfones
+    cat: aromatics
+    name: Sulfone polymers
+    intro: >-
+      Amorphous, transparent amber polymers that resist hot water and steam. PSU, PESU and PPSU
+      look alike as scrap; glass transition temperature and density separate them.
+    rows:
+      - {id: psu, polymer: PSU, page: /polymers/psu-pesu-ppsu/, grade: "Udel P-1700", tg: "185", tm: "Amorphous", density: "1.24", n: {tg: 185, d: 1.24, am: true}, other: "Tensile strength 70.3 MPa; tensile modulus 2.48 GPa; HDT 174 °C (1.8 MPa). Tg from the Udel design guide (DSC onset)", source: {title: "Udel P-1700 datasheet", url: "https://protolabs.com/media/b2rj51rq/udel-p1700.pdf"}, source2: {title: "Udel PSU design guide", url: "https://www.solvay.com/sites/g/files/srpend221/files/2018-08/Udel-PSU-Design-Guide_EN-v5.0_0_0.pdf"}}
+      - {id: pesu, polymer: PESU, page: /polymers/psu-pesu-ppsu/, grade: "Veradel 3200P", tg: "220", tm: "Amorphous", density: "1.37", n: {tg: 220, d: 1.37, am: true}, other: "", source: {title: "Veradel 3200P data (Plabase)", url: "https://en.plabase.com/plastic/items/5bc6ebe955e907411376d06d"}}
+      - {id: ppsu, polymer: PPSU, page: /polymers/psu-pesu-ppsu/, grade: "Radel R-5000", tg: "220", tm: "Amorphous", density: "1.29", n: {tg: 220, d: 1.29, am: true}, other: "Tensile strength 69.6 MPa; tensile modulus 2.34 GPa; HDT 207 °C (1.8 MPa)", source: {title: "Radel R-5000 datasheet", url: "https://protolabs.com/media/gt1bplki/radel-r-5000.pdf"}}
+
+  - id: others
+    cat: aromatics
+    name: PPS and LCP
+    intro: >-
+      Semi-crystalline and liquid-crystalline aromatic polymers with very low melt viscosity,
+      used for thin-wall, chemically exposed and electrical parts.
+    rows:
+      - {id: pps, polymer: PPS, page: /polymers/pps/, grade: "Techtron PPS, unfilled", tg: "88 (Ryton)", tm: "282", density: "1.35", n: {tg: 88, tm: [278, 285], d: 1.35}, other: "HDT 121 °C (1.8 MPa) unfilled, 254 °C with 40% glass fiber", source: {title: "Techtron PPS data (CCT)", url: "https://www.cctprecision.com/materials/techtron-pps/"}, source2: {title: "Ryton PPS processing guide", url: "https://www.solvay.com/sites/solvay_solvay/files/2018-08/Ryton-PPS-Processing-Guide_EN-205286_0.pdf"}}
+      - {id: lcp, polymer: LCP, page: /polymers/lcp/, grade: "Vectra A950", tg: "", tm: "280", density: "1.40", n: {tm: 280, d: 1.40}, other: "Tensile modulus 10.6 GPa; HDT 180 °C (1.8 MPa); UL RTI 240 °C electrical / 220 °C mechanical", source: {title: "Vectra A950 datasheet", url: "https://sushengpolymer.com/media/pdf/Ib3NFW_VECTRA-A950.pdf"}, source2: {title: "Vectra A950 (Goodfellow)", url: "https://www.goodfellow.com/eu/vectra-a950-lcp-rod-group"}}
+
+  - id: polyamides
+    cat: polyamides
+    name: High-temperature and specialty polyamides
+    intro: >-
+      Semi-aromatic polyamides (PPA, PA9T) and PA46 sit between standard nylons and the
+      high-temperature families. Long-chain polyamides trade temperature resistance for low
+      moisture uptake and flexibility, and several are made from castor oil.
+    rows:
+      - {id: ppa, polymer: "PPA, 33% glass fiber", page: /polymers/ppa-specialty-polyamides/, grade: "Amodel AE-4133 (dry)", tg: "95", tm: "327", density: "1.45", n: {tg: 95, tm: 327}, other: "", source: {title: "Amodel AE-4133 data (Plabase)", url: "https://en.plabase.com/plastic/items/5bc0854ddfbfc91289228944"}}
+      - {id: pa9t, polymer: PA9T, page: /polymers/ppa-specialty-polyamides/, grade: "GENESTAR (Kuraray)", tg: "125", tm: "306", density: "", n: {tg: 125, tm: 306}, other: "", source: {title: "Kuraray GENESTAR", url: "https://www.kuraray.com/global-en/products/genestar/"}}
+      - {id: pa46, polymer: PA46, page: /polymers/ppa-specialty-polyamides/, grade: "Stanyl TW341", tg: "75", tm: "295", density: "1.18", n: {tg: 75, tm: 295, d: 1.18}, other: "Humidity absorption 3.7%", source: {title: "Envalior Stanyl TW341", url: "https://plasticsfinder.envalior.com/en/datasheet/WqREOLQsY/Stanyl%C2%AE%20TW341"}}
+      - {id: pa11, polymer: PA11, page: /polymers/ppa-specialty-polyamides/, grade: "Rilsan BMNO", tg: "", tm: "189", density: "1.03", n: {tm: 189, d: 1.03}, other: "98% bio-based carbon; water absorption 1.9%", source: {title: "Arkema Rilsan BMNO TDS", url: "https://hpp.arkema.com/assets/arkema/TDS_RILSAN%C2%AE%20BMNO_en_WW.pdf"}}
+      - {id: pa12, polymer: PA12, page: /polymers/ppa-specialty-polyamides/, grade: "VESTAMID L2101F", tg: "", tm: "178", density: "1.01", n: {tm: 178, d: 1.01}, other: "Tensile modulus 1.4 GPa", source: {title: "VESTAMID L2101F datasheet", url: "https://sushengpolymer.com/media/pdf/b9zM5Q_VESTAMID-L-L2101F.pdf"}}
+
+  - id: polyketone
+    cat: polyketones
+    name: Aliphatic polyketone (PK)
+    intro: >-
+      An alternating copolymer of carbon monoxide with ethylene and propylene. It shares a name,
+      not a chemistry, with the aromatic PAEKs.
+    rows:
+      - {id: pk, polymer: "PK (aliphatic polyketone)", page: /polymers/polyketone-polyesters/, grade: "POKETONE M330F", tg: "", tm: "222", density: "1.24", n: {tm: 222, d: 1.24}, other: "Moisture absorption 0.5% at 50% RH, 2.1% at saturation", source: {title: "Hyosung POKETONE M330F TDS", url: "https://www.hyosungchemical.com/resources/front/files/pok_tds/M330F_TDS.pdf"}}
+
+  - id: polyesters
+    cat: polyesters
+    name: Engineering polyesters
+    intro: >-
+      From machining-grade PET to PCT and PEN. All of them must be dried thoroughly before melt
+      processing, because moisture cuts the chains at processing temperature.
+    rows:
+      - {id: petp, polymer: "PET-P (semi-crystalline)", page: /polymers/polyketone-polyesters/, grade: "Ertalyte PET-P", tg: "", tm: "255", density: "1.39 (ISO) / 1.41 (ASTM)", n: {tm: 255, d: [1.39, 1.41]}, other: "Tensile strength 85.5 MPa; tensile modulus 3.17 GPa", source: {title: "Ertalyte PET-P datasheet", url: "https://www.polymershapes.com/wp-content/uploads/2020/04/Polymershapes_MitsubishiChemicalAdvancedMaterials_DataSheet-Ertalyte-PET-P.pdf"}}
+      - {id: pbt, polymer: PBT, page: /polymers/polyketone-polyesters/, grade: "Ultradur B 4500", tg: "", tm: "223", density: "1.30", n: {tm: 223, d: 1.30}, other: "Tensile modulus 2.5 GPa; moisture absorption 0.25% (50% RH); water absorption 0.5%", source: {title: "BASF Ultradur B 4500", url: "https://download.basf.com/p1/8a8081c57fd4b609017fd66449853d71/en/ULTRADUR%25C2%25AE_B4500"}}
+      - {id: pct, polymer: "PCT, 30% glass fiber", page: /polymers/polyketone-polyesters/, grade: "Thermx CG033", tg: "", tm: "", density: "", n: {}, other: "HDT 262 °C (1.8 MPa)", source: {title: "Celanese Thermx PCT property guide", url: "https://s3.amazonaws.com/static.entecpolymers.com/v3/uploads/Thermx-PCT-Property-Guide_190430_170505.pdf"}}
+      - {id: pen, polymer: PEN, page: /polymers/polyketone-polyesters/, grade: "Kaladex film", tg: "121 (resin)", tm: "269", density: "1.36", n: {tg: 121, tm: 269, d: 1.36}, other: "Film modulus 6.7 GPa, against 4.8 GPa for the comparable PET film", source: {title: "Kaladex PEN film (Mylar Specialty Films)", url: "https://mylar.com/wp-content/uploads/2026/07/Mylar-Specialty-Films-Kaladex-PEN.pdf"}}
+
+  - id: fluoro
+    cat: fluoropolymers
+    name: Fluoropolymers
+    intro: >-
+      PTFE is not melt-processable and is recovered as micropowder. PFA, FEP, ETFE, ECTFE, PVDF and
+      PCTFE melt and can be reprocessed when kept segregated.
+    rows:
+      - {id: ptfe, polymer: PTFE, page: /polymers/ptfe/, grade: "PTFE", tg: "", tm: "327", density: "2.13–2.22", n: {tm: 327, d: [2.13, 2.22]}, other: "Upper service temperature 260 °C; oxygen index above 95%", source: {title: "PTFE datasheet (Plastics International)", url: "https://www.plasticsintl.com/media/trshlm53/ptfe-data-sheet.pdf"}}
+      - {id: pfa, polymer: PFA, page: /polymers/pfa-fep-etfe-ectfe/, grade: "Teflon PFA 440HPA", tg: "", tm: "305", density: "2.15", n: {tm: [302, 310], d: 2.15}, other: "Continuous service temperature 260 °C", source: {title: "Teflon PFA 440HPA (Chemours)", url: "https://www.teflon.com/en/-/media/files/teflon/teflon-pfa-440hpa-product-info.pdf"}}
+      - {id: fep, polymer: FEP, page: /polymers/pfa-fep-etfe-ectfe/, grade: "Teflon FEP 100", tg: "", tm: "260", density: "2.14", n: {tm: 260, d: 2.14}, other: "Continuous service temperature 205 °C; oxygen index above 95%", source: {title: "Teflon FEP 100 (Chemours)", url: "https://www.teflon.com/en/-/media/files/teflon/teflon-fep-100-product-info.pdf"}}
+      - {id: etfe, polymer: ETFE, page: /polymers/pfa-fep-etfe-ectfe/, grade: "Tefzel ETFE 200", tg: "", tm: "255–280", density: "1.7", n: {tm: [255, 280], d: 1.7}, other: "Recommended upper service temperature 150 °C", source: {title: "Tefzel ETFE 200 product information", url: "https://www.pexco.com/wp-content/uploads/2025/09/Tefzel_ETFE_200_ProductInfo.pdf"}}
+      - {id: ectfe, polymer: ECTFE, page: /polymers/pfa-fep-etfe-ectfe/, grade: "Halar ECTFE", tg: "", tm: "238", density: "1.68", n: {tm: 238, d: 1.68}, other: "Used in many applications up to 149 °C", source: {title: "Halar ECTFE datasheet", url: "https://wkfluidhandling.com/wp-content/media/materials/ectfe-halar.pdf"}}
+      - {id: pvdf, polymer: PVDF, page: /polymers/pvdf/, grade: "Kynar 740", tg: "−40", tm: "168", density: "1.77–1.79", n: {tg: -40, tm: 168, d: [1.77, 1.79]}, other: "", source: {title: "Arkema Kynar 740 TDS", url: "https://hpp.arkema.com/assets/arkema/TDS_KYNAR%C2%AE%20740%20RED_en_WW.pdf"}}
+      - {id: pctfe, polymer: PCTFE, page: /polymers/pfa-fep-etfe-ectfe/, grade: "NEOFLON PCTFE M-300H", tg: "", tm: "212", density: "2.13", n: {tm: 212, d: 2.13}, other: "", source: {title: "Daikin NEOFLON PCTFE M-300H TDS", url: "https://www.daikinchemicals.com/library/pb_common/pdf/tds/Fluoropolymers/NEOFLON_PCTFE/tds-m-300h-E_ver01_Mar_2018.pdf"}}
+
+fibers:
+  - {id: t700s, fiber: "Carbon fiber, standard modulus", page: /fibers/carbon-fiber/, grade: "TORAYCA T700S", strength: "4,900 MPa", modulus: "230 GPa", elongation: "2.1%", density: "1.80", heat: "", source: {title: "Toray T700S", url: "https://www.toraycma.com/wp-content/uploads/T700S-Data-Sheet.pdf"}}
+  - {id: t300, fiber: "Carbon fiber, standard modulus", page: /fibers/carbon-fiber/, grade: "TORAYCA T300", strength: "3,530 MPa", modulus: "230 GPa", elongation: "1.5%", density: "1.76", heat: "", source: {title: "Toray T300", url: "https://www.toraycma.com/wp-content/uploads/T300-Data-Sheet.pdf"}}
+  - {id: as4, fiber: "Carbon fiber, standard modulus", page: /fibers/carbon-fiber/, grade: "HexTow AS4 (6K, 12K)", strength: "4,413 MPa", modulus: "231 GPa", elongation: "1.7%", density: "1.79", heat: "", source: {title: "Hexcel AS4", url: "https://media.easycomposites.co.uk/datasheets/AS4_HexTow_DataSheet.pdf"}}
+  - {id: px35, fiber: "Carbon fiber, heavy tow (50K)", page: /fibers/carbon-fiber/, grade: "ZOLTEK PX35", strength: "4,137 MPa", modulus: "242 GPa", elongation: "1.7%", density: "1.81", heat: "", source: {title: "Zoltek PX35", url: "https://zoltek.com/wp-content/uploads/TDS_PX35_Continuious_Tow-1.pdf"}}
+  - {id: t800s, fiber: "Carbon fiber, intermediate modulus", page: /fibers/carbon-fiber/, grade: "TORAYCA T800S", strength: "5,880 MPa", modulus: "294 GPa", elongation: "2.0%", density: "1.80", heat: "", source: {title: "Toray T800S", url: "https://www.toraycma.com/wp-content/uploads/T800S-Data-Sheet.pdf"}}
+  - {id: im7, fiber: "Carbon fiber, intermediate modulus", page: /fibers/carbon-fiber/, grade: "HexTow IM7", strength: "5,670 MPa", modulus: "276 GPa", elongation: "1.8%", density: "1.78", heat: "", source: {title: "Hexcel IM7", url: "https://hexcel.com/wp-content/uploads/2025/12/IM7_HexTow_DataSheet.pdf"}}
+  - {id: m55j, fiber: "Carbon fiber, high modulus", page: /fibers/carbon-fiber/, grade: "TORAYCA M55J", strength: "4,020 MPa", modulus: "540 GPa", elongation: "0.8%", density: "1.91", heat: "", source: {title: "Toray M55J", url: "https://www.toraycma.com/wp-content/uploads/M55J-Data-Sheet.pdf"}}
+  - {id: k49, fiber: "Para-aramid, high modulus", page: /fibers/para-aramid-kevlar/, grade: "Kevlar 49", strength: "3,000 MPa", modulus: "112.4 GPa", elongation: "", density: "1.44", heat: "Does not melt; decomposes at 427–482 °C", source: {title: "Kevlar aramid fiber technical guide", url: "https://www.studocu.com/en-us/document/university-of-michigan/production-planning/kevlar-aramid-fiber-technical-guide-course-code-kev-0319/119737135"}}
+  - {id: k29, fiber: "Para-aramid, standard", page: /fibers/para-aramid-kevlar/, grade: "Kevlar 29", strength: "2,920 MPa", modulus: "70.5 GPa", elongation: "", density: "1.44", heat: "Does not melt; decomposes at 427–482 °C", source: {title: "Kevlar aramid fiber technical guide", url: "https://www.studocu.com/en-us/document/university-of-michigan/production-planning/kevlar-aramid-fiber-technical-guide-course-code-kev-0319/119737135"}}
+  - {id: pbo-as, fiber: "PBO, as spun", page: /fibers/pbo-zylon/, grade: "Zylon AS", strength: "5,800 MPa", modulus: "180 GPa", elongation: "3.5%", density: "1.54", heat: "Decomposes at 650 °C; oxygen index 68", source: {title: "Toyobo Zylon technical information", url: "https://www.toyobo-global.com/seihin/kc/pbo/zylon-p/bussei-p/technical.pdf"}}
+  - {id: pbo-hm, fiber: "PBO, high modulus", page: /fibers/pbo-zylon/, grade: "Zylon HM", strength: "5,800 MPa", modulus: "270 GPa", elongation: "2.5%", density: "1.56", heat: "Decomposes at 650 °C; oxygen index 68", source: {title: "Toyobo Zylon technical information", url: "https://www.toyobo-global.com/seihin/kc/pbo/zylon-p/bussei-p/technical.pdf"}}
+  - {id: preox, fiber: "Oxidized PAN (preox, OPAN)", page: /fibers/preox-opan/, grade: "PANOX", strength: "220–230 MPa", modulus: "", elongation: "20–24%", density: "1.37–1.39", heat: "Does not soften or drip; oxygen index above 45", source: {title: "SGL Carbon PANOX", url: "https://sglcarbon.com/en/markets-solutions/material/panox-oxidized-pan-fibers"}}
+  - {id: pbi-fiber, fiber: "PBI fiber", page: /fibers/specialty-fibers/, grade: "PBI staple", strength: "", modulus: "", elongation: "", density: "1.4", heat: "Does not melt; oxygen index above 41", source: {title: "Minifibers PBI", url: "https://www.minifibers.com/files/TD/TDS_PBI-Fibers.pdf"}}
+  - {id: metaaramid, fiber: "Meta-aramid", page: /fibers/specialty-fibers/, grade: "Nomex", strength: "", modulus: "", elongation: "", density: "1.38", heat: "No melting point; moisture regain 4.5%", source: {title: "Avient FIBER-LINE guide", url: "https://www.avient.com/sites/default/files/2023-03/Fiber-Line%20Global%20Product%20Selection%20Guide.pdf"}}
+  - {id: novoloid, fiber: "Novoloid (phenolic)", page: /fibers/specialty-fibers/, grade: "Kynol", strength: "140–200 MPa", modulus: "3–4 GPa", elongation: "10–60%", density: "1.27", heat: "Does not melt; oxygen index 30–34", source: {title: "Kynol fiber data", url: "https://kynol.com/?p=86"}}
+  - {id: p84, fiber: "Polyimide fiber", page: /fibers/specialty-fibers/, grade: "P84", strength: "", modulus: "", elongation: "30%", density: "1.41", heat: "Tg 315 °C; oxygen index 38", source: {title: "Evonik P84 brochure", url: "https://products.evonik.com/assets/78/75/P84_Fibres_Brochure_EN_Asset_2677875.pdf"}}
+  - {id: vectran, fiber: "Liquid crystal polymer fiber", page: /fibers/specialty-fibers/, grade: "Vectran HT", strength: "24.3 cN/dtex", modulus: "530 cN/dtex", elongation: "3.6%", density: "1.40", heat: "Decomposes at 480 °C; oxygen index 29", source: {title: "Kuraray Vectran", url: "https://vectran.kuraray.com/en/properties/basic-physical-properties/"}}
+  - {id: uhmwpe, fiber: "UHMWPE", page: /fibers/specialty-fibers/, grade: "UHMWPE (typical)", strength: "", modulus: "", elongation: "", density: "0.97", heat: "Melts at about 135 °C", source: {title: "Avient FIBER-LINE guide", url: "https://www.avient.com/sites/default/files/2023-03/Fiber-Line%20Global%20Product%20Selection%20Guide.pdf"}}
+  - {id: basalt, fiber: "Basalt", page: /fibers/specialty-fibers/, grade: "Basfiber (strand)", strength: "2,900–3,200 MPa", modulus: "84–87 GPa", elongation: "", density: "", heat: "Service −260 to +560 °C", source: {title: "Kamenny Vek Basfiber", url: "https://basfiber.com/system/storage/download/Basalt_fiber_products_KV_SI.pdf"}}

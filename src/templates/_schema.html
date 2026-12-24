@@ -1,0 +1,18 @@
+{% set org = {"@context": "https://schema.org", "@type": "Organization", "@id": site.base_url ~ "/#organization", "name": site.name, "alternateName": ["IRM", "IRM LLC"], "url": site.base_url ~ "/", "logo": site.base_url ~ "/assets/img/irm-logo-512.png", "email": site.email,
+ "address": {"@type": "PostalAddress", "streetAddress": site.addresses.hq.street, "addressLocality": site.addresses.hq.city, "addressRegion": site.addresses.hq.region, "postalCode": site.addresses.hq.postal, "addressCountry": "US"},
+ "location": [{"@type": "Place", "name": site.addresses.sumter.name, "address": {"@type": "PostalAddress", "streetAddress": site.addresses.sumter.street, "addressLocality": site.addresses.sumter.city, "addressRegion": site.addresses.sumter.region, "postalCode": site.addresses.sumter.postal, "addressCountry": "US"}}],
+ "parentOrganization": {"@type": "Organization", "name": site.group_name, "alternateName": site.group_short, "url": site.group_url},
+ "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": site.email, "url": site.base_url ~ "/contact/"}],
+ "knowsAbout": ["PEEK recycling", "PEKK recycling", "PEI (Ultem) recycling", "PAI (Torlon) recycling", "Polyimide (Vespel) recycling", "PBI recycling", "Polysulfone recycling", "PPS recycling", "LCP recycling", "Fluoropolymer recycling", "PTFE micronization", "PVDF recycling", "Carbon fiber chopping", "Para-aramid (Kevlar) recycling", "PBO (Zylon) fiber recycling", "Oxidized PAN (preox) recycling", "High-performance polymer compounding"]} %}
+{% if site.phone %}{% set _ = org.update({"telephone": site.phone}) %}{% endif %}
+{% if site.linkedin %}{% set _ = org.update({"sameAs": [site.linkedin]}) %}{% endif %}
+<script type="application/ld+json">{{ org|jsonld }}</script>
+{% if page.key == '/' %}<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "WebSite", "@id": site.base_url ~ "/#website", "url": site.base_url ~ "/", "name": "IRM — International Resources Manufacturing", "publisher": {"@id": site.base_url ~ "/#organization"}, "inLanguage": lang_meta[lang].hreflang}|jsonld }}</script>
+{% elif not page.get('noindex') %}
+{% set crumbs = [{"@type": "ListItem", "position": 1, "name": t.home, "item": site.base_url ~ link('/', lang)}] %}
+{% for c in page.get('crumbs', []) %}{% set _ = crumbs.append({"@type": "ListItem", "position": loop.index + 1, "name": page_for(c, lang).get('short') or page_for(c, lang).get('title'), "item": site.base_url ~ link(c, lang)}) %}{% endfor %}
+{% set _ = crumbs.append({"@type": "ListItem", "position": crumbs|length + 1, "name": page.get('short') or page.get('title'), "item": site.base_url ~ page.url}) %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs}|jsonld }}</script>
+{% endif %}
+{% if page.get('template') == 'article' %}<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "TechArticle", "headline": page.get('title'), "description": page.get('description', ''), "inLanguage": "en-US", "datePublished": page.get('published', site.build_date), "dateModified": page.get('updated') or page.get('published', site.build_date), "author": {"@id": site.base_url ~ "/#organization"}, "publisher": {"@id": site.base_url ~ "/#organization"}, "mainEntityOfPage": site.base_url ~ page.url}|jsonld }}</script>{% endif %}
+{% if page.get('service') %}<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Service", "name": page.get('title'), "serviceType": page.get('service'), "description": page.get('description', ''), "url": site.base_url ~ page.url, "provider": {"@id": site.base_url ~ "/#organization"}, "areaServed": "Worldwide"}|jsonld }}</script>{% endif %}

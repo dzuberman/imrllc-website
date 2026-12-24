@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block schema %}{% if page.get('faq') %}{{ m.faq_schema(page.get('faq')) }}{% endif %}{% endblock %}
+{% block main %}
+{% include '_pagehead.html' %}
+{% set b = page.get('buy') %}{% set s = page.get('supply') %}
+<section class="deal" id="deal"><div class="wrap deal-grid">
+<div class="deal-c"><p class="label">{{ t.deal.buy }}</p><ul class="ticks">{% for x in b['items'] %}<li>{{ x|md }}</li>{% endfor %}</ul><p class="lot"><b>{{ t.deal.lot }}</b> {{ b.lot }}</p></div>
+<div class="deal-c"><p class="label">{{ t.deal.supply }}</p><ul class="ticks">{% for x in s['items'] %}<li>{{ x|md }}</li>{% endfor %}</ul></div>
+<div class="deal-c deal-r"><p class="label">{{ t.deal.route }}</p><p class="route-n">{{ page.get('route').name }}</p><ol class="flow">{% for x in page.get('route').steps %}<li>{{ x }}</li>{% endfor %}</ol></div>
+</div></section>
+<section class="section"><div class="wrap body-grid">
+<div class="prose">{{ page.body_html }}</div>
+<aside class="side">
+{% if page.get('photo') and page.get('plate') %}{{ m.photo(page.get('photo'), sizes='320px') }}{% endif %}
+{% if page.toc|length > 2 %}<nav class="box toc" aria-label="{{ t.on_page }}"><p class="mini">{{ t.on_page }}</p><ul>{% for id, n in page.toc %}<li><a href="#{{ id }}">{{ n|safe }}</a></li>{% endfor %}</ul></nav>{% endif %}
+<div class="box box-cta"><p class="mini">{{ t.cta.title }}</p><p>{{ t.cta.text }}</p><a class="btn btn-primary" href="#inquiry">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a><a class="plainlink" href="mailto:{{ site.email }}?subject={{ page.get('m')|urlencode }}">{{ site.email }}</a></div>
+</aside>
+</div></section>
+{% if page.get('rows') %}<section class="section alt" id="data"><div class="wrap">
+{{ m.head(t.data.label, page.get('data_title') or t.data.title, t.data.note) }}
+{% if page.get('kind') == 'fiber' %}{% set rr = [] %}{% for i in page.get('rows') %}{% set _ = rr.append(fib_rows[i]) %}{% endfor %}{{ m.fiber_table(rr, t, lang) }}
+{% else %}{% set rr = [] %}{% for i in page.get('rows') %}{% set _ = rr.append(fam_rows[i]) %}{% endfor %}{{ m.sources_table(rr, t, lang) }}{% endif %}
+<p class="fine">{{ t.data.more|safe }}</p>
+</div></section>{% endif %}
+{% if page.get('gallery') %}<section class="section"><div class="wrap"><div class="gallery">{% for g in page.get('gallery') %}{{ m.photo(g, sizes='(max-width: 700px) 100vw, 33vw') }}{% endfor %}</div></div></section>{% endif %}
+{% if page.get('faq') %}<section class="section"><div class="wrap narrow">{{ m.head('FAQ', page.get('faq_title') or t.faq_title) }}{{ m.faq_list(page.get('faq')) }}</div></section>{% endif %}
+{{ m.contact_block(t, lang, page, title=page.get('contact_title', '')) }}
+{% include '_related.html' %}
+{% endblock %}

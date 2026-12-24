@@ -1,0 +1,179 @@
+{# Shared building blocks #}
+{% macro icon(name) -%}
+<svg class="ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" aria-hidden="true">
+{%- if name == 'camera' %}<path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/>
+{%- elif name == 'mail' %}<path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/>
+{%- elif name == 'recycle' %}<path d="M12 3a9 9 0 0 1 8.5 6"/><path d="M21 4v5h-5"/><path d="M12 21a9 9 0 0 1-8.500-6"/><path d="M3 20v-5h5"/>
+{%- elif name == 'fiber' %}<path d="M4 4c5 4 5 12 0 16M9 4c5 4 5 12 0 16M14 4c5 4 5 12 0 16M19 4c5 4 5 12 0 16"/>
+{%- elif name == 'compound' %}<path d="M3 9h13l5 3-5 3H3z"/><path d="M6 9l2 6M10 9l2 6M14 9l2 6"/><path d="M5 9V4h5v5"/>
+{%- elif name == 'rod' %}<circle cx="6" cy="16" r="3"/><path d="M4 13.800L15.500 3.500M8.200 18.200L20 8"/><path d="M15.500 3.500A3 3 0 0 1 20 8"/>
+{%- elif name == 'byproduct' %}<path d="M5 21V9l4 3V9l4 3V5h6v16z"/><path d="M9 17h2M14 17h2"/>
+{%- elif name == 'globe' %}<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>
+{%- elif name == 'arrow' %}<path d="M4 12h15M13 6l6 6-6 6"/>
+{%- elif name == 'phone' %}<path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4c-9 2-18-7-16-16z"/>
+{%- endif %}</svg>
+{%- endmacro %}
+
+{% macro photo(id, sizes='(max-width: 860px) 100vw, 50vw', eager=False, cap=True, cls='') -%}
+{% set p = photos[id] %}{% set x = photo_text(id) %}
+<figure class="photo {{ cls }}">
+<img src="/assets/img/photos/{{ p.jpg }}" srcset="{% for s in p.sizes %}/assets/img/photos/{{ id }}-{{ s }}.webp {{ [s, p.w]|min }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="{{ sizes }}" width="{{ p.w }}" height="{{ p.h }}" alt="{{ x.alt }}"{% if eager %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">
+{% if cap %}<figcaption>{{ x.cap }}</figcaption>{% endif %}
+</figure>
+{%- endmacro %}
+
+{% macro head(label, title, intro='', tag='h2') -%}
+<div class="head">
+<p class="label">{{ label }}</p>
+<{{ tag }} class="title">{{ title|md }}</{{ tag }}>
+{% if intro %}<p class="intro">{{ intro|md }}</p>{% endif %}
+</div>
+{%- endmacro %}
+
+{% macro actions(items, lang) -%}
+<div class="actions">
+{% for a in items %}<a class="btn {{ 'btn-primary' if loop.first else 'btn-ghost' }}" href="{{ a.url if a.url.startswith('#') else link(a.url, lang) }}">{% if loop.first and 'contact' in a.url or a.url == '#inquiry' %}{{ icon('camera') }}{% endif %}<span>{{ a.label }}</span></a>
+{% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro explorer(t, lang, core=False) -%}
+<div class="explorer" data-explorer>
+<div class="tabs" role="group" aria-label="{{ t.explorer.filter }}">
+<button type="button" class="tab c-all is-on" data-cat="all" aria-pressed="true">{{ t.explorer.all }}</button>
+{% for c in polymers.categories %}{% set n = polymers['items']|selectattr('cat', 'equalto', c.id)|list %}{% set n = n|selectattr('core', 'defined')|list if core else n %}
+{% if n %}<button type="button" class="tab c-{{ c.id }}" data-cat="{{ c.id }}" aria-pressed="false"><i class="dot"></i>{{ t.explorer.cats[c.id] }}<span class="count">{{ n|length }}</span></button>{% endif %}
+{% endfor %}
+</div>
+<div class="fams">
+{% for i in polymers['items'] if not core or i.core is defined %}
+<details class="fam c-{{ i.cat }}{{ ' flagship' if i.flagship is defined }}" data-cat="{{ i.cat }}" name="fam"{{ ' open' if loop.first }}>
+<summary><i class="dot"></i><span class="fam-name">{{ i.name }}</span><span class="chips">{% for p in i.props[:2] %}<span class="chip"><b>{{ p[0]|term }}</b>{{ p[1]|term }}</span>{% endfor %}</span><i class="plus" aria-hidden="true"></i></summary>
+<div class="fam-body">
+<p class="fam-full">{{ i.full }}</p>
+<dl class="props">{% for p in i.props %}<div><dd>{{ p[1]|term }}</dd><dt>{{ p[0]|term }}</dt></div>{% endfor %}</dl>
+{% if lang == 'en' %}<p>{{ i.text }}</p>{% endif %}
+<p class="mini">{{ t.explorer.grades }}</p>
+<ul class="tags">{% for g in i.grades %}<li>{{ g|term }}</li>{% endfor %}</ul>
+<p class="fam-links"><a class="go" href="{{ link(i.url, lang) }}"{% if is_en(i.url, lang) %} hreflang="en"{% endif %}>{{ t.explorer.open }}{{ icon('arrow') }}</a><a class="go go-dim" href="{{ link('/contact/', lang) }}?m={{ i.name|urlencode }}#inquiry">{{ t.explorer.quote }}</a></p>
+</div>
+</details>
+{% endfor %}
+</div>
+</div>
+{%- endmacro %}
+
+{# A table cell. On phones each row becomes a card: the label comes from data-l, and empty cells are left out. #}
+{% macro cell(label, v, num=False) -%}
+<td data-l="{{ label }}" class="{{ 'num' if num }}{{ ' nil' if not v }}">{{ v or '–' }}</td>
+{%- endmacro %}
+
+{% macro sources_table(rows, t, lang) -%}
+{% set d = t.data %}
+<div class="table-wrap" role="region" tabindex="0" aria-label="{{ d.caption }}">
+<table class="data stack">
+<thead><tr><th scope="col">{{ d.polymer }}</th><th scope="col">{{ d.grade }}</th><th scope="col">Tg (°C)</th><th scope="col">Tm (°C)</th><th scope="col">{{ d.density }} (g/cm³)</th><th scope="col">{{ d.other }}</th><th scope="col">{{ d.source }}</th></tr></thead>
+<tbody>
+{% for r in rows %}<tr id="d-{{ r.id }}"><th scope="row">{{ r.polymer }}</th>{{ cell(d.grade, r.grade) }}{{ cell('Tg (°C)', r.tg, True) }}{{ cell('Tm (°C)', r.tm, True) }}{{ cell(d.density ~ ' (g/cm³)', r.density, True) }}{{ cell(d.other, r.other) }}<td data-l="{{ d.source }}"><a href="{{ r.source.url }}" rel="noopener">{{ r.source.title }}</a>{% if r.source2 is defined %}<br><a href="{{ r.source2.url }}" rel="noopener">{{ r.source2.title }}</a>{% endif %}</td></tr>
+{% endfor %}
+</tbody></table></div>
+{%- endmacro %}
+
+{% macro fiber_table(rows, t, lang) -%}
+{% set d = t.data %}
+<div class="table-wrap" role="region" tabindex="0" aria-label="{{ d.caption_fibers }}">
+<table class="data stack">
+<thead><tr><th scope="col">{{ d.fiber }}</th><th scope="col">{{ d.grade }}</th><th scope="col">{{ d.strength }}</th><th scope="col">{{ d.modulus }}</th><th scope="col">{{ d.elongation }}</th><th scope="col">{{ d.density }} (g/cm³)</th><th scope="col">{{ d.heat }}</th><th scope="col">{{ d.source }}</th></tr></thead>
+<tbody>
+{% for r in rows %}<tr id="d-{{ r.id }}"><th scope="row">{{ r.fiber }}</th>{{ cell(d.grade, r.grade) }}{{ cell(d.strength, r.strength, True) }}{{ cell(d.modulus, r.modulus, True) }}{{ cell(d.elongation, r.elongation, True) }}{{ cell(d.density ~ ' (g/cm³)', r.density, True) }}{{ cell(d.heat, r.heat) }}<td data-l="{{ d.source }}"><a href="{{ r.source.url }}" rel="noopener">{{ r.source.title }}</a></td></tr>
+{% endfor %}
+</tbody></table></div>
+{%- endmacro %}
+
+{# Thermal map: Tg and Tm of every polymer on one temperature axis (−50 to 450 °C). Drawn twice: wide, and narrow for phones. #}
+{% macro thermal_svg(t, lang, cls, total, x0, w, ticks) -%}
+{% set row = 24 %}{% set top = 34 %}{% set h = top + thermal|length * row + 8 %}
+{% macro px(v) %}{{ (x0 + (v + 50) / 500 * w)|round(1) }}{% endmacro %}
+<svg class="{{ cls }}" viewBox="0 0 {{ total }} {{ h }}" width="{{ total }}" height="{{ h }}" role="img" aria-label="{{ t.thermal.alt }}">
+{% for v in ticks %}<line class="grid" x1="{{ px(v) }}" x2="{{ px(v) }}" y1="{{ top - 8 }}" y2="{{ h - 6 }}"/><text class="tick" x="{{ px(v) }}" y="16" text-anchor="middle">{{ v }} °C</text>{% endfor %}
+{% for r in thermal %}{% set y = top + loop.index0 * row + 12 %}
+<a href="{{ link(r.url, lang) }}" class="trow" data-tip="{{ r.name }}|{{ r.grade }}|{{ r.tg_txt or '–' }}|{{ r.tm_txt or '–' }}"><rect class="hit" x="0" y="{{ y - 12 }}" width="{{ total }}" height="{{ row }}"/><text class="name" x="{{ x0 - 14 }}" y="{{ y + 4 }}" text-anchor="end">{{ r.name if cls == 'wide' else r.name|replace(' series', '') }}</text>
+{% if r.tg and r.tm %}<line class="span" x1="{{ px(r.tg) }}" x2="{{ px(r.tm) }}" y1="{{ y }}" y2="{{ y }}"/>{% endif %}
+{% if r.tg %}<circle class="tg" cx="{{ px(r.tg) }}" cy="{{ y }}" r="5"/>{% endif %}
+{% if r.tm %}<circle class="tm" cx="{{ px(r.tm) }}" cy="{{ y }}" r="5"/>{% endif %}
+</a>{% endfor %}
+</svg>
+{%- endmacro %}
+
+{% macro thermal_map(t, lang) -%}
+<div class="tmap">
+<p class="tmap-key"><span><i class="k-tg"></i>{{ t.thermal.tg }}</span><span><i class="k-tm"></i>{{ t.thermal.tm }}</span></p>
+<div class="tmap-box">{{ thermal_svg(t, lang, 'wide', 890, 170, 700, [0, 100, 200, 300, 400]) }}{{ thermal_svg(t, lang, 'narrow', 344, 92, 240, [0, 200, 400]) }}</div>
+<div class="tip" hidden></div>
+</div>
+{%- endmacro %}
+
+{% macro faq_list(items) -%}
+<div class="faqs">{% for q in items %}
+<details{% if q.id is defined %} id="{{ q.id }}"{% endif %}><summary>{{ q.q }}<i class="plus" aria-hidden="true"></i></summary><div class="faq-a prose">{{ q.a|mdblock }}</div></details>{% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro faq_schema(items) -%}
+{% set qs = [] %}{% for q in items %}{% set _ = qs.append({"@type": "Question", "name": q.q, "acceptedAnswer": {"@type": "Answer", "text": q.a|mdblock|plain}}) %}{% endfor %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qs}|jsonld }}</script>
+{%- endmacro %}
+
+{% macro inquiry(t, lang, page, preset='sell') -%}
+{% set f = t.form %}
+<form class="form" id="inquiry" action="{{ site.form_endpoint }}" method="post" enctype="multipart/form-data" novalidate
+ data-email="{{ site.email }}" data-sending="{{ f.sending }}" data-required="{{ f.err_required }}" data-err-email="{{ f.err_email }}" data-files="{{ f.err_files }}" data-remove="{{ f.remove }}" data-copied="{{ f.copied }}" data-subject="{{ f.subject }}">
+<input type="hidden" name="lang" value="{{ lang }}"><input type="hidden" name="source_page" value="{{ page.url }}">
+<div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<fieldset class="pills"><legend>{{ f.topic }}</legend>
+{% for v in ['sell', 'buy', 'compound', 'other'] %}<label><input type="radio" name="inquiry_type" value="{{ v }}"{{ ' checked' if v == preset }}><span>{{ f.topics[v] }}</span></label>{% endfor %}
+</fieldset>
+<div class="drop" data-drop>
+<div class="drop-in">{{ icon('camera') }}<p class="drop-t">{{ f.add_photos }}</p><p class="drop-h">{{ f.files_hint }}</p>
+<div class="drop-b"><label class="btn btn-ghost only-touch"><input type="file" accept="image/*" capture="environment" data-files><span>{{ f.take_photo }}</span></label>
+<label class="btn btn-ghost"><input type="file" name="files" accept="image/*,application/pdf,.heic" multiple data-files data-main><span>{{ f.choose_files }}</span></label></div></div>
+<ul class="thumbs" data-thumbs></ul>
+</div>
+<div class="grid">
+<label class="fld"><span>{{ f.material }}</span><input type="text" name="material" value="{{ page.get('m', '') }}" placeholder="{{ f.material_hint }}"></label>
+<label class="fld"><span>{{ f.quantity }}</span><input type="text" name="quantity" placeholder="{{ f.quantity_hint }}"></label>
+<label class="fld"><span>{{ f.name }} *</span><input type="text" name="name" autocomplete="name" required></label>
+<label class="fld"><span>{{ f.email }} *</span><input type="email" name="email" autocomplete="email" required></label>
+<label class="fld"><span>{{ f.company }}</span><input type="text" name="company" autocomplete="organization"></label>
+<label class="fld"><span>{{ f.location }}</span><input type="text" name="country" placeholder="{{ f.location_hint }}"></label>
+<label class="fld wide"><span>{{ f.message }}</span><textarea name="message" rows="4" placeholder="{{ f.message_hint }}"></textarea></label>
+</div>
+{% if site.turnstile_site_key %}<div class="cf-turnstile" data-sitekey="{{ site.turnstile_site_key }}" data-theme="dark"></div><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>{% endif %}
+<div class="form-end"><button class="btn btn-primary" type="submit">{{ f.submit }}</button><p class="fine">{{ f.privacy|safe }}</p></div>
+<p class="status" role="status" aria-live="polite"></p>
+<div class="done" data-done hidden tabindex="-1"><p class="label">{{ f.ok_title }}</p><p>{{ f.ok }}</p></div>
+<div class="mailbox" data-mail hidden tabindex="-1"><p class="label">{{ f.mail_title }}</p><p>{{ f.mail_text }}</p>
+<div class="actions"><a class="btn btn-primary" data-mailto href="mailto:{{ site.email }}">{{ icon('mail') }}<span>{{ f.mail_button }}</span></a><button type="button" class="btn btn-ghost" data-share hidden>{{ f.mail_share }}</button><button type="button" class="btn btn-ghost" data-copy>{{ f.mail_copy }}</button></div></div>
+</form>
+{%- endmacro %}
+
+{% macro contact_block(t, lang, page, preset='sell', title='', text='') -%}
+<section class="section contact" id="contact">
+<div class="wrap contact-grid">
+<div class="contact-l">
+<p class="label">{{ t.contact.label }}</p>
+<h2 class="title">{{ title or t.contact.title }}</h2>
+<p class="intro">{{ text or t.contact.text }}</p>
+<ul class="reach">
+<li><span>{{ t.contact.email }}</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+{% if site.phone %}<li><span>{{ t.contact.phone }}</span><a href="{{ site.phone_href }}">{{ site.phone }}</a></li>{% endif %}
+{% if site.whatsapp %}<li><span>WhatsApp</span><a href="{{ site.whatsapp }}" rel="noopener">{{ t.contact.whatsapp }}</a></li>{% endif %}
+<li><span>{{ t.contact.response }}</span><b>{{ t.contact.response_val }}</b></li>
+<li><span>{{ t.contact.plants }}</span><b>South Jordan, Utah · Sumter, South Carolina</b></li>
+</ul>
+<div class="shots"><p class="mini">{{ t.contact.shots_title }}</p><ol>{% for s in t.contact.shots %}<li>{{ s }}</li>{% endfor %}</ol></div>
+</div>
+{{ inquiry(t, lang, page, preset) }}
+</div>
+</section>
+{%- endmacro %}

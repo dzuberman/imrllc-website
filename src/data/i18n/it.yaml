@@ -1,0 +1,220 @@
+# Interface texts, it. Same keys as en.yaml.
+skip: Vai al contenuto
+menu: Menu
+language: Lingua
+home: Home
+breadcrumb: Percorso
+send_photos: Invia foto
+on_page: In questa pagina
+at_a_glance: In sintesi
+related: Pagine correlate
+route: Percorso
+faq_title: Domande frequenti
+nav:
+  polymers: Polimeri
+  fibers: Fibre
+  recycling: Riciclo
+  compounding: Compound
+  products: Prodotti
+  library: Biblioteca
+  about: Chi siamo
+fibers:
+  carbon: Fibra di carbonio
+  aramid: Para-aramide · Kevlar®
+  pbo: PBO · Zylon®
+  preox: Preox · PAN ossidato
+  other: Altre fibre tecniche
+explorer:
+  filter: Filtra per famiglia
+  all: Tutti
+  grades: Gradi e forme tipici
+  open: Dati, forme di scarto e riciclo
+  quote: Chiedi un prezzo
+  cats:
+    aromatics: Aromatici
+    fluoropolymers: Fluoropolimeri
+    polyamides: Poliammidi
+    polyketones: Polichetoni alifatici
+    polyesters: Poliesteri
+    elastomers: Fluoroelastomeri
+deal:
+  buy: Acquistiamo
+  supply: Forniamo
+  route: Come si ricicla
+  lot: 'Lotto minimo tipico:'
+data:
+  label: Dati
+  title: Valori di riferimento con le fonti
+  note: Valori tipici tratti dalle schede tecniche dei produttori. Servono a identificare un materiale e non sono una specifica per i lotti riciclati, forniti con i propri risultati di prova.
+  more: 'Tutte le famiglie a confronto: <a href="/it/materials-data/">dati dei materiali</a>. Materiale sconosciuto? Prova lo <a href="/tools/" hreflang="en">strumento di identificazione (in inglese)</a>.'
+  see_sources: Valori e fonti
+  caption: Valori di riferimento dei polimeri
+  caption_fibers: Valori di riferimento delle fibre
+  polymer: Polimero
+  fiber: Fibra
+  grade: Grado di riferimento
+  density: Densità
+  other: Altri valori
+  source: Fonte
+  strength: Resistenza a trazione
+  modulus: Modulo a trazione
+  elongation: Allungamento
+  heat: Calore e fiamma
+  fams:
+    paek: Famiglia PAEK
+    imidized: Poliimmidi · PEI · PAI · PBI
+    sulfones: Polimeri solfonici
+    others: PPS e LCP
+    polyamides: Poliammidi speciali
+    polyketone: Polichetone alifatico
+    polyesters: Poliesteri speciali
+    fluoro: Fluoropolimeri
+thermal:
+  label: Mappa termica
+  title: Dove ogni polimero rammollisce e fonde
+  intro: È il primo controllo su ogni lotto in arrivo. Una curva DSC con entrambi i punti di solito basta a riconoscere il polimero. Ogni riga porta alla sua pagina.
+  tg: Transizione vetrosa (Tg)
+  tm: Punto di fusione (Tm)
+  alt: Grafico delle temperature di transizione vetrosa e di fusione dei polimeri ad alte prestazioni. Gli stessi valori sono nei dati dei materiali.
+cta:
+  title: Hai scarti da vendere o cerchi un materiale?
+  text: Invia foto e una breve descrizione. Rispondiamo entro 24 ore.
+contact:
+  label: Contatti
+  title: Invia foto. Risposta entro 24 ore.
+  text: Bastano qualche foto dal telefono e una riga di testo. Il nome del grado aiuta, ma possiamo anche risalirvi noi.
+  email: E-mail
+  phone: Telefono
+  whatsapp: Invia foto con WhatsApp
+  response: Risposta
+  response_val: Entro 24 ore
+  plants: Sedi negli USA
+  shots_title: Quattro foto per un’offerta
+  shots:
+  - Tutto il lotto, per vedere la quantità
+  - Un primo piano con una moneta o un righello
+  - L’etichetta, il cartellino del fusto o la marcatura
+  - Tutto ciò che non è il polimero (metallo, schiuma, altre plastiche)
+  places:
+    hq: Sede e centro fibre tecniche
+    sumter: Stabilimento
+    charleston: Ufficio e posta
+form:
+  topic: Vorrei
+  topics:
+    sell: Vendere scarti
+    buy: Acquistare materiale
+    compound: Far sviluppare un compound
+    other: Altro
+  add_photos: Aggiungi foto del materiale
+  files_hint: Fino a 8 foto o PDF. Le immagini grandi vengono ridotte prima dell’invio.
+  take_photo: Scatta una foto
+  choose_files: Scegli i file
+  material: Materiale o grado
+  material_hint: Trucioli di PEEK 450G, Torlon 4301, sconosciuto …
+  quantity: Quantità
+  quantity_hint: 300 kg ora, 100 kg al mese
+  name: Nome
+  email: E-mail
+  company: Azienda
+  location: Dove si trova il materiale
+  location_hint: Città e Paese
+  message: Altre informazioni
+  message_hint: Forma, stato, contatto con altre sostanze, tempi
+  submit: Invia
+  privacy: Usiamo i tuoi dati solo per risponderti. <a href="/privacy/" hreflang="en">Privacy (in inglese)</a>
+  sending: Invio in corso …
+  remove: Rimuovi
+  copied: Copiato.
+  subject: Richiesta a IRM
+  err_required: Inserisci nome ed e-mail perché possiamo rispondere.
+  err_email: Controlla l’indirizzo e-mail.
+  err_files: Massimo 8 file e 20 MB in totale. Invia il resto per e-mail.
+  ok_title: Ricevuto
+  ok: Grazie. Il messaggio e le foto sono arrivati; rispondiamo entro 24 ore.
+  mail_title: Ancora un passaggio
+  mail_text: 'Il modulo non è riuscito a consegnare il messaggio. Il testo è pronto in un’e-mail: allega lì le foto e invia.'
+  mail_button: Apri l’e-mail
+  mail_share: Condividi con le foto
+  mail_copy: Copia il testo
+footer:
+  about: Acquirente, riciclatore e compounder di polimeri ad alte prestazioni e fibre tecniche. Dallo scarto alla specifica.
+  tools: Strumenti
+  data: Dati dei materiali
+  calc: Identifica lo scarto · calcolatore
+  services: Servizi
+  company: Azienda
+  links:
+    sell: Vendi scarti
+    recycling: Percorsi di riciclo
+    compounding: Compound
+    products: Prodotti finiti
+    byproducts: Sottoprodotti dei produttori
+    trading: Commercio di materiali
+    about: Chi è IRM
+    network: Rete globale
+    library: Biblioteca
+    faq: FAQ
+    contact: Contatti
+    privacy: Privacy
+  tm: Tutti i marchi appartengono ai rispettivi proprietari. IRM LLC e GCMG S.L. non sono affiliate ai fornitori citati in questo sito, né approvate da essi, né loro distributori autorizzati; i nomi commerciali servono solo a identificare i materiali.
+  rights: Tutti i diritti riservati.
+  group: Parte del gruppo GCMG, Global Consulting & Manufacturing Group
+# Polymer explorer words and photo captions; anything missing here is shown in English.
+terms:
+  Density: Densità
+  Density GF33: Densità GF33
+  Morphology: Morfologia
+  Amorphous: Amorfo
+  Oxygen index: Indice di ossigeno
+  Tensile strength: Resistenza a trazione
+  Tensile modulus: Modulo a trazione
+  Compressive strength: Resistenza a compressione
+  Key variable: Variabile chiave
+  T/I ratio: Rapporto T/I
+  Does not melt: Non fonde
+  Long-term use: Uso prolungato
+  Service: Esercizio
+  Processing: Lavorazione
+  Structure: Struttura
+  Crosslinked: Reticolato
+  Cryogenic grinding: Macinazione criogenica
+  Route: Percorso
+  Melt: Fusione
+  Flammability: Infiammabilità
+  Inherently FR: Autoestinguente per natura
+  Fluorine Viton™ A: Fluoro Viton™ A
+  Fluorine Viton™ F: Fluoro Viton™ F
+  to: fino a
+  easy flow: alta scorrevolezza
+  standard: standard
+  high viscosity: alta viscosità
+  low flow: bassa fluidità
+  high flow: alta fluidità
+  medium: medio
+  unfilled: non caricato
+  graphite + PTFE: grafite + PTFE
+  aircraft and 3D printing: aeronautica e stampa 3D
+  carbon filled: caricato carbonio
+  glass filled: caricato vetro
+  lubricated: lubrificato
+  stock shapes: semilavorati
+  sintered: sinterizzato
+  15% graphite: 15% grafite
+  40% graphite: 40% grafite
+  Bearing grades: Gradi per cuscinetti
+  Carbon-fiber grades: Gradi con fibra di carbonio
+  Glass-, carbon-, bronze-filled: Caricato vetro, carbonio, bronzo
+  Micropowder: Micropolvere
+  Molding powders: Polveri da stampaggio
+  Skived film and sheet: Film e lastra sfogliati
+  Rods: Barre
+  Fire blankets: Coperte antifiamma
+  Yarn: Filato
+  Carbon: Carbonio
+photos:
+  aramid-creel: Cantra di para-aramide prima del bagno di oversize
+  cf-bobbins: Bobine di fibra di carbonio all’arrivo
+  hybrid-jar: Fasci ibridi carbonio / para-aramide, con oversize e tagliati
+  cf-chopped: Fibra di carbonio tagliata con precisione
+  aramid-oversized: Pellet di para-aramide con oversize

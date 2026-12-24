@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block main %}
+{% include '_pagehead.html' %}
+{% set s = page.get('steps') %}
+<section class="section" id="how"><div class="wrap">{{ m.head(s.eyebrow, s.title, s.intro) }}
+<ol class="steps">{% for i in s['items'] %}<li><p class="card-n">0{{ loop.index }}</p><h3>{{ i.title }}</h3><p>{{ i.text }}</p></li>{% endfor %}</ol></div></section>
+{% set b = page.get('buy_table') %}
+<section class="section alt" id="what"><div class="wrap">{{ m.head(b.eyebrow, b.title, b.intro) }}
+<div class="table-wrap" role="region" tabindex="0" aria-label="{{ b.caption }}"><table class="data stack buy"><thead><tr>{% for c in b.columns %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead><tbody>
+{% for r in b.rows %}<tr><th scope="row"><a href="{{ link(r.url, lang) }}"{% if is_en(r.url, lang) %} hreflang="en"{% endif %}>{{ r.polymer }}</a></th><td data-l="{{ b.columns[1] }}">{{ r.forms }}</td><td data-l="{{ b.columns[2] }}">{{ r.notes }}</td><td data-l="{{ b.columns[3] }}" class="num">{{ r.lot }}</td></tr>{% endfor %}
+</tbody></table></div><p class="fine">{{ b.note|md }}</p></div></section>
+{% set p = page.get('prepare') %}{% set w = page.get('why') %}
+<section class="section" id="prepare"><div class="wrap split"><div>{{ m.head(p.eyebrow, p.title) }}<div class="prose">{{ p.body|mdblock }}</div></div>
+<div class="box"><p class="mini">{{ w.title }}</p><dl class="facts">{% for k, v in w['items'] %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl></div></div></section>
+{% set c = page.get('contact') %}
+{{ m.contact_block(t, lang, page, title=c.title, text=c.text) }}
+{% endblock %}

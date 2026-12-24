@@ -1,0 +1,15 @@
+{# Head of every inner page: breadcrumb, title, lead, actions, optional photo or data plate #}
+<section class="phead"><div class="wrap phead-grid{{ ' has-side' if page.get('photo') or page.get('plate') }}">
+<div class="phead-l">
+<nav class="crumbs" aria-label="{{ t.breadcrumb }}"><a href="{{ link('/', lang) }}">{{ t.home }}</a>{% for c in page.get('crumbs', []) %}<i>/</i><a href="{{ link(c, lang) }}">{{ page_for(c, lang).get('short') or page_for(c, lang).get('title') }}</a>{% endfor %}<i>/</i><span aria-current="page">{{ page.get('short') or page.get('title') }}</span></nav>
+<p class="label">{{ page.get('eyebrow') or page.get('short') }}</p>
+<h1 class="h1">{{ page.get('h1') or page.get('title') }}{% if (page.get('h1') or page.get('title'))[-1] not in '?!.？。' and lang not in ('zh', 'ja') %}<span class="stop">.</span>{% endif %}</h1>
+{% if page.get('lead') %}<p class="lead">{{ page.get('lead')|md }}</p>{% endif %}
+{% if page.get('actions') %}{{ m.actions(page.get('actions'), lang) }}{% elif page.get('template') == 'material' %}{{ m.actions([{'label': t.send_photos, 'url': '#inquiry'}, {'label': t.data.label, 'url': '#data' if page.get('rows') else '#deal'}], lang) }}{% endif %}
+</div>
+{% if page.get('plate') %}{% set pl = page.get('plate') %}
+<aside class="plate" aria-label="{{ pl.title }}"><p class="plate-t">{{ pl.title }}</p><p class="plate-s">{{ pl.sub }}</p>
+<dl>{% for k, v in pl.rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>
+{% if pl.src is defined %}<p class="plate-src"><a href="{{ link('/materials-data/', lang) }}#{{ pl.src }}">{{ t.data.see_sources }}</a></p>{% endif %}</aside>
+{% elif page.get('photo') %}{{ m.photo(page.get('photo'), eager=True) }}{% endif %}
+</div></section>

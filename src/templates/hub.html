@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block main %}
+{% include '_pagehead.html' %}
+{% if page.get('hub') == 'polymers' %}
+<section class="section"><div class="wrap">{{ m.explorer(t, lang) }}</div></section>
+<section class="section alt" id="thermal"><div class="wrap">{{ m.head(t.thermal.label, t.thermal.title, t.thermal.intro) }}{{ m.thermal_map(t, lang) }}</div></section>
+{% endif %}
+{% if page.get('cards') %}<section class="section"><div class="wrap">
+{% if page.get('cards_title') %}{{ m.head(page.get('cards_label', ''), page.get('cards_title'), page.get('cards_intro', '')) }}{% endif %}
+<div class="fiber-grid big">{% for c in page.get('cards') %}<a class="fcard" href="{{ link(c.url, lang) }}">{% if c.fig is defined %}<div class="fig"><b>{{ c.fig.v }}</b><span>{{ c.fig.k }}</span></div>{% elif c.photo is defined %}{{ m.photo(c.photo, sizes='(max-width: 700px) 100vw, 33vw', cap=False) }}{% endif %}<div><h2 class="h3">{{ c.title }}</h2><p>{{ c.text|md }}</p>{% if c.tags is defined %}<ul class="tags">{% for g in c.tags %}<li>{{ g }}</li>{% endfor %}</ul>{% endif %}</div></a>{% endfor %}</div>
+</div></section>{% endif %}
+{% if page.body_html %}<section class="section alt"><div class="wrap narrow"><div class="prose">{{ page.body_html }}</div></div></section>{% endif %}
+{% if page.get('hub') == 'fibers' %}<section class="section" id="data"><div class="wrap">{{ m.head(t.data.label, t.data.caption_fibers, t.data.note) }}{{ m.fiber_table(materials.fibers, t, lang) }}</div></section>{% endif %}
+{% include '_related.html' %}
+{% include '_cta.html' %}
+{% endblock %}

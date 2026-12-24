@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% set groups = page.get('groups') or faq.groups %}
+{% block schema %}{% set all = [] %}{% for g in groups %}{% set _ = all.extend(g['items']) %}{% endfor %}{{ m.faq_schema(all) }}{% endblock %}
+{% block main %}
+{% include '_pagehead.html' %}
+{% for g in groups %}<section class="section tight{{ ' alt' if loop.index is odd }}" id="{{ g.id }}"><div class="wrap narrow">{% if g.title %}<h2 class="title">{{ g.title }}</h2>{% endif %}{{ m.faq_list(g['items']) }}</div></section>{% endfor %}
+{% include '_cta.html' %}
+{% endblock %}

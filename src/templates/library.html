@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block main %}
+{% include '_pagehead.html' %}
+<section class="section"><div class="wrap"><div class="grid3">
+{% for p in children('/library/') %}<a class="card link" href="{{ p.url }}"><p class="card-k">{{ p.get('kicker') }}</p><h2 class="h3">{{ p.get('short') or p.get('title') }}</h2><p>{{ p.get('summary') }}</p></a>{% endfor %}
+<a class="card link" href="/materials-data/"><p class="card-k">Reference</p><h2 class="h3">Materials data with sources</h2><p>{{ page_for('/materials-data/').get('summary') }}</p></a>
+<a class="card link" href="/tools/"><p class="card-k">Tools</p><h2 class="h3">Identify scrap · compound calculator</h2><p>{{ page_for('/tools/').get('summary') }}</p></a>
+<a class="card link" href="/faq/"><p class="card-k">Answers</p><h2 class="h3">Frequently asked questions</h2><p>{{ page_for('/faq/').get('summary') }}</p></a>
+</div></div></section>
+{% include '_cta.html' %}
+{% endblock %}

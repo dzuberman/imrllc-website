@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block main %}
+{% include '_pagehead.html' %}
+<section class="section" id="thermal"><div class="wrap">{{ m.head(t.thermal.label, t.thermal.title, t.thermal.intro) }}{{ m.thermal_map(t, lang) }}</div></section>
+{% for f in materials.families %}<section class="section{{ ' alt' if loop.index is odd }} tight" id="{{ f.id }}"><div class="wrap">{{ m.head(t.explorer.cats[f.cat], t.data.fams[f.id], f.intro if lang == 'en' else '') }}{{ m.sources_table(f.rows, t, lang) }}</div></section>{% endfor %}
+<section class="section tight" id="fibers"><div class="wrap">{{ m.head(t.nav.fibers, t.data.caption_fibers) }}{{ m.fiber_table(materials.fibers, t, lang) }}</div></section>
+<section class="section alt tight"><div class="wrap narrow"><div class="prose">{{ page.body_html }}</div></div></section>
+{% include '_cta.html' %}
+{% endblock %}

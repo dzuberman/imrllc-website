@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block schema %}{% if page.get('faq') %}{{ m.faq_schema(page.get('faq')) }}{% endif %}{% endblock %}
+{% block main %}
+{% include '_pagehead.html' %}
+<section class="section"><div class="wrap body-grid">
+<div class="prose">{{ page.body_html }}</div>
+<aside class="side">
+{% if page.get('facts') %}<div class="box"><p class="mini">{{ t.at_a_glance }}</p><dl class="facts">{% for k, v in page.get('facts') %}<div><dt>{{ k }}</dt><dd>{{ v|md }}</dd></div>{% endfor %}</dl></div>{% endif %}
+{% if page.toc|length > 2 %}<nav class="box toc" aria-label="{{ t.on_page }}"><p class="mini">{{ t.on_page }}</p><ul>{% for id, n in page.toc %}<li><a href="#{{ id }}">{{ n|safe }}</a></li>{% endfor %}</ul></nav>{% endif %}
+{% if page.get('cta', True) %}<div class="box box-cta"><p class="mini">{{ t.cta.title }}</p><p>{{ t.cta.text }}</p><a class="btn btn-primary" href="{{ link('/contact/', lang) }}{% if page.get('m') %}?m={{ page.get('m')|urlencode }}{% endif %}#inquiry">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a><a class="plainlink" href="mailto:{{ site.email }}">{{ site.email }}</a></div>{% endif %}
+</aside>
+</div></section>
+{% if page.get('gallery') %}<section class="section alt"><div class="wrap"><div class="gallery">{% for g in page.get('gallery') %}{{ m.photo(g, sizes='(max-width: 700px) 100vw, 33vw') }}{% endfor %}</div></div></section>{% endif %}
+{% if page.get('faq') %}<section class="section"><div class="wrap narrow">{{ m.head('FAQ', page.get('faq_title') or t.faq_title) }}{{ m.faq_list(page.get('faq')) }}</div></section>{% endif %}
+{% include '_related.html' %}
+{% endblock %}

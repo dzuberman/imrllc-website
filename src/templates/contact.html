@@ -1,0 +1,6 @@
+{% extends 'base.html' %}
+{% block main %}
+<section class="phead slim"><div class="wrap"><nav class="crumbs" aria-label="{{ t.breadcrumb }}"><a href="{{ link('/', lang) }}">{{ t.home }}</a><i>/</i><span aria-current="page">{{ page.get('short') }}</span></nav><h1 class="h1">{{ page.get('h1') }}<span class="stop">.</span></h1><p class="lead">{{ page.get('lead') }}</p></div></section>
+{{ m.contact_block(t, lang, page) }}
+<section class="section alt"><div class="wrap"><div class="grid3">{% for k in ['hq', 'sumter', 'charleston'] %}{% set a = site.addresses[k] %}<div class="card"><p class="card-k">{{ t.contact.places[k] }}</p><h3>{{ a.city }}, {{ a.region }}</h3><p>{{ a.name }}<br>{{ a.street }}<br>{{ a.city }}, {{ a.region }} {{ a.postal }}, USA</p></div>{% endfor %}</div></div></section>
+{% endblock %}

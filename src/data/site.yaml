@@ -1,0 +1,65 @@
+# IRM site configuration — edit here, then rebuild.
+# Fields left empty are hidden on the site (phone, WhatsApp, LinkedIn).
+base_url: https://irmllc.co
+name: International Resources Manufacturing LLC
+short_name: IRM LLC
+brand: IRM
+group_name: Global Consulting & Manufacturing Group
+group_short: GCMG
+group_url: https://gcmg.eu/
+
+email: info@irmllc.co
+phone: ""            # e.g. "+1 801 555 0100" — appears in the footer, contact page and mobile bar when set
+phone_href: ""       # e.g. "tel:+18015550100"
+whatsapp: ""         # e.g. "https://wa.me/18015550100" — appears next to "Send photos" when set
+linkedin: ""         # e.g. "https://www.linkedin.com/company/…"
+
+addresses:
+  hq: {label: Headquarters, name: IRM LLC, street: "881 W. Baxter Dr., Suite 100", city: South Jordan, region: UT, postal: "84095", country: US}
+  sumter: {label: Plant, name: "IRM LLC, Sumter plant", street: 2075 Lynette Drive, city: Sumter, region: SC, postal: "29154", country: US}
+  charleston: {label: Office and mail, name: IRM LLC, street: "6650 Rivers Ave, Ste 105, PMB #245157", city: North Charleston, region: SC, postal: "29406", country: US}
+
+form_endpoint: /api/inquiry
+turnstile_site_key: ""   # Cloudflare Turnstile site key; leave empty to switch the check off
+
+languages:
+  - {code: en, name: English, label: EN, hreflang: en}
+  - {code: de, name: Deutsch, label: DE, hreflang: de}
+  - {code: fr, name: Français, label: FR, hreflang: fr}
+  - {code: it, name: Italiano, label: IT, hreflang: it}
+  - {code: es, name: Español, label: ES, hreflang: es}
+  - {code: pt, name: Português, label: PT, hreflang: pt}
+  - {code: zh, name: 中文, label: 中文, hreflang: zh-Hans}
+  - {code: ja, name: 日本語, label: 日本語, hreflang: ja}
+  - {code: ko, name: 한국어, label: 한국어, hreflang: ko}
+
+# Top navigation. Keep it flat: no dropdown menus.
+nav:
+  - {t: polymers, url: /polymers/}
+  - {t: fibers, url: /fibers/}
+  - {t: recycling, url: /recycling/}
+  - {t: compounding, url: /compounding/}
+  - {t: products, url: /products/}
+  - {t: library, url: /library/}
+  - {t: about, url: /about/}
+
+# Grade ticker under the hero (label, page)
+ticker:
+  - [PEEK · 450G, 1]
+  - [PEEK · CF30, 0]
+  - [PEKK · Kepstan®, 0]
+  - [PEI · Ultem®, 0]
+  - [PAI · Torlon®, 1]
+  - [PI · Vespel®, 0]
+  - [PBI · Celazole®, 0]
+  - [PPSU · Radel®, 0]
+  - [PPS · Ryton®, 0]
+  - [PVDF · Kynar®, 0]
+  - [PFA · high purity, 1]
+  - [PTFE · micropowder, 0]
+  - [LCP · Vectra®, 0]
+  - [PBO · Zylon®, 1]
+  - [Para-aramid · Kevlar®, 0]
+  - [Preox · OPAN, 0]
+  - [Carbon fiber · T700S, 1]
+  - [PA9T · Genestar®, 0]

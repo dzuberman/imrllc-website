@@ -1,0 +1,216 @@
+# Polymer explorer (home page and /polymers/). Numbers follow materials.yaml — change them there first.
+# core: true = also shown in the shorter explorer on the home page.
+categories:
+  - {id: aromatics, name: Aromatics}
+  - {id: fluoropolymers, name: Fluoropolymers}
+  - {id: polyamides, name: Polyamides}
+  - {id: polyketones, name: Aliphatic polyketones}
+  - {id: polyesters, name: Polyesters}
+  - {id: elastomers, name: Fluoroelastomers}
+
+items:
+  - cat: aromatics
+    core: true
+    flagship: true
+    name: PEEK
+    full: Polyether ether ketone — VICTREX® · KetaSpire® · VESTAKEEP®
+    url: /polymers/peek/
+    props: [[Tg, "143 °C"], [Tm, "343 °C"], [HDT 1.8 MPa, "152 °C"], [Density, "1.30 g/cm³"]]
+    text: "The reference semi-crystalline high-performance thermoplastic, and the scrap stream we see most: swarf, rod ends, runners and purge. With 30% carbon fiber, tensile strength rises to 265 MPa and heat deflection temperature to 336 °C."
+    grades: ["VICTREX® 150G · easy flow", "VICTREX® 450G · standard", "VICTREX® 450CA30 · CF30", "VICTREX® 650G · high viscosity", "KetaSpire® KT-820 · low flow", "KetaSpire® KT-880 · high flow", "VESTAKEEP® 2000 G · medium", "VESTAKEEP® 4000 G · high viscosity", "Bearing grades · CF/PTFE/graphite"]
+  - cat: aromatics
+    core: true
+    name: PEKK
+    full: Polyether ketone ketone — Kepstan®
+    url: /polymers/pekk-paek/
+    props: [[Tg, "158–165 °C"], [Tm, "325–360 °C"], [Key variable, "T/I ratio"], [Density, "1.27–1.29 g/cm³"]]
+    text: "The terephthalic-to-isophthalic ratio sets melting point and crystallization speed. The 6000 series crystallizes so slowly that it behaves as an amorphous polymer; the 8000 series crystallizes fastest and melts at 355–360 °C."
+    grades: ["Kepstan® 6000 series", "Kepstan® 7000 series", "Kepstan® 8000 series", "Carbon-fiber grades"]
+  - cat: aromatics
+    name: PEK · PEKEKK
+    full: Higher-ketone PAEKs — VICTREX HT™ · VICTREX ST™
+    url: /polymers/pekk-paek/#pek
+    props: [[Tg PEK, "152 °C"], [Tm PEK, "373 °C"], [Tm PEKEKK, "387 °C"], [Density, "1.30 g/cm³"]]
+    text: "More ketone in the backbone means a higher melting point at the same density as PEEK. DSC separates them from PEEK in minutes."
+    grades: ["VICTREX HT™ G22 · PEK", "VICTREX ST™ G45 · PEKEKK"]
+  - cat: aromatics
+    name: LMPAEK · PAEK copolymers
+    full: Low-melt PAEK — VICTREX® LMPAEK · AvaSpire®
+    url: /polymers/pekk-paek/#lmpaek
+    props: [[Tg, "153 °C"], [Tm LMPAEK, "305 °C"], [Tm AV-651, "345 °C"], [Density, "1.25–1.29 g/cm³"]]
+    text: "LMPAEK melts about 40 °C below PEEK, which widens the window for composites and additive manufacturing. AvaSpire® AV-651 melts at 345 °C, almost on top of PEEK, so its label matters."
+    grades: ["VICTREX® LMPAEK 101", "VICTREX® AE 250 · composite tape", "AvaSpire® AV-651"]
+  - cat: aromatics
+    core: true
+    flagship: true
+    name: PEI
+    full: Polyetherimide — ULTEM®
+    url: /polymers/pei-ultem/
+    props: [[Tg, "217 °C"], [Morphology, Amorphous], [Oxygen index, "47%"], [Density, "1.27 g/cm³"]]
+    text: "Amorphous, amber and inherently flame-retardant. It melts and reprocesses well, and is easily mistaken for the sulfones, which share its color."
+    grades: ["ULTEM® 1000 · unfilled", "ULTEM® 1010", "ULTEM® 2300 · GF30", "ULTEM® 9085 · aircraft and 3D printing"]
+  - cat: aromatics
+    core: true
+    flagship: true
+    name: PAI
+    full: Polyamide-imide — Torlon®
+    url: /polymers/pai-torlon/
+    props: [[Tg, "275 °C"], [Tensile strength, "165 MPa"], [Tensile modulus, "4.1 GPa"], [Density, "1.41 g/cm³"]]
+    text: "Molded as a thermoplastic, then post-cured for its final strength. Uncured scrap can be melted again; cured scrap is milled to powder. Keeping the two apart decides its value."
+    grades: ["Torlon® 4203L · unfilled", "Torlon® 4301 · graphite + PTFE", "Torlon® 5030 · GF30", "Torlon® 7130 · CF30"]
+  - cat: aromatics
+    core: true
+    flagship: true
+    name: Polyimide · TPI
+    full: Thermoset PI — Vespel® · Kapton® · thermoplastic PI — AURUM®
+    url: /polymers/polyimide-vespel/
+    props: [[Vespel® SP, Does not melt], [Long-term use, "to 260 °C"], [Tg TPI, "250 °C"], [Tm TPI, "388 °C"]]
+    text: "Thermoset polyimide does not melt: swarf and offcuts are milled at ambient temperature into fine powder for wear and temperature-resistant compounds. Thermoplastic polyimide goes through the extruder."
+    grades: ["Vespel® SP-1 · unfilled", "Vespel® SP-21 · 15% graphite", "Vespel® SP-22 · 40% graphite", "Vespel® SP-211 · graphite + PTFE", "Vespel® SCP-5000", "AURUM® JCN3030", "Kapton® HN film"]
+  - cat: aromatics
+    core: true
+    flagship: true
+    name: PBI
+    full: Polybenzimidazole — Celazole®
+    url: /polymers/pbi-celazole/
+    props: [[Tg DMA, "427 °C"], [HDT 1.8 MPa, "435 °C"], [Compressive strength, "390 MPa"], [Density, "1.3 g/cm³"]]
+    text: "The highest glass transition of any commercial unfilled polymer. Sintered, never injection molded in pure form; its swarf is recovered as powder. PBI/PEEK blends (T-series) are the melt-processable exception."
+    grades: ["Celazole® U-60 · sintered", "Celazole® TU-60 · PBI/PEEK", "Celazole® TF-60C · carbon filled", "Celazole® TF-60V · glass filled", "Celazole® TL-60 · lubricated"]
+  - cat: aromatics
+    core: true
+    name: PSU · PESU · PPSU
+    full: Sulfone polymers — Udel® · Veradel® · Radel® · Ultrason®
+    url: /polymers/psu-pesu-ppsu/
+    props: [[Tg PSU, "185 °C"], [Tg PESU, "220 °C"], [Tg PPSU, "220 °C"], [Density, "1.24 / 1.37 / 1.29"]]
+    text: "Transparent amber, resistant to hot water and steam. All three look alike in a bin; glass transition and density tell them apart."
+    grades: ["Udel® P-1700", "Udel® P-3500", "Veradel® 3000 series", "Radel® R-5000", "Ultrason® S 2010", "Ultrason® E 2010", "Ultrason® P 3010"]
+  - cat: aromatics
+    core: true
+    name: PPS
+    full: Polyphenylene sulfide — Ryton® · FORTRON® · TORELINA™
+    url: /polymers/pps/
+    props: [[Tg, "88 °C"], [Tm, "282 °C"], [Flammability, Inherently FR], [Density, "1.35 g/cm³"]]
+    text: "Chemical-resistant and dimensionally stable; most of it is sold filled. Stock-shape ends, rings and glass- or carbon-filled runners are recycled as compounds."
+    grades: ["Ryton® R-4 · GF40", "FORTRON® 0203 · unfilled", "FORTRON® 1140L4 · GF40", "TORELINA™ A900", "Techtron® · stock shapes"]
+  - cat: aromatics
+    core: true
+    name: LCP
+    full: Liquid crystal polymer — VECTRA® · ZENITE® · XYDAR® · SUMIKASUPER®
+    url: /polymers/lcp/
+    props: [[Tm A950, "280 °C"], [Tensile modulus, "10.6 GPa"], [HDT 1.8 MPa, "180 °C"], [Density, "1.40 g/cm³"]]
+    text: "Flows into walls thinner than a credit card and keeps its shape through soldering. Producer lumps, sprues and connector runners are assessed grade by grade."
+    grades: ["VECTRA® A950 · unfilled", "VECTRA® A130 · GF30", "VECTRA® E130i · GF30", "ZENITE® 6130", "XYDAR® G-930", "SUMIKASUPER® E series"]
+
+  - cat: fluoropolymers
+    core: true
+    name: PTFE
+    full: Polytetrafluoroethylene — Teflon™ · Fluon® · POLYFLON™
+    url: /polymers/ptfe/
+    props: [[Tm, "327 °C"], [Service, "to 260 °C"], [Oxygen index, ">95%"], [Density, "2.13–2.22 g/cm³"]]
+    text: "Too viscous to extrude even above its melting point. Skived film, chips and offcuts are reduced in molecular weight and jet-milled to micropowder for compounds, coatings and inks."
+    grades: ["Molding powders", "Skived film and sheet", "Glass-, carbon-, bronze-filled", "Micropowder"]
+  - cat: fluoropolymers
+    core: true
+    name: PVDF
+    full: Polyvinylidene fluoride — Kynar® · Solef®
+    url: /polymers/pvdf/
+    props: [[Tg, "−40 °C"], [Tm, "168 °C"], [Processing, Melt], [Density, "1.77–1.79 g/cm³"]]
+    text: "The easiest fluoropolymer to melt-reprocess: pipe, sheet, film trim, pump parts and pellets. Homopolymer and flexible copolymer grades stay separate."
+    grades: ["Kynar® 740", "Kynar® 720", "Kynar Flex® copolymers", "Solef® 1008", "Solef® 6010", "KF Polymer W#1100"]
+  - cat: fluoropolymers
+    name: PFA · FEP
+    full: Perfluoroalkoxy · fluorinated ethylene propylene — Teflon™ · NEOFLON™ · Hyflon®
+    url: /polymers/pfa-fep-etfe-ectfe/
+    props: [[Tm PFA, "305 °C"], [Tm FEP, "260 °C"], [Service PFA / FEP, "260 / 205 °C"], [Density, "2.14–2.15 g/cm³"]]
+    text: "Fully fluorinated and melt-processable. Semiconductor tubing, valves, wafer carriers and wire scrap keep their value when grade and cleanliness are known."
+    grades: ["Teflon™ PFA 440HP", "NEOFLON™ PFA AP series", "Hyflon® MFA", "Teflon™ FEP 100", "NEOFLON™ FEP NP series"]
+  - cat: fluoropolymers
+    name: ETFE · ECTFE
+    full: Ethylene copolymers — Tefzel™ · Fluon® ETFE · Halar®
+    url: /polymers/pfa-fep-etfe-ectfe/#etfe-ectfe
+    props: [[Tm ETFE, "255–280 °C"], [Tm ECTFE, "238 °C"], [Service, "to 150 °C"], [Density, "1.7 / 1.68 g/cm³"]]
+    text: "Tougher and lighter than the perfluorinated grades. Architectural ETFE film, wire insulation and ECTFE coating powder are typical streams."
+    grades: ["Tefzel™ 200", "Fluon® ETFE", "NEOFLON™ ETFE", "Halar® 500LC", "Halar® 6014 · powder"]
+  - cat: fluoropolymers
+    name: PCTFE
+    full: Polychlorotrifluoroethylene — NEOFLON™
+    url: /polymers/pfa-fep-etfe-ectfe/#pctfe
+    props: [[Tm, "212 °C"], [Moisture barrier, Very high], [Processing, Melt], [Density, "2.13 g/cm³"]]
+    text: "Used for cryogenic seals and pharmaceutical blister film. Machined offcuts and seat rings are bought case by case."
+    grades: ["NEOFLON™ M-300H", "NEOFLON™ M-400H"]
+
+  - cat: polyamides
+    core: true
+    name: PPA · PA6T · PA9T · PA10T
+    full: Semi-aromatic polyamides — Amodel® · Genestar™ · Zytel® HTN · Vestamid® HTplus
+    url: /polymers/ppa-specialty-polyamides/
+    props: [[Tg PA9T, "125 °C"], [Tm PA9T, "306 °C"], [Tm PPA GF33, "327 °C"], [Density GF33, "1.45 g/cm³"]]
+    text: "Aromatic rings lift melting point and cut water uptake against standard nylon. Lumps, off-spec pellets and glass-filled runners from connectors and engine parts."
+    grades: ["Amodel® AE-4133 · GF33", "Amodel® A-1133 HS", "Zytel® HTN 51G35 · GF35", "Genestar™ GN2330", "Genestar™ N1000A"]
+  - cat: polyamides
+    name: PA46
+    full: Polyamide 46 — Stanyl®
+    url: /polymers/ppa-specialty-polyamides/#pa46
+    props: [[Tg, "75 °C"], [Tm, "295 °C"], [Moisture uptake, "3.7%"], [Density, "1.18 g/cm³"]]
+    text: "The highest-melting aliphatic polyamide in common use, chosen for gears and connectors that run hot."
+    grades: ["Stanyl® TW341", "Stanyl® TW200F6 · GF30", "Stanyl® TE250F6"]
+  - cat: polyamides
+    name: PA11 · PA12 · PA610 · PA1010
+    full: Long-chain polyamides — Rilsan® · Vestamid® · Grilamid®
+    url: /polymers/ppa-specialty-polyamides/#long-chain
+    props: [[Tm PA11, "189 °C"], [Tm PA12, "178 °C"], [Bio-based PA11, "98%"], [Density, "1.01–1.03 g/cm³"]]
+    text: "Flexible, low-moisture polyamides for fuel and air lines, cable jackets and powder-bed printing. Several come from castor oil. They need spectroscopy to tell apart."
+    grades: ["Rilsan® BMNO · PA11", "Rilsan® BESNO P40", "Vestamid® L2101F · PA12", "Grilamid® L25", "Vestosint® · powder", "Vestamid® Terra"]
+  - cat: polyamides
+    name: MXD6 · transparent PA · PEBA
+    full: Specialty polyamides — Reny™ · Ixef® · Grilamid® TR · Trogamid® · Pebax®
+    url: /polymers/ppa-specialty-polyamides/#specialty
+    props: [[MXD6, High stiffness], [TR-PA, Clear], [PEBA, Elastomeric], [Assessment, Case by case]]
+    text: "Barrier and high-glass structural grades, clear optical grades and elastic block copolymers. Small streams with their own buyers."
+    grades: ["Reny™ 1022 · GF50", "Ixef® 1022 · GF50", "Grilamid® TR 90", "Trogamid® CX7323", "Pebax® 2533–7233"]
+
+  - cat: polyketones
+    name: PK
+    full: Aliphatic polyketone — POKETONE®
+    url: /polymers/polyketone-polyesters/
+    props: [[Tm, "222 °C"], [Moisture at 50% RH, "0.5%"], [Wear, Low friction], [Density, "1.24 g/cm³"]]
+    text: "Made from carbon monoxide, ethylene and propylene. Quiet gears, fuel contact and impact resistance; no relation to PEEK beyond the ketone group."
+    grades: ["POKETONE® M330F", "POKETONE® M630A", "POKETONE® · GF grades"]
+
+  - cat: polyesters
+    name: PET-P · PBT
+    full: Semi-crystalline polyesters — Ertalyte® · Ultradur® · Crastin® · VALOX®
+    url: /polymers/polyketone-polyesters/#pet-pbt
+    props: [[Tm PET-P, "255 °C"], [Tm PBT, "223 °C"], [Water uptake PBT, "0.5%"], [Density, "1.39 / 1.30 g/cm³"]]
+    text: "Machining stock and connector resin. PET-P swarf from wear parts and glass-filled PBT runners are the common streams."
+    grades: ["Ertalyte® PET-P", "Ertalyte® TX", "Rynite® 530 · GF30", "Ultradur® B 4500", "Crastin® · GF30", "VALOX® 325"]
+  - cat: polyesters
+    name: PCT · PEN
+    full: High-temperature polyesters — Thermx® · Kaladex® · Teonex®
+    url: /polymers/polyketone-polyesters/#pct-pen
+    props: [[HDT PCT GF30, "262 °C"], [Tm PEN, "269 °C"], [Tg PEN, "121 °C"]]
+    text: "PCT survives lead-free soldering in LED and connector housings. PEN film is stiffer than PET film and runs hotter in motors and flexible circuits."
+    grades: ["Thermx® CG033 · GF30", "Kaladex® film", "Teonex® film"]
+  - cat: polyesters
+    name: PETG · PCTG
+    full: Amorphous copolyesters — Eastar™ · SKYGREEN® · Tritan™
+    url: /polymers/polyketone-polyesters/#copolyesters
+    props: [[Morphology, Amorphous], [Density Tritan™, "1.18 g/cm³"], [Modulus Tritan™, "1.55 GPa"], [Drying, Essential]]
+    text: "Clear and tough, and unable to crystallize in normal use. Sheet trim and skeleton scrap must be kept away from standard PET."
+    grades: ["Eastar™ 6763 · PETG", "SKYGREEN® · PETG", "Tritan™ TX1001"]
+
+  - cat: elastomers
+    core: true
+    name: FKM · FEPM
+    full: Fluoroelastomers — Viton™ · Tecnoflon® · DAI-EL™ · AFLAS®
+    url: /polymers/fkm-ffkm/
+    props: [[Structure, Crosslinked], [Fluorine Viton™ A, "66%"], [Fluorine Viton™ F, "70%"], [Route, Cryogenic grinding]]
+    text: "Cured rubber cannot be melted. Flash, rejected O-rings and gaskets are ground cryogenically into powder for reuse as filler."
+    grades: ["Viton™ A · 66% F", "Viton™ B · 68% F", "Viton™ F · 70% F", "Tecnoflon®", "AFLAS® · FEPM"]
+  - cat: elastomers
+    name: FFKM
+    full: Perfluoroelastomers — Kalrez® · Chemraz® · Simriz® · Perlast®
+    url: /polymers/fkm-ffkm/#ffkm
+    props: [[Structure, Crosslinked], [Kalrez® 7075, "to 327 °C"], [Value, Very high], [Lots, Case by case]]
+    text: "The most expensive elastomers in regular use. Rejected parts, flash and cleaned used seals are assessed case by case."
+    grades: ["Kalrez® 7075", "Chemraz® 505", "Simriz®", "Perlast®"]

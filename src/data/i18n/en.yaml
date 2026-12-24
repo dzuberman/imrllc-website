@@ -1,0 +1,118 @@
+skip: Skip to content
+menu: Menu
+language: Language
+home: Home
+breadcrumb: Breadcrumb
+send_photos: Send photos
+on_page: On this page
+at_a_glance: At a glance
+related: Related pages
+route: Route
+faq_title: Questions we get
+nav: {polymers: Polymers, fibers: Fibers, recycling: Recycling, compounding: Compounding, products: Products, library: Library, about: About}
+fibers: {carbon: Carbon fiber, aramid: "Para-aramid · Kevlar®", pbo: "PBO · Zylon®", preox: Preox · oxidized PAN, other: Other technical fibers}
+explorer:
+  filter: Filter by family
+  all: All
+  grades: Typical grades and forms
+  open: Data, scrap forms and recycling
+  quote: Quote this material
+  cats: {aromatics: Aromatics, fluoropolymers: Fluoropolymers, polyamides: Polyamides, polyketones: Aliphatic polyketones, polyesters: Polyesters, elastomers: Fluoroelastomers}
+deal:
+  buy: We buy
+  supply: We supply
+  route: How it is recycled
+  lot: "Typical minimum lot:"
+data:
+  label: Data
+  title: Reference values with sources
+  note: Typical values from the producers' own datasheets. They identify a material; they are not a specification for recycled lots, which ship with their own test results.
+  more: 'All families side by side: <a href="/materials-data/">materials data</a>. Unknown material? Try the <a href="/tools/">scrap identification tool</a>.'
+  see_sources: Values and sources
+  caption: Polymer reference values
+  caption_fibers: Fiber reference values
+  polymer: Polymer
+  fiber: Fiber
+  grade: Reference grade
+  density: Density
+  other: Other values
+  source: Source
+  strength: Tensile strength
+  modulus: Tensile modulus
+  elongation: Elongation
+  heat: Heat and flame
+  fams: {paek: PAEK family, imidized: Polyimides · PEI · PAI · PBI, sulfones: Sulfone polymers, others: PPS and LCP, polyamides: Specialty polyamides, polyketone: Aliphatic polyketone, polyesters: Specialty polyesters, fluoro: Fluoropolymers}
+thermal:
+  label: Thermal map
+  title: Where each polymer softens and melts
+  intro: The first thing we check on an incoming lot. A DSC curve that shows both points usually names the polymer. Select a row for its page.
+  tg: Glass transition (Tg)
+  tm: Melting point (Tm)
+  alt: Chart of glass transition and melting temperatures of high-performance polymers. The same values are listed in the materials data tables.
+cta:
+  title: Have scrap, or need material?
+  text: Send photos and a short description. We reply within 24 hours.
+contact:
+  label: Contact
+  title: Send photos. Get an answer within 24 hours.
+  text: A few phone pictures and one line of text are enough to start. The original grade name helps, but we can also work it out.
+  email: Email
+  phone: Phone
+  whatsapp: Send photos by WhatsApp
+  response: Reply
+  response_val: Within 24 hours
+  plants: US sites
+  shots_title: Four photos that let us quote
+  shots:
+    - The whole lot, so we see the quantity
+    - A close-up of the pieces, with a coin or ruler
+    - The label, drum tag or grade marking
+    - Anything that is not the polymer (metal, foam, other plastics)
+  places: {hq: Headquarters and technical fiber hub, sumter: Plant, charleston: Office and mail}
+form:
+  topic: I want to
+  topics: {sell: Sell scrap, buy: Buy material, compound: Have a compound made, other: Something else}
+  add_photos: Add photos of your material
+  files_hint: Up to 8 photos or PDFs. Large pictures are scaled down before sending.
+  take_photo: Take a photo
+  choose_files: Choose files
+  material: Material or grade
+  material_hint: PEEK 450G swarf, Torlon 4301, unknown amber sheet …
+  quantity: Quantity
+  quantity_hint: 300 kg now, 100 kg a month
+  name: Name
+  email: Email
+  company: Company
+  location: Where the material is
+  location_hint: City, state or country
+  message: Anything else
+  message_hint: Form, condition, what it was in contact with, timing
+  submit: Send
+  privacy: 'We use your details only to answer you. <a href="/privacy/">Privacy notice</a>'
+  sending: Sending …
+  remove: Remove
+  copied: Copied.
+  subject: Inquiry to IRM
+  err_required: Please add your name and email so we can reply.
+  err_email: Please check the email address.
+  err_files: Up to 8 files and 20 MB in total. Send the rest by email.
+  ok_title: Received
+  ok: Thank you. Your message and photos are with us, and we will reply within 24 hours.
+  mail_title: One more step
+  mail_text: The form could not deliver your message. Your text is ready in an email; please attach your photos there and press send.
+  mail_button: Open email
+  mail_share: Share with photos
+  mail_copy: Copy text
+footer:
+  about: Buyer, recycler and compounder of high-performance polymers and technical fibers. From scrap to specification.
+  tools: Tools
+  data: Materials data
+  calc: Identify scrap · calculator
+  services: Services
+  company: Company
+  links: {sell: Sell scrap, recycling: Recycling routes, compounding: Compounding, products: Finished products, byproducts: Producer by-products, trading: Materials trading, about: About IRM, network: Global network, library: Library, faq: FAQ, contact: Contact, privacy: Privacy}
+  tm: "All brand names and trademarks are the property of their respective owners. IRM LLC and GCMG S.L. are not affiliated with, endorsed by, or authorized distributors of any supplier named on this site; trade names are used for identification only."
+  rights: All rights reserved.
+  group: 'Part of the GCMG group, Global Consulting & Manufacturing Group'
+terms: {}
+photos: {}

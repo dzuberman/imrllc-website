@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block main %}
+{% include '_pagehead.html' %}
+{% set data = [] %}{% for f in materials.families %}{% for r in f.rows %}{% if r.n is defined %}{% set _ = data.append({"p": r.polymer, "g": r.grade, "u": r.page, "tg": r.n.tg|default(none), "tm": r.n.tm|default(none), "d": r.n.d|default(none), "a": r.n.am|default(false), "x": [r.tg, r.tm, r.density]}) %}{% endif %}{% endfor %}{% endfor %}
+<script type="application/json" id="mat">{{ data|jsonld }}</script>
+<section class="section" id="identify"><div class="wrap">{{ m.head('Tool 1', 'Identify unknown scrap', 'Enter what you have measured. One value narrows the list; two usually settle it.') }}
+<form class="tool" data-identify><div class="grid">
+<label class="fld"><span>DSC melting peak (°C)</span><input type="number" step="any" name="tm" inputmode="decimal" placeholder="343"></label>
+<label class="fld"><span>Glass transition (°C)</span><input type="number" step="any" name="tg" inputmode="decimal" placeholder="143"></label>
+<label class="fld"><span>Density, unfilled (g/cm³)</span><input type="number" step="any" name="d" inputmode="decimal" placeholder="1.30"></label>
+</div><label class="check"><input type="checkbox" name="am"> No melting peak in DSC (amorphous)</label></form>
+<div class="tool-out" data-identify-out aria-live="polite"></div>
+<p class="fine">Compared with the <a href="/materials-data/">sourced reference values</a>, allowing ±8 °C for melting point, ±8 °C for glass transition and ±0.03 g/cm³ for density. Fillers raise density, and heating rate shifts DSC values, so treat the result as a shortlist. We confirm identity on every lot we buy.</p></div></section>
+<section class="section alt" id="compound"><div class="wrap">{{ m.head('Tool 2', 'Compound density calculator', 'From weight percent to volume percent and density: the check that shows whether a pellet is what its label says.') }}
+<form class="tool" data-compound><div class="grid">
+<label class="fld"><span>Matrix</span><select name="m"><option value="1.30">PEEK · 1.30</option><option value="1.29">PEKK · 1.29</option><option value="1.27">PEI · 1.27</option><option value="1.24">PSU · 1.24</option><option value="1.37">PESU · 1.37</option><option value="1.29">PPSU · 1.29</option><option value="1.35">PPS · 1.35</option><option value="1.40">LCP · 1.40</option><option value="1.78">PVDF · 1.78</option><option value="2.15">PFA · 2.15</option><option value="1.18">PA46 · 1.18</option><option value="1.24">PK · 1.24</option><option value="1.30">PBT · 1.30</option></select></label>
+<label class="fld"><span>Reinforcement</span><select name="f"><option value="1.80">Carbon fiber · 1.80</option><option value="2.60">Glass fiber · 2.60</option><option value="1.44">Para-aramid · 1.44</option></select></label>
+<label class="fld"><span>Loading (weight %)</span><input type="range" name="w" min="0" max="60" step="1" value="30"><output data-w>30%</output></label>
+<label class="fld"><span>PTFE (weight %)</span><input type="range" name="p" min="0" max="30" step="1" value="0"><output data-p>0%</output></label>
+</div></form>
+<dl class="props big" data-compound-out><div><dd data-o="d">1.42 g/cm³</dd><dt>Compound density</dt></div><div><dd data-o="v">23.7%</dd><dt>Fiber by volume</dt></div><div><dd data-o="r">70%</dd><dt>Matrix by weight</dt></div><div><dd data-o="s">1.42 kg</dd><dt>Weight of one liter, solid</dt></div></dl>
+<p class="fine">Rule of mixtures without voids: 1/ρ = Σ (wᵢ/ρᵢ). Check: PEEK with 30% carbon fiber gives 1.42 g/cm³; the VICTREX 450CA30 datasheet lists 1.40. PTFE taken as 2.17, E-glass as 2.60 g/cm³. A lower measured density than calculated points to voids or less filler than declared.</p></div></section>
+<section class="section"><div class="wrap narrow"><div class="prose">{{ page.body_html }}</div></div></section>
+{% include '_cta.html' %}
+{% endblock %}
+{% block scripts %}<script src="{{ asset('js/tools.js') }}" defer></script>{% endblock %}

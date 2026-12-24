@@ -1,0 +1,220 @@
+# Interface texts, ja. Same keys as en.yaml.
+skip: 本文へ移動
+menu: メニュー
+language: 言語
+home: ホーム
+breadcrumb: パンくずリスト
+send_photos: 写真を送る
+on_page: このページの内容
+at_a_glance: 概要
+related: 関連ページ
+route: ルート
+faq_title: よくある質問
+nav:
+  polymers: ポリマー
+  fibers: 繊維
+  recycling: リサイクル
+  compounding: コンパウンド
+  products: 製品
+  library: ライブラリ
+  about: 会社案内
+fibers:
+  carbon: 炭素繊維
+  aramid: パラ系アラミド · Kevlar®
+  pbo: PBO · Zylon®
+  preox: プレオックス · 耐炎化PAN
+  other: その他の技術繊維
+explorer:
+  filter: 種類で絞り込む
+  all: すべて
+  grades: 代表的なグレードと形状
+  open: データ・スクラップ形状・リサイクル
+  quote: この材料を問い合わせる
+  cats:
+    aromatics: 芳香族
+    fluoropolymers: フッ素樹脂
+    polyamides: ポリアミド
+    polyketones: 脂肪族ポリケトン
+    polyesters: ポリエステル
+    elastomers: フッ素ゴム
+deal:
+  buy: 買い取るもの
+  supply: 供給するもの
+  route: リサイクル方法
+  lot: 標準的な最小ロット：
+data:
+  label: データ
+  title: 出典付きの参考値
+  note: メーカー資料の代表値です。材料の識別を目的とし、再生材の規格ではありません。再生材にはロットごとの試験結果を添付します。
+  more: 全材料の比較は<a href="/ja/materials-data/">材料データ</a>をご覧ください。材料が不明な場合は<a href="/tools/" hreflang="en">識別ツール（英語）</a>をお使いください。
+  see_sources: 数値と出典
+  caption: ポリマーの参考値
+  caption_fibers: 繊維の参考値
+  polymer: ポリマー
+  fiber: 繊維
+  grade: 参照グレード
+  density: 密度
+  other: その他の値
+  source: 出典
+  strength: 引張強さ
+  modulus: 引張弾性率
+  elongation: 伸び
+  heat: 耐熱・難燃
+  fams:
+    paek: PAEKファミリー
+    imidized: ポリイミド · PEI · PAI · PBI
+    sulfones: スルホン系ポリマー
+    others: PPSとLCP
+    polyamides: 特殊ポリアミド
+    polyketone: 脂肪族ポリケトン
+    polyesters: 特殊ポリエステル
+    fluoro: フッ素樹脂
+thermal:
+  label: 温度マップ
+  title: 各ポリマーの軟化温度と融点
+  intro: 受け入れ時に最初に確認する項目です。DSC曲線に両方の温度が現れれば、多くの場合ポリマーを特定できます。各行から詳細ページへ移動できます。
+  tg: ガラス転移温度（Tg）
+  tm: 融点（Tm）
+  alt: 高性能ポリマーのガラス転移温度と融点のグラフ。同じ数値は材料データ表に掲載しています。
+cta:
+  title: スクラップの売却や材料をお探しですか
+  text: 写真と簡単な説明をお送りください。24時間以内に返信します。
+contact:
+  label: お問い合わせ
+  title: 写真を送るだけ。24時間以内に返信します。
+  text: スマートフォンの写真数枚と一行の説明で始められます。元のグレード名があると助かりますが、不明でも当社で確認できます。
+  email: メール
+  phone: 電話
+  whatsapp: WhatsAppで写真を送る
+  response: 返信
+  response_val: 24時間以内
+  plants: 米国拠点
+  shots_title: 見積もりに役立つ4枚の写真
+  shots:
+  - ロット全体（数量が分かるもの）
+  - 硬貨や定規と並べた接写
+  - ラベル、ドラム缶の表示、グレード刻印
+  - ポリマー以外のもの（金属、発泡材、他の樹脂）
+  places:
+    hq: 本社・技術繊維センター
+    sumter: 工場
+    charleston: 事務所・郵送先
+form:
+  topic: ご用件
+  topics:
+    sell: スクラップを売る
+    buy: 材料を買う
+    compound: コンパウンドを依頼する
+    other: その他
+  add_photos: 材料の写真を追加
+  files_hint: 写真またはPDFを8点まで。大きな画像は送信前に縮小されます。
+  take_photo: 写真を撮る
+  choose_files: ファイルを選ぶ
+  material: 材料またはグレード
+  material_hint: PEEK 450Gの切粉、Torlon 4301、不明など
+  quantity: 数量
+  quantity_hint: 現在300 kg、毎月100 kg
+  name: お名前
+  email: メール
+  company: 会社名
+  location: 材料の所在地
+  location_hint: 市区町村・国
+  message: その他
+  message_hint: 形状、状態、接触した物質、時期
+  submit: 送信
+  privacy: ご記入内容は返信のためにのみ使用します。<a href="/privacy/" hreflang="en">プライバシー（英語）</a>
+  sending: 送信中…
+  remove: 削除
+  copied: コピーしました。
+  subject: IRMへのお問い合わせ
+  err_required: 返信のため、お名前とメールアドレスをご記入ください。
+  err_email: メールアドレスをご確認ください。
+  err_files: 8ファイル、合計20 MBまでです。残りはメールでお送りください。
+  ok_title: 受け付けました
+  ok: ありがとうございます。メッセージと写真を受け取りました。24時間以内に返信します。
+  mail_title: あと一歩です
+  mail_text: フォームから送信できませんでした。本文をメールに用意しましたので、写真を添付して送信してください。
+  mail_button: メールを開く
+  mail_share: 写真と一緒に共有
+  mail_copy: 本文をコピー
+footer:
+  about: 高性能ポリマーと技術繊維の買い取り・リサイクル・コンパウンド。スクラップから規格品へ。
+  tools: ツール
+  data: 材料データ
+  calc: スクラップ識別 · 計算
+  services: サービス
+  company: 会社情報
+  links:
+    sell: スクラップを売る
+    recycling: リサイクルルート
+    compounding: コンパウンド
+    products: 完成品
+    byproducts: メーカー副生品
+    trading: 材料取引
+    about: IRMについて
+    network: グローバル拠点
+    library: ライブラリ
+    faq: よくある質問
+    contact: お問い合わせ
+    privacy: プライバシー
+  tm: すべての商標は各所有者に帰属します。IRM LLCおよびGCMG S.L.は、本サイトに記載の供給元と提携関係になく、承認も受けておらず、正規代理店でもありません。商品名は材料の識別のためにのみ使用しています。
+  rights: 無断転載を禁じます。
+  group: GCMGグループ（Global Consulting & Manufacturing Group）の一員
+# Polymer explorer words and photo captions; anything missing here is shown in English.
+terms:
+  Density: 密度
+  Density GF33: 密度 GF33
+  Morphology: 形態
+  Amorphous: 非晶性
+  Oxygen index: 酸素指数
+  Tensile strength: 引張強さ
+  Tensile modulus: 引張弾性率
+  Compressive strength: 圧縮強さ
+  Key variable: 主な変数
+  T/I ratio: T/I比
+  Does not melt: 溶融しない
+  Long-term use: 長期使用
+  Service: 使用温度
+  Processing: 加工
+  Structure: 構造
+  Crosslinked: 架橋
+  Cryogenic grinding: 低温粉砕
+  Route: ルート
+  Melt: 溶融
+  Flammability: 燃焼性
+  Inherently FR: 本質的に難燃
+  Fluorine Viton™ A: Viton™ A フッ素量
+  Fluorine Viton™ F: Viton™ F フッ素量
+  to: ～
+  easy flow: 高流動
+  standard: 標準
+  high viscosity: 高粘度
+  low flow: 低流動
+  high flow: 高流動
+  medium: 中粘度
+  unfilled: 無充填
+  graphite + PTFE: 黒鉛 + PTFE
+  aircraft and 3D printing: 航空機・3D造形
+  carbon filled: 炭素充填
+  glass filled: ガラス充填
+  lubricated: 潤滑
+  stock shapes: 素材
+  sintered: 焼結
+  15% graphite: 黒鉛15%
+  40% graphite: 黒鉛40%
+  Bearing grades: 軸受グレード
+  Carbon-fiber grades: 炭素繊維グレード
+  Glass-, carbon-, bronze-filled: ガラス・炭素・青銅充填
+  Micropowder: 微粉末
+  Molding powders: 成形粉末
+  Skived film and sheet: スカイブフィルム・シート
+  Rods: 丸棒
+  Fire blankets: 防火毛布
+  Yarn: 糸
+  Carbon: 炭素繊維
+photos:
+  aramid-creel: オーバーサイズ浴へ送るパラ系アラミドのクリール
+  cf-bobbins: 入荷時の炭素繊維ボビン
+  hybrid-jar: 炭素繊維とパラ系アラミドの混合束（オーバーサイズ・切断済み）
+  cf-chopped: 精密切断した炭素繊維
+  aramid-oversized: オーバーサイズ処理したパラ系アラミド

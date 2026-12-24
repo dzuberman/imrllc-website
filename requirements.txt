@@ -1,2 +1,3 @@
-# The single-page site has no Python dependencies.
-# Kept so the Cloudflare Pages build command (pip install -r requirements.txt && python build.py) succeeds.
+Jinja2>=3.1
+Markdown>=3.5
+PyYAML>=6.0

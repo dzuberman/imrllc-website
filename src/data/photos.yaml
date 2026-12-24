@@ -1,0 +1,14 @@
+# Own photos in src/static/img/photos (480, 960 and 1440 px WebP plus one JPG).
+aramid-creel: {w: 1600, h: 1200, sizes: [480, 960, 1440], jpg: aramid-creel-960.jpg, alt: "Para-aramid yarn running from a creel of bobbins into the oversize bath", cap: "Para-aramid creel feeding the oversize bath"}
+hybrid-jar: {w: 1280, h: 1200, sizes: [480, 960], jpg: hybrid-jar-960.jpg, alt: "Jar of chopped hybrid bundles of carbon fiber and para-aramid", cap: "Hybrid carbon / para-aramid bundles, oversized and cut"}
+cf-chopped: {w: 1280, h: 1200, sizes: [480, 960], jpg: cf-chopped-960.jpg, alt: "Precision-chopped carbon fiber bundles on a gray background", cap: "Precision-chopped carbon fiber"}
+cf-oversized: {w: 1200, h: 1600, sizes: [480, 960], jpg: cf-oversized-960.jpg, alt: "Two heaps of oversized carbon fiber bundles", cap: "Oversized carbon fiber bundles, two cut lengths"}
+cf-oversized-close: {w: 1200, h: 800, sizes: [480, 960], jpg: cf-oversized-close-960.jpg, alt: "Close-up of oversized carbon fiber pellets", cap: "Oversized carbon fiber, ready for side feeding"}
+aramid-oversized: {w: 1200, h: 1344, sizes: [480, 960], jpg: aramid-oversized-960.jpg, alt: "Yellow oversized para-aramid pellets", cap: "Oversized para-aramid pellets"}
+hybrid-bundles: {w: 1280, h: 1104, sizes: [480, 960], jpg: hybrid-bundles-960.jpg, alt: "Bundles combining yellow para-aramid and black carbon fiber", cap: "Hybrid carbon / para-aramid bundles"}
+aramid-shortcut: {w: 1200, h: 1120, sizes: [480, 960], jpg: aramid-shortcut-960.jpg, alt: "Loose short-cut para-aramid fiber", cap: "Short-cut para-aramid"}
+aramid-random: {w: 768, h: 1024, sizes: [480, 960], jpg: aramid-random-960.jpg, alt: "Fluffy random-chopped para-aramid fiber", cap: "Random-chopped para-aramid"}
+cf-bobbins: {w: 828, h: 1078, sizes: [480, 960], jpg: cf-bobbins-960.jpg, alt: "Carbon fiber bobbin ends in a box", cap: "Carbon fiber bobbin ends as received"}
+cf-bobbins-box: {w: 1200, h: 1600, sizes: [480, 960], jpg: cf-bobbins-box-960.jpg, alt: "Carton of off-grade carbon fiber bobbins", cap: "Off-grade carbon fiber bobbins"}
+aramid-bobbins: {w: 828, h: 959, sizes: [480, 960], jpg: aramid-bobbins-960.jpg, alt: "Pallet of para-aramid yarn bobbins", cap: "Para-aramid bobbins on the pallet"}
+aramid-bobbins-box: {w: 828, h: 1116, sizes: [480, 960], jpg: aramid-bobbins-box-960.jpg, alt: "Box of para-aramid bobbin ends", cap: "Para-aramid bobbin ends as received"}

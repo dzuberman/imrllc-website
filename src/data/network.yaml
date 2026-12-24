@@ -1,0 +1,70 @@
+# Rendered on /global-network/.
+regions:
+  - id: usa
+    name: United States · IRM LLC
+    tagline: Fiber hub, plant and office
+    sites:
+      - type: Headquarters and technical fiber hub
+        name: South Jordan, Utah
+        loc: "881 W. Baxter Dr., Suite 100, South Jordan, UT 84095"
+        text: "Carbon fiber oversizing and precision chopping from 0.1 to 12 mm. Para-aramid and UHMWPE pulp. Powder from materials that do not melt. Small-scale reactive extrusion for new recipes before they move to a plant."
+        tags: [CF oversizing, Chopping, Pulp, Milling, R&D compounding]
+      - type: Plant
+        name: Sumter, South Carolina
+        url: /locations/sumter-sc/
+        loc: "2075 Lynette Drive, Sumter, SC 29154"
+        text: "Ballistic and technical fiber waste in volume, cleaning of high-performance polymers and fibers, micronization of PTFE and post-cured PAI, and industrial-scale compounding."
+        tags: [Ballistic waste, Cleaning, Micronization, Extrusion]
+      - type: Office and mail
+        name: North Charleston, South Carolina
+        loc: "6650 Rivers Ave, Ste 105, PMB #245157, North Charleston, SC 29406"
+        text: South Carolina office and mailing address.
+  - id: croatia
+    name: Croatia · GCMG
+    tagline: Processing for customers in the EU
+    sites:
+      - type: Fiber plant
+        name: Fiber processing
+        loc: Croatia · EU
+        text: "Cleaning, sizing and chopping of carbon fiber and para-aramid, with fiber testing. The European counterpart to South Jordan."
+        tags: [Carbon fiber, Para-aramid, Fiber lab]
+      - type: Compounding plant
+        name: Compounding and granulation
+        loc: Croatia · EU
+        text: "Incoming tests, size reduction, granulation and custom compounds for European manufacturers, with recycled-content documentation."
+        tags: [Granulation, Compounds, Reactive extrusion]
+  - id: india
+    name: India · GCMG
+    tagline: Cleaning, micronization and extrusion in Gujarat
+    sites:
+      - type: Collection, cleaning and micronization
+        name: Rajkot, Gujarat
+        loc: Gujarat · India
+        text: "Collection, cleaning and opening of high-performance fibers, including para-aramid from coated waste. Cleaning, grinding and micronization of polymer scrap."
+        tags: [Fiber opening, Cleaning, Micronization]
+      - type: Extrusion and compounding
+        name: Kandla SEZ, Gujarat
+        loc: Kandla Special Economic Zone · India
+        text: "Twin-screw extrusion and compounding, including carbon-fiber PEEK, and consolidation of large scrap lots for export."
+        tags: [Twin-screw extrusion, CF PEEK, Consolidation]
+  - id: malaysia-brazil
+    name: Malaysia and Brazil
+    tagline: Remelting and collection
+    sites:
+      - type: Joint venture
+        name: Malaysia
+        loc: Malaysia
+        text: Remelting and chemical cleaning of high-performance plastics such as PEEK and PAI.
+        tags: [Remelting, Cleaning]
+      - type: Collection hub
+        name: Brazil
+        loc: Brazil
+        text: "Collection of high-performance scrap from South American industry, consolidated and shipped to our plants."
+        tags: [Collection]
+  - id: commercial
+    name: East Asia
+    tagline: Purchasing and sales
+    sites:
+      - {type: Office, name: China, loc: "Foshan, Guangdong", text: "Purchasing of scrap and by-products and sales of compounds in mainland China."}
+      - {type: Office, name: Japan, loc: "Tokyo · [yoshi.k@gcmg.eu](mailto:yoshi.k@gcmg.eu)", text: "Purchasing of traceable scrap from Japanese manufacturers and sales of recovered material."}
+      - {type: Office, name: South Korea, loc: South Korea, text: "Purchasing of high-performance polymer scrap and sales of compounds to Korean manufacturers."}

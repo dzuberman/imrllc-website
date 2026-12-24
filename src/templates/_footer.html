@@ -1,0 +1,18 @@
+<footer class="foot"><div class="wrap">
+<div class="foot-grid">
+<div><a class="brand" href="{{ home }}"><img src="/assets/img/irm-cube-96.webp" width="44" height="44" alt="" loading="lazy"><span>IRM LLC<small>International Resources Manufacturing</small></span></a>
+<p>{{ t.footer.about }}</p>
+<p><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.phone %}<br><a href="{{ site.phone_href }}">{{ site.phone }}</a>{% endif %}</p></div>
+<nav aria-label="{{ t.nav.polymers }}"><p class="mini">{{ t.nav.polymers }}</p><ul>
+{% for u, n in [('/polymers/peek/', 'PEEK'), ('/polymers/pekk-paek/', 'PEKK · PAEK'), ('/polymers/pei-ultem/', 'PEI · Ultem®'), ('/polymers/pai-torlon/', 'PAI · Torlon®'), ('/polymers/polyimide-vespel/', 'Vespel® · TPI'), ('/polymers/pbi-celazole/', 'PBI · Celazole®'), ('/polymers/psu-pesu-ppsu/', 'PSU · PESU · PPSU'), ('/polymers/pps/', 'PPS'), ('/polymers/ptfe/', 'PTFE'), ('/polymers/pvdf/', 'PVDF')] %}<li><a href="{{ link(u, lang) }}">{{ n }}</a></li>{% endfor %}</ul></nav>
+<nav aria-label="{{ t.nav.fibers }}"><p class="mini">{{ t.nav.fibers }}</p><ul>
+{% for u, k in [('/fibers/carbon-fiber/', 'carbon'), ('/fibers/para-aramid-kevlar/', 'aramid'), ('/fibers/pbo-zylon/', 'pbo'), ('/fibers/preox-opan/', 'preox'), ('/fibers/specialty-fibers/', 'other')] %}<li><a href="{{ link(u, lang) }}">{{ t.fibers[k] }}</a></li>{% endfor %}</ul>
+<p class="mini">{{ t.footer.tools }}</p><ul><li><a href="{{ link('/materials-data/', lang) }}">{{ t.footer.data }}</a></li><li><a href="{{ link('/tools/', lang) }}">{{ t.footer.calc }}</a></li></ul></nav>
+<nav aria-label="{{ t.footer.services }}"><p class="mini">{{ t.footer.services }}</p><ul>
+{% for u, k in [('/sell-scrap/', 'sell'), ('/recycling/', 'recycling'), ('/compounding/', 'compounding'), ('/products/', 'products'), ('/by-products/', 'byproducts'), ('/trading/', 'trading')] %}<li><a href="{{ link(u, lang) }}">{{ t.footer.links[k] }}</a></li>{% endfor %}</ul></nav>
+<nav aria-label="{{ t.footer.company }}"><p class="mini">{{ t.footer.company }}</p><ul>
+{% for u, k in [('/about/', 'about'), ('/global-network/', 'network'), ('/library/', 'library'), ('/faq/', 'faq'), ('/contact/', 'contact'), ('/privacy/', 'privacy')] %}<li><a href="{{ link(u, lang) }}">{{ t.footer.links[k] }}</a></li>{% endfor %}</ul></nav>
+</div>
+<p class="tm">{{ t.footer.tm }}</p>
+<div class="foot-end"><span>© {{ site.year }} {{ site.name }}. {{ t.footer.rights }}</span><span>{{ t.footer.group }}</span></div>
+</div></footer>
