@@ -16,6 +16,7 @@ nav:
   recycling: 回收
   compounding: 改性造粒
   products: 产品
+  applications: 应用
   library: 资料库
   about: 关于我们
 fibers:
@@ -121,6 +122,8 @@ form:
   location_hint: 城市、国家
   message: 其他说明
   message_hint: 形态、状况、接触过的物质、时间安排
+  # shown instead when the visitor asks for material
+  need: {photos: "添加图纸、数据表或零件照片", place: "交货地点", more: "零件或工艺、温度、接触介质、所需形态、须符合的标准"}
   submit: 发送
   privacy: 您的信息仅用于回复。<a href="/privacy/" hreflang="en">隐私说明（英文）</a>
   sending: 正在发送……
@@ -161,6 +164,23 @@ footer:
   rights: 版权所有。
   group: GCMG 集团成员，Global Consulting & Manufacturing Group
 # Polymer explorer words and photo captions; anything missing here is shown in English.
+app:
+  filter: "按材料筛选"
+  used: "应用于"
+  all: "全部应用"
+  ask: "咨询材料"
+  offer: "出售废料"
+  need: "您需要材料"
+  have: "您有余料"
+  fit_label: "材料"
+  fit_title: "适用材料"
+  fit_cols: ["材料", "我们供应", "选用理由", "注意事项"]
+  waste_label: "废料与副产品"
+  waste_title: "产生哪些余料，变成什么"
+  waste_cols: ["产生环节", "余料", "如何保值", "再生成"]
+  lots: "常规最小批量见[出售废料](/sell-scrap/)。数量较少或较特殊，欢迎直接询问。"
+  contact_title: "咨询材料，或出售您的余料。"
+  contact_text: "请告诉我们您生产什么、需要什么或有哪些余料。几张照片、一张图纸或牌号即可。我们在 24 小时内回复。"
 terms:
   Density: 密度
   Density GF33: 密度 GF33

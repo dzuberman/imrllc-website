@@ -1,24 +1,24 @@
 ---
 template: page
 order: 1
-title: High-Performance Polymer Rods (PEEK, PESU, PPS)
-seo_title: PEEK, PESU & PPS Rods for Machining — Recycled Content | IRM
-short: Polymer rods
+title: "Polymer Rods, Sheets and Semi-Finished Shapes (PEEK, PESU, PPS)"
+seo_title: PEEK, PESU & PPS Rods and Sheets for Machining, Recycled | IRM
+short: "Rods, sheets, semi-finished"
 m: PEEK / PESU / PPS rod
 kicker: Semi-finished products
-summary: Extruded rods for machining, in PEEK, PESU, PPS and other high-performance polymers.
-description: PEEK, PESU, PPS and other high-performance polymer rods for machining, with recovered or virgin resin. How to choose a rod material, what to specify and how to return your swarf.
+summary: "Rods for machining in PEEK, PESU, PPS and other high-performance polymers; sheets and other shapes on request."
+description: PEEK, PESU and PPS rods for machining, sheets and other semi-finished shapes on request, with recovered or virgin resin. How to choose a rod material, what to specify and how to return your swarf.
 eyebrow: Semi-finished products
-h1: Polymer rods for machining
-lead: The youngest part of our business closes the loop. Your swarf comes in, a rod can go out.
+h1: "Rods, sheets and semi-finished shapes"
+lead: "The youngest part of our business closes the loop. Your swarf comes in, a rod can go out. Sheets and other shapes are made or sourced on request."
 crumbs: [/products/]
-actions: [{label: Ask for a rod, url: /contact/}, {label: PEEK data, url: /polymers/peek/}]
-facts: [[Materials, "PEEK, PESU, PPS; others on request"], [Resin, "Recovered, virgin or a defined mix"], [Tell us, "Polymer, diameter, length, quantity, tolerance"], [Take-back, Swarf from your machining]]
+actions: [{label: Ask for a quote, url: /contact/}, {label: PEEK data, url: /polymers/peek/}]
+facts: [[Shapes, "Rods; sheets, plates and tubes on request"], [Materials, "PEEK, PESU, PPS; others on request"], [Resin, "Recovered, virgin or a defined mix"], [Tell us, "Polymer, shape, dimensions, quantity, tolerance"], [Take-back, Swarf from your machining]]
 faq:
   - q: Which diameters are available?
-    a: "The range is growing, so we quote each request. Send diameter, length and quantity and we will tell you what can be supplied and when."
-  - q: Do you also supply plates and tubes?
-    a: "Ask. Rods are our starting point; other shapes are looked at case by case."
+    a: "The range is growing, so we quote each request. Send the dimensions and quantity and we will tell you what can be supplied and when."
+  - q: "Do you also supply sheets, plates and tubes?"
+    a: "On request. Rods are the core of the range. For sheets, plates, tubes and other semi-finished shapes, send the dimensions and quantity and we will quote what is possible."
 related: [/polymers/peek/, /polymers/psu-pesu-ppsu/, /polymers/pps/]
 ---
 ## Choosing the material
@@ -36,7 +36,7 @@ Values are from the [materials data](/materials-data/) page.
 
 ## Recovered or virgin resin
 
-Jigs, fixtures, wear pads, spacers, pump and valve parts are good candidates for rods with recovered resin. For medical, flight or food-contact parts, ask for virgin resin with the approvals you need and tell us so in your request.
+Jigs, fixtures, wear pads, spacers, pump and valve parts are good candidates for shapes with recovered resin. For medical, flight or food-contact parts, ask for virgin resin with the approvals you need and tell us so in your request.
 
 ## Machining notes
 

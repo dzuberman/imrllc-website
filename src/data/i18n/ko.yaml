@@ -16,6 +16,7 @@ nav:
   recycling: 재활용
   compounding: 컴파운딩
   products: 제품
+  applications: 용도
   library: 자료실
   about: 회사 소개
 fibers:
@@ -121,6 +122,8 @@ form:
   location_hint: 도시, 국가
   message: 추가 설명
   message_hint: 형태, 상태, 접촉 물질, 일정
+  # shown instead when the visitor asks for material
+  need: {photos: "도면, 데이터시트 또는 부품 사진 추가", place: "납품 장소", more: "부품 또는 공정, 온도, 접촉 물질, 필요한 형태, 충족할 규격"}
   submit: 보내기
   privacy: 입력하신 정보는 답변에만 사용합니다. <a href="/privacy/" hreflang="en">개인정보 안내(영어)</a>
   sending: 보내는 중…
@@ -161,6 +164,23 @@ footer:
   rights: 모든 권리 보유.
   group: GCMG 그룹(Global Consulting & Manufacturing Group) 소속
 # Polymer explorer words and photo captions; anything missing here is shown in English.
+app:
+  filter: "소재별로 보기"
+  used: "사용 분야"
+  all: "전체 용도"
+  ask: "소재 문의"
+  offer: "스크랩 판매"
+  need: "소재가 필요하신 경우"
+  have: "잔재가 있으신 경우"
+  fit_label: "소재"
+  fit_title: "적합한 소재"
+  fit_cols: ["소재", "공급 품목", "사용 이유", "주의할 점"]
+  waste_label: "스크랩과 부산물"
+  waste_title: "무엇이 남고, 무엇이 되는가"
+  waste_cols: ["발생 공정", "남는 것", "가치를 지키는 방법", "재생 후"]
+  lots: "일반 최소 물량은 [스크랩 판매](/sell-scrap/) 페이지에 있습니다. 소량이나 특수한 물량도 문의해 주세요."
+  contact_title: "소재를 문의하거나, 가진 소재를 제안하세요."
+  contact_text: "무엇을 만드시는지, 무엇이 필요하거나 남는지 알려 주세요. 사진 몇 장, 도면 또는 그레이드명이면 충분합니다. 24시간 이내에 답변드립니다."
 terms:
   Density: 밀도
   Density GF33: 밀도 GF33

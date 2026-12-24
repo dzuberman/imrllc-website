@@ -16,6 +16,7 @@ nav:
   recycling: リサイクル
   compounding: コンパウンド
   products: 製品
+  applications: 用途
   library: ライブラリ
   about: 会社案内
 fibers:
@@ -121,6 +122,8 @@ form:
   location_hint: 市区町村・国
   message: その他
   message_hint: 形状、状態、接触した物質、時期
+  # shown instead when the visitor asks for material
+  need: {photos: "図面、データシート、部品の写真を追加", place: "納入先", more: "部品または工程、温度、接触する物質、希望の形状、適用規格"}
   submit: 送信
   privacy: ご記入内容は返信のためにのみ使用します。<a href="/privacy/" hreflang="en">プライバシー（英語）</a>
   sending: 送信中…
@@ -161,6 +164,23 @@ footer:
   rights: 無断転載を禁じます。
   group: GCMGグループ（Global Consulting & Manufacturing Group）の一員
 # Polymer explorer words and photo captions; anything missing here is shown in English.
+app:
+  filter: "材料で絞り込む"
+  used: "主な用途"
+  all: "すべての用途"
+  ask: "材料を問い合わせる"
+  offer: "スクラップを売る"
+  need: "材料が必要な方"
+  have: "端材をお持ちの方"
+  fit_label: "材料"
+  fit_title: "適した材料"
+  fit_cols: ["材料", "供給するもの", "使われる理由", "注意点"]
+  waste_label: "スクラップと副生品"
+  waste_title: "何が残り、何に生まれ変わるか"
+  waste_cols: ["発生する工程", "残るもの", "価値を保つには", "再生後"]
+  lots: "標準的な最小ロットは[スクラップ買い取り](/sell-scrap/)をご覧ください。少量や特殊な数量もご相談ください。"
+  contact_title: "材料のお問い合わせ、端材のご提供"
+  contact_text: "何を製造し、何が必要か、または何が余っているかをお知らせください。写真数枚、図面、グレード名だけで始められます。24時間以内に返信します。"
 terms:
   Density: 密度
   Density GF33: 密度 GF33

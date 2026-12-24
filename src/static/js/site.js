@@ -30,6 +30,17 @@
       fams.forEach(f => { const show = t.dataset.cat === 'all' || f.dataset.cat === t.dataset.cat; f.hidden = !show; f.open = show && first; if (show) first = false; });
     }));
   });
+  // Applications: filter the index by material
+  $$('[data-filter]').forEach(x => {
+    const tabs = $$('.tab', x);
+    tabs.forEach(t => t.addEventListener('click', () => {
+      tabs.forEach(o => { const on = o === t; o.classList.toggle('is-on', on); o.setAttribute('aria-pressed', on); });
+      $$('[data-group]', x).forEach(g => {
+        const rows = $$('.app-r', g); rows.forEach(r => { r.hidden = t.dataset.mat !== 'all' && !r.dataset.mats.split(' ').includes(t.dataset.mat); });
+        g.hidden = rows.every(r => r.hidden);
+      });
+    }));
+  });
   const openHash = () => { let el; try { el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return; } if (el && el.tagName === 'DETAILS') el.open = true; };
   openHash(); addEventListener('hashchange', openHash);
 
@@ -86,6 +97,10 @@
     const say = (t, err) => { status.textContent = t; status.classList.toggle('err', !!err); };
     if (q.get('m')) form.elements.material.value = q.get('m').slice(0, 120);
     if (['sell', 'buy', 'compound', 'other'].includes(q.get('t'))) form.elements.inquiry_type.value = q.get('t');
+    // Someone who asks for material needs other hints than someone who offers scrap.
+    const words = () => { const k = ['buy', 'compound'].includes(form.elements.inquiry_type.value) ? 'buy' : 'sell'; $$('[data-sell]', form).forEach(el => { if (el.tagName === 'TEXTAREA') el.placeholder = el.dataset[k]; else el.textContent = el.dataset[k]; }); };
+    $('.pills', form).addEventListener('change', words); words();
+    document.addEventListener('click', e => { const a = e.target.closest('a[data-topic][href="#inquiry"]'); if (a) { form.elements.inquiry_type.value = a.dataset.topic; words(); } });
 
     // Phones take 5–12 MB pictures; scaling them down first makes sending fast on a plant's mobile signal.
     const shrink = async f => {

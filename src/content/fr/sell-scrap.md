@@ -102,7 +102,7 @@ buy_table:
     forms: Fils, tissus, panneaux balistiques, chutes de feutre et nontissé
     notes: Précisez l’enduction et l’âge
     lot: Sur demande
-  note: 'Les plastiques techniques comme POM, PC et PMMA passent par notre [négoce](/trading/). Producteurs de polymères avec sous-produits réguliers : voir [reprise de sous-produits](/by-products/).'
+  note: "Les plastiques techniques comme POM, PC et PMMA passent par notre [négoce](/trading/). Producteurs de polymères avec sous-produits réguliers : voir [reprise de sous-produits](/by-products/). Vous ne connaissez pas le nom de votre matière ? Cherchez votre produit dans les [applications](/applications/)."
 prepare:
   eyebrow: Obtenir un meilleur prix
   title: Cinq habitudes qui augmentent la valeur

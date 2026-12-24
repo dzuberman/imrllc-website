@@ -32,7 +32,7 @@
 
 {% macro actions(items, lang) -%}
 <div class="actions">
-{% for a in items %}<a class="btn {{ 'btn-primary' if loop.first else 'btn-ghost' }}" href="{{ a.url if a.url.startswith('#') else link(a.url, lang) }}">{% if loop.first and 'contact' in a.url or a.url == '#inquiry' %}{{ icon('camera') }}{% endif %}<span>{{ a.label }}</span></a>
+{% for a in items %}<a class="btn {{ 'btn-primary' if loop.first else 'btn-ghost' }}" href="{{ a.url if a.url.startswith('#') else link(a.url, lang) }}"{% if a.topic is defined %} data-topic="{{ a.topic }}"{% endif %}>{% if loop.first and 'contact' in a.url or a.url == '#inquiry' and a.topic|default('sell') == 'sell' %}{{ icon('camera') }}{% endif %}<span>{{ a.label }}</span></a>
 {% endfor %}
 </div>
 {%- endmacro %}
@@ -124,8 +124,10 @@
 <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qs}|jsonld }}</script>
 {%- endmacro %}
 
+{# The wording around the photo box follows the chosen topic: selling scrap or asking for material. #}
 {% macro inquiry(t, lang, page, preset='sell') -%}
-{% set f = t.form %}
+{% set f = t.form %}{% set n = 'buy' if preset in ('buy', 'compound') else 'sell' %}
+{% set w = {'sell': {'photos': f.add_photos, 'place': f.location, 'more': f.message_hint}, 'buy': f.need} %}
 <form class="form" id="inquiry" action="{{ site.form_endpoint }}" method="post" enctype="multipart/form-data" novalidate
  data-email="{{ site.email }}" data-sending="{{ f.sending }}" data-required="{{ f.err_required }}" data-err-email="{{ f.err_email }}" data-files="{{ f.err_files }}" data-remove="{{ f.remove }}" data-copied="{{ f.copied }}" data-subject="{{ f.subject }}">
 <input type="hidden" name="lang" value="{{ lang }}"><input type="hidden" name="source_page" value="{{ page.url }}">
@@ -134,19 +136,19 @@
 {% for v in ['sell', 'buy', 'compound', 'other'] %}<label><input type="radio" name="inquiry_type" value="{{ v }}"{{ ' checked' if v == preset }}><span>{{ f.topics[v] }}</span></label>{% endfor %}
 </fieldset>
 <div class="drop" data-drop>
-<div class="drop-in">{{ icon('camera') }}<p class="drop-t">{{ f.add_photos }}</p><p class="drop-h">{{ f.files_hint }}</p>
+<div class="drop-in">{{ icon('camera') }}<p class="drop-t" data-sell="{{ w.sell.photos }}" data-buy="{{ w.buy.photos }}">{{ w[n].photos }}</p><p class="drop-h">{{ f.files_hint }}</p>
 <div class="drop-b"><label class="btn btn-ghost only-touch"><input type="file" accept="image/*" capture="environment" data-files><span>{{ f.take_photo }}</span></label>
 <label class="btn btn-ghost"><input type="file" name="files" accept="image/*,application/pdf,.heic" multiple data-files data-main><span>{{ f.choose_files }}</span></label></div></div>
 <ul class="thumbs" data-thumbs></ul>
 </div>
 <div class="grid">
-<label class="fld"><span>{{ f.material }}</span><input type="text" name="material" value="{{ page.get('m', '') }}" placeholder="{{ f.material_hint }}"></label>
+<label class="fld"><span>{{ f.material }}</span><input type="text" name="material" value="{{ page.get('m', '') }}" placeholder="{{ page.get('hint') or f.material_hint }}"></label>
 <label class="fld"><span>{{ f.quantity }}</span><input type="text" name="quantity" placeholder="{{ f.quantity_hint }}"></label>
 <label class="fld"><span>{{ f.name }} *</span><input type="text" name="name" autocomplete="name" required></label>
 <label class="fld"><span>{{ f.email }} *</span><input type="email" name="email" autocomplete="email" required></label>
 <label class="fld"><span>{{ f.company }}</span><input type="text" name="company" autocomplete="organization"></label>
-<label class="fld"><span>{{ f.location }}</span><input type="text" name="country" placeholder="{{ f.location_hint }}"></label>
-<label class="fld wide"><span>{{ f.message }}</span><textarea name="message" rows="4" placeholder="{{ f.message_hint }}"></textarea></label>
+<label class="fld"><span data-sell="{{ w.sell.place }}" data-buy="{{ w.buy.place }}">{{ w[n].place }}</span><input type="text" name="country" placeholder="{{ f.location_hint }}"></label>
+<label class="fld wide"><span>{{ f.message }}</span><textarea name="message" rows="4" placeholder="{{ w[n].more }}" data-sell="{{ w.sell.more }}" data-buy="{{ w.buy.more }}"></textarea></label>
 </div>
 {% if site.turnstile_site_key %}<div class="cf-turnstile" data-sitekey="{{ site.turnstile_site_key }}" data-theme="dark"></div><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>{% endif %}
 <div class="form-end"><button class="btn btn-primary" type="submit">{{ f.submit }}</button><p class="fine">{{ f.privacy|safe }}</p></div>
@@ -176,4 +178,29 @@
 {{ inquiry(t, lang, page, preset) }}
 </div>
 </section>
+{%- endmacro %}
+
+{# Index of applications: what we supply for a product and what we buy from making it, side by side. #}
+{% macro app_index(t, lang) -%}
+{% set groups = applications(lang) %}
+<div class="apps" data-filter>
+<div class="tabs" role="group" aria-label="{{ t.app.filter }}">
+<button type="button" class="tab is-on" data-mat="all" aria-pressed="true">{{ t.explorer.all }}</button>
+{% for f in app_data.filters %}<button type="button" class="tab" data-mat="{{ f.id }}" aria-pressed="false">{{ t.fibers[f.fiber] if f.fiber is defined else f.label }}</button>
+{% endfor %}
+</div>
+{% for g in groups %}<section class="app-g" id="{{ g.id }}" data-group>
+<div class="app-h"><h2 class="h3">{{ g.title }}</h2><p class="mini">{{ t.deal.supply }}</p><p class="mini">{{ t.deal.buy }}</p></div>
+{% for r in g.rows %}<article class="app-r" data-mats="{{ r.mats|join(' ') }}"><h3><a href="{{ link(r.key, lang) }}"{% if is_en(r.key, lang) %} hreflang="en"{% endif %}>{{ r.name }}{{ icon('arrow') }}</a></h3><p data-l="{{ t.deal.supply }}">{{ r.offer }}</p><p data-l="{{ t.deal.buy }}" class="take">{{ r.take }}</p></article>
+{% endfor %}</section>
+{% endfor %}</div>
+{%- endmacro %}
+
+{# Links from a material or product page to the applications it is used in #}
+{% macro used_strip(t, lang, page, cls='') -%}
+{% set u = used_in(page.key) %}
+{% if u %}<section class="section tight used{{ cls }}" id="used-in"><div class="wrap">
+<p class="label">{{ t.app.used }}</p>
+<ul class="uses">{% for p in u %}<li><a href="{{ link(p.key, lang) }}">{{ p.get('short') }}</a></li>{% endfor %}<li><a class="all" href="{{ link('/applications/', lang) }}">{{ t.app.all }}{{ icon('arrow') }}</a></li></ul>
+</div></section>{% endif %}
 {%- endmacro %}

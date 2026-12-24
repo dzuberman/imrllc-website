@@ -14,7 +14,7 @@ lead: Every reactor start and grade change leaves material that is too good for 
 actions: [{label: Start a conversation, url: /contact/}]
 photo: cf-bobbins-box
 facts: [[For, "Polymer producers, compounders, fiber producers, large processors"], [Typical, "ECTFE powder, PPA and LCP lumps, off-spec PAEK, sulfone and fluoropolymer lots, off-grade fiber"], [Terms, "NDA, agreed resale regions and uses"]]
-related: [/polymers/lcp/, /polymers/pfa-fep-etfe-ectfe/, /trading/]
+related: [/applications/, /polymers/lcp/, /polymers/pfa-fep-etfe-ectfe/]
 ---
 ## What we take
 

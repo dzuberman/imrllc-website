@@ -102,7 +102,7 @@ buy_table:
     forms: Hilo, tejido, paneles balísticos, recortes de fieltro y no tejido
     notes: Indique recubrimientos y antigüedad
     lot: Consultar
-  note: 'Los plásticos técnicos como POM, PC y PMMA pasan por nuestro [comercio de materiales](/trading/). Productores con subproductos regulares: vea [retirada de subproductos](/by-products/).'
+  note: "Los plásticos técnicos como POM, PC y PMMA pasan por nuestro [comercio de materiales](/trading/). Productores con subproductos regulares: vea [retirada de subproductos](/by-products/). ¿No sabe cómo se llama su material? Busque su producto en [aplicaciones](/applications/)."
 prepare:
   eyebrow: Consiga mejor precio
   title: Cinco hábitos que aumentan el valor

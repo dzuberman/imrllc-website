@@ -9,7 +9,7 @@
 {% for u, k in [('/fibers/carbon-fiber/', 'carbon'), ('/fibers/para-aramid-kevlar/', 'aramid'), ('/fibers/pbo-zylon/', 'pbo'), ('/fibers/preox-opan/', 'preox'), ('/fibers/specialty-fibers/', 'other')] %}<li><a href="{{ link(u, lang) }}">{{ t.fibers[k] }}</a></li>{% endfor %}</ul>
 <p class="mini">{{ t.footer.tools }}</p><ul><li><a href="{{ link('/materials-data/', lang) }}">{{ t.footer.data }}</a></li><li><a href="{{ link('/tools/', lang) }}">{{ t.footer.calc }}</a></li></ul></nav>
 <nav aria-label="{{ t.footer.services }}"><p class="mini">{{ t.footer.services }}</p><ul>
-{% for u, k in [('/sell-scrap/', 'sell'), ('/recycling/', 'recycling'), ('/compounding/', 'compounding'), ('/products/', 'products'), ('/by-products/', 'byproducts'), ('/trading/', 'trading')] %}<li><a href="{{ link(u, lang) }}">{{ t.footer.links[k] }}</a></li>{% endfor %}</ul></nav>
+{% for u, k in [('/sell-scrap/', 'sell'), ('/recycling/', 'recycling'), ('/compounding/', 'compounding'), ('/products/', 'products'), ('/applications/', 'applications'), ('/by-products/', 'byproducts'), ('/trading/', 'trading')] %}<li><a href="{{ link(u, lang) }}">{{ t.nav.applications if k == 'applications' else t.footer.links[k] }}</a></li>{% endfor %}</ul></nav>
 <nav aria-label="{{ t.footer.company }}"><p class="mini">{{ t.footer.company }}</p><ul>
 {% for u, k in [('/about/', 'about'), ('/global-network/', 'network'), ('/library/', 'library'), ('/faq/', 'faq'), ('/contact/', 'contact'), ('/privacy/', 'privacy')] %}<li><a href="{{ link(u, lang) }}">{{ t.footer.links[k] }}</a></li>{% endfor %}</ul></nav>
 </div>

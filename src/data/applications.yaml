@@ -1,0 +1,23 @@
+# Applications section. The pages themselves are in src/content/en/applications/, one file each.
+# filters: buttons above the index; an application appears when its materials table links to one of the pages.
+# label: same text in every language · fiber: name taken from the language file (fibers).
+filters:
+  - {id: paek, label: PEEK · PEKK, pages: [/polymers/peek/, /polymers/pekk-paek/]}
+  - {id: imides, label: PEI · PAI · PI · PBI, pages: [/polymers/pei-ultem/, /polymers/pai-torlon/, /polymers/polyimide-vespel/, /polymers/pbi-celazole/]}
+  - {id: sulfones, label: PSU · PPSU · PPS · LCP, pages: [/polymers/psu-pesu-ppsu/, /polymers/pps/, /polymers/lcp/]}
+  - {id: polyamides, label: PPA · PK · PBT, pages: [/polymers/ppa-specialty-polyamides/, /polymers/polyketone-polyesters/]}
+  - {id: fluoro, label: PTFE · PVDF · PFA · FKM, pages: [/polymers/ptfe/, /polymers/pvdf/, /polymers/pfa-fep-etfe-ectfe/, /polymers/fkm-ffkm/]}
+  - {id: carbon, fiber: carbon, pages: [/fibers/carbon-fiber/]}
+  - {id: aramid, label: Kevlar® · Twaron® · PBO, pages: [/fibers/para-aramid-kevlar/, /fibers/pbo-zylon/]}
+  - {id: heat, label: Preox · Nomex® · P84®, pages: [/fibers/preox-opan/, /fibers/specialty-fibers/]}
+
+# forms: "By form" table on the index. Names are in src/content/<lang>/applications/index.md.
+forms:
+  - {id: granule, url: /products/, apps: [connectors-electronics, pumps-valves-chemical-piping, wire-cable-motor-insulation, 3d-printing, medical-devices]}
+  - {id: compounds, url: /compounding/, apps: [carbon-fiber-parts, gears-drive-parts, bearings-bushings-wear-parts, esd-conductive-plastics, batteries-electric-vehicles, oil-gas-parts]}
+  - {id: rods, url: /products/polymer-rods/, apps: [seals-piston-rings-valve-seats, bearings-bushings-wear-parts, semiconductor-parts, oil-gas-parts, aircraft-parts]}
+  - {id: powders, url: /products/micronized-powders/, apps: [coatings-inks-lubricants, bearings-bushings-wear-parts, seals-piston-rings-valve-seats, brake-pads-friction-linings]}
+  - {id: chopped, url: /fibers/carbon-fiber/, apps: [carbon-fiber-parts, concrete-paper-veils, 3d-printing, esd-conductive-plastics, brake-pads-friction-linings]}
+  - {id: pulp, url: /fibers/para-aramid-kevlar/, apps: [brake-pads-friction-linings, gaskets-compression-packing, ropes-belts-hoses, coatings-inks-lubricants, concrete-paper-veils]}
+  - {id: yarns, url: /products/fire-blankets-nonwovens/, apps: [protective-clothing-gloves, gaskets-compression-packing, ropes-belts-hoses, membranes-filtration]}
+  - {id: felts, url: /products/fire-blankets-nonwovens/, apps: [welding-fire-protection, hot-glass-aluminum-felts, batteries-electric-vehicles, aircraft-parts]}

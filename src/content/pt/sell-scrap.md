@@ -102,7 +102,7 @@ buy_table:
     forms: Fio, tecido, painéis balísticos, aparas de feltro e nãotecido
     notes: Informe revestimento e idade
     lot: Consulte
-  note: 'Plásticos de engenharia como POM, PC e PMMA passam pelo nosso [comércio de materiais](/trading/). Produtores com subprodutos regulares: veja [retirada de subprodutos](/by-products/).'
+  note: "Plásticos de engenharia como POM, PC e PMMA passam pelo nosso [comércio de materiais](/trading/). Produtores com subprodutos regulares: veja [retirada de subprodutos](/by-products/). Não sabe o nome do seu material? Procure o seu produto em [aplicações](/applications/)."
 prepare:
   eyebrow: Consiga um preço melhor
   title: Cinco hábitos que aumentam o valor

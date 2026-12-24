@@ -102,7 +102,7 @@ buy_table:
     forms: Filati, tessuti, pannelli balistici, ritagli di feltro e nontessuto
     notes: Indica rivestimenti ed età
     lot: Su richiesta
-  note: 'I tecnopolimeri come POM, PC e PMMA passano dal nostro [commercio di materiali](/trading/). Produttori con sottoprodotti regolari: vedi [ritiro dei sottoprodotti](/by-products/).'
+  note: "I tecnopolimeri come POM, PC e PMMA passano dal nostro [commercio di materiali](/trading/). Produttori con sottoprodotti regolari: vedi [ritiro dei sottoprodotti](/by-products/). Non sai come si chiama il tuo materiale? Cerca il tuo prodotto nelle [applicazioni](/applications/)."
 prepare:
   eyebrow: Ottenere un prezzo migliore
   title: Cinque abitudini che aumentano il valore

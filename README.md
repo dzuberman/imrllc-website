@@ -23,6 +23,9 @@ python tools/check_site.py
 |---|---|
 | Email, phone, WhatsApp, LinkedIn, addresses, main menu | `src/data/site.yaml` (empty fields stay hidden) |
 | Text of a page | `src/content/en/…`, one Markdown file per page |
+| An application (what we supply, what we buy) | `src/content/en/applications/`, one file per application; `make` is the box for buyers, `left` the box for sellers |
+| Names and one-line summaries of the applications in other languages | `src/content/<language>/applications/index.md`, one line per application |
+| Material buttons and the "By form" list on the Applications page | `src/data/applications.yaml` |
 | Translations of a page | `src/content/<language>/…`, same file name |
 | Buttons, form and other short interface texts | `src/data/i18n/<language>.yaml` |
 | Polymer and fiber values, with their sources | `src/data/materials.yaml` |
@@ -34,6 +37,8 @@ python tools/check_site.py
 | Colors, fonts, spacing | `src/static/css/site.css` (the colors are listed at the top) |
 
 A page that has no translation is linked in English, so new pages can start in English only.
+
+To add an application, copy one of the files in `src/content/en/applications/`, change its text, `group` and `order`, and add its line to the eight other `applications/index.md` files. The index, the home page, the menu of its group and the "Used in" links on the material pages update themselves: a material page lists every application whose `fit` table links to it.
 
 ## Material values
 

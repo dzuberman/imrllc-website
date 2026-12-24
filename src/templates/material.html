@@ -23,6 +23,7 @@
 <p class="fine">{{ t.data.more|safe }}</p>
 </div></section>{% endif %}
 {% if page.get('gallery') %}<section class="section"><div class="wrap"><div class="gallery">{% for g in page.get('gallery') %}{{ m.photo(g, sizes='(max-width: 700px) 100vw, 33vw') }}{% endfor %}</div></div></section>{% endif %}
+{{ m.used_strip(t, lang, page) }}
 {% if page.get('faq') %}<section class="section"><div class="wrap narrow">{{ m.head('FAQ', page.get('faq_title') or t.faq_title) }}{{ m.faq_list(page.get('faq')) }}</div></section>{% endif %}
 {{ m.contact_block(t, lang, page, title=page.get('contact_title', '')) }}
 {% include '_related.html' %}

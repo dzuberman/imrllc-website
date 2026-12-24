@@ -1,0 +1,14 @@
+{# Index of all applications #}
+{% extends 'base.html' %}
+{% block schema %}{% set els = [] %}{% for g in applications(lang) %}{% for r in g.rows %}{% set _ = els.append({"@type": "ListItem", "position": els|length + 1, "name": r.name, "url": site.base_url ~ link(r.key, lang)}) %}{% endfor %}{% endfor %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "CollectionPage", "name": page.get('title'), "url": site.base_url ~ page.url, "inLanguage": lang_meta[lang].hreflang, "mainEntity": {"@type": "ItemList", "numberOfItems": els|length, "itemListElement": els}}|jsonld }}</script>{% endblock %}
+{% block main %}
+{% include '_pagehead.html' %}
+<section class="section tight" id="index"><div class="wrap">{{ m.app_index(t, lang) }}
+{% if page.get('note') %}<p class="fine">{{ page.get('note')|md }}</p>{% endif %}</div></section>
+{% set f = page.get('forms') %}{% set names = {} %}{% for g in applications(lang) %}{% for r in g.rows %}{% set _ = names.update({r.slug: r}) %}{% endfor %}{% endfor %}
+<section class="section alt" id="forms"><div class="wrap">{{ m.head(f.label, f.title, f.intro) }}
+<dl class="forms">{% for x in app_data.forms %}<div><dt><a href="{{ link(x.url, lang) }}"{% if is_en(x.url, lang) %} hreflang="en"{% endif %}>{{ f.names[x.id] }}</a></dt><dd><ul class="uses">{% for s in x.apps %}<li><a href="{{ link(names[s].key, lang) }}"{% if is_en(names[s].key, lang) %} hreflang="en"{% endif %}>{{ names[s].name }}</a></li>{% endfor %}</ul></dd></div>{% endfor %}</dl>
+</div></section>
+{{ m.contact_block(t, lang, page, title=t.app.contact_title, text=t.app.contact_text) }}
+{% endblock %}

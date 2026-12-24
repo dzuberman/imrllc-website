@@ -68,6 +68,11 @@ fibers:
       v: LOI > 45
       k: índice de oxigênio (LOI)
     text: Não funde, não goteja e não queima no ar. Para mantas, feltros e fios.
+applications:
+  eyebrow: "Aplicações"
+  title: "Para que serve?"
+  intro: "Nosso material entra nestes produtos, e fabricá-los deixa resíduos que compramos. Cada página mostra os dois lados."
+  card: {title: "Dois lados da mesma peça", text: "Precisa de material para um destes produtos ou tem sobras da fabricação? Nos dois casos, uma mensagem basta."}
 lines:
   eyebrow: O que fazemos
   title: Uma só cadeia, da coleta ao produto acabado

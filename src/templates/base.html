@@ -36,7 +36,7 @@
 {% for n in site.nav %}<a href="{{ link(n.url, lang) }}"{% if page.key.startswith(n.url) %} aria-current="{{ 'page' if page.key == n.url else 'true' }}"{% endif %}{% if is_en(n.url, lang) %} hreflang="en"{% endif %}>{{ t.nav[n.t] }}</a>{% endfor %}
 <div class="langs-m">{% for l in site.languages %}<a href="{{ link(page.key, l.code) if page.key in by_key and l.code in by_key[page.key] else link('/', l.code) }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{{ ' aria-current="true"' if l.code == lang }}>{{ l.name }}</a>{% endfor %}</div>
 </nav>
-<a class="btn btn-line nav-cta" href="{{ link('/contact/', lang) }}#inquiry">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a>
+<a class="btn btn-line nav-cta" href="{{ '#inquiry' if page.get('template') in ['application', 'applications'] else link('/contact/', lang) ~ '#inquiry' }}" data-topic="sell">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a>
 <details class="langs"><summary aria-label="{{ t.language }}">{{ lang_meta[lang].label }}</summary><div>{% for l in site.languages %}<a href="{{ link(page.key, l.code) if page.key in by_key and l.code in by_key[page.key] else link('/', l.code) }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{{ ' aria-current="true"' if l.code == lang }}>{{ l.name }}</a>{% endfor %}</div></details>
 <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="{{ t.menu }}"><i></i><i></i><i></i></button>
 </div></header>
@@ -44,7 +44,7 @@
 {% block main %}{% endblock %}
 </main>
 {% include '_footer.html' %}
-<div class="bar"><a class="btn btn-primary" href="{{ '#inquiry' if page.get('template') in ['contact', 'sell', 'home', 'material'] else link('/contact/', lang) ~ '#inquiry' }}">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a><a class="btn btn-ghost" href="mailto:{{ site.email }}">{{ m.icon('mail') }}<span>{{ t.contact.email }}</span></a>{% if site.phone %}<a class="btn btn-ghost" href="{{ site.phone_href }}">{{ m.icon('phone') }}</a>{% endif %}</div>
+<div class="bar"><a class="btn btn-primary" href="{{ '#inquiry' if page.get('template') in ['contact', 'sell', 'home', 'material', 'application', 'applications'] else link('/contact/', lang) ~ '#inquiry' }}" data-topic="sell">{{ m.icon('camera') }}<span>{{ t.send_photos }}</span></a><a class="btn btn-ghost" href="mailto:{{ site.email }}">{{ m.icon('mail') }}<span>{{ t.contact.email }}</span></a>{% if site.phone %}<a class="btn btn-ghost" href="{{ site.phone_href }}">{{ m.icon('phone') }}</a>{% endif %}</div>
 <script src="{{ asset('js/site.js') }}" defer></script>
 {% block scripts %}{% endblock %}
 </body>

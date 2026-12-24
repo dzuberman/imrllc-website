@@ -68,6 +68,11 @@ fibers:
       v: LOI > 45
       k: indice di ossigeno (LOI)
     text: Non fonde, non gocciola e non brucia in aria. Per coperte, feltri e filati.
+applications:
+  eyebrow: "Applicazioni"
+  title: "A che cosa serve?"
+  intro: "Il nostro materiale entra in questi prodotti, e produrli lascia scarti che acquistiamo. Ogni pagina mostra entrambi i lati."
+  card: {title: "Due lati dello stesso pezzo", text: "Ti serve materiale per uno di questi prodotti, o ti restano scarti di produzione? In entrambi i casi basta un messaggio."}
 lines:
   eyebrow: Che cosa facciamo
   title: Un’unica filiera, dalla raccolta al prodotto finito

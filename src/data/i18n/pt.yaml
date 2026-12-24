@@ -16,6 +16,7 @@ nav:
   recycling: Reciclagem
   compounding: Compostos
   products: Produtos
+  applications: Aplicações
   library: Biblioteca
   about: Sobre
 fibers:
@@ -121,6 +122,8 @@ form:
   location_hint: Cidade e país
   message: Outras informações
   message_hint: Forma, estado, contato com outras substâncias, prazo
+  # shown instead when the visitor asks for material
+  need: {photos: "Adicione um desenho, uma ficha técnica ou uma foto da peça", place: "Local de entrega", more: "Peça ou processo, temperatura, substâncias em contato, forma desejada, normas exigidas"}
   submit: Enviar
   privacy: Usamos seus dados apenas para responder. <a href="/privacy/" hreflang="en">Privacidade (em inglês)</a>
   sending: Enviando …
@@ -161,6 +164,23 @@ footer:
   rights: Todos os direitos reservados.
   group: Parte do grupo GCMG, Global Consulting & Manufacturing Group
 # Polymer explorer words and photo captions; anything missing here is shown in English.
+app:
+  filter: "Filtrar por material"
+  used: "Usado em"
+  all: "Todas as aplicações"
+  ask: "Pedir material"
+  offer: "Oferecer resíduos"
+  need: "Precisa de material"
+  have: "Tem sobras"
+  fit_label: "Materiais"
+  fit_title: "Materiais adequados"
+  fit_cols: ["Material", "O que fornecemos", "Por que é usado aqui", "Atenção"]
+  waste_label: "Resíduos e subprodutos"
+  waste_title: "O que sobra e no que se transforma"
+  waste_cols: ["Onde surge", "O que sobra", "Como manter o valor", "No que se transforma"]
+  lots: "Os lotes mínimos usuais estão em [vender resíduos](/sell-scrap/). Quantidades menores ou incomuns: basta perguntar."
+  contact_title: "Peça material ou ofereça o seu."
+  contact_text: "Conte o que você fabrica e do que precisa ou o que sobra. Algumas fotos, um desenho ou o nome do grau bastam. Respondemos em 24 horas."
 terms:
   Density: Densidade
   Density GF33: Densidade GF33

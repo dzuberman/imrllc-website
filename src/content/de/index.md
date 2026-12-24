@@ -68,6 +68,11 @@ fibers:
       v: LOI > 45
       k: Sauerstoffindex (LOI)
     text: Schmilzt nicht, tropft nicht und brennt nicht an Luft. Für Decken, Filze und Garne.
+applications:
+  eyebrow: "Anwendungen"
+  title: "Wofür wird es gebraucht?"
+  intro: "Unser Material steckt in diesen Produkten, und bei ihrer Herstellung fallen Abfälle an, die wir kaufen. Jede Seite zeigt beides."
+  card: {title: "Zwei Seiten desselben Teils", text: "Sie brauchen Material für eines dieser Produkte oder haben Reste aus der Fertigung? In beiden Fällen genügt eine Nachricht."}
 lines:
   eyebrow: Was wir tun
   title: Eine Kette von der Sammlung bis zum Fertigprodukt

@@ -41,7 +41,7 @@ buy_table:
     - {polymer: "FKM, FFKM", url: /polymers/fkm-ffkm/, forms: "Flash, rejected seals, uncured compound", notes: "Case by case", lot: Ask}
     - {polymer: Carbon fiber, url: /fibers/carbon-fiber/, forms: "Bobbins, loose roving, selvedge, dry fabric; prepreg trim case by case", notes: "A photo of the bobbin label says it all", lot: Ask}
     - {polymer: "Kevlar® and para-aramid, PBO, preox, PBI fiber", url: /fibers/para-aramid-kevlar/, forms: "Yarn, fabric, ballistic panels, felt and nonwoven trim", notes: "Mention coatings and age", lot: Ask}
-  note: "Engineering plastics such as POM, PC and PMMA go through our [trading desk](/trading/). Polymer producers with recurring by-products: see [by-product off-take](/by-products/)."
+  note: "Engineering plastics such as POM, PC and PMMA go through our [trading desk](/trading/). Polymer producers with recurring by-products: see [by-product off-take](/by-products/). Not sure what your material is called? Find the product you make under [applications](/applications/)."
 prepare:
   eyebrow: Get a better price
   title: Five habits that raise the value of scrap

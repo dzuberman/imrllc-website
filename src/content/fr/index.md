@@ -68,6 +68,11 @@ fibers:
       v: LOI > 45
       k: indice d’oxygène (LOI)
     text: Ne fond pas, ne goutte pas, ne brûle pas à l’air. Pour couvertures, feutres et fils.
+applications:
+  eyebrow: "Applications"
+  title: "À quoi cela sert-il ?"
+  intro: "Nos matières entrent dans ces produits, et leur fabrication laisse des déchets que nous achetons. Chaque page montre les deux côtés."
+  card: {title: "Les deux faces d’une même pièce", text: "Il vous faut une matière pour l’un de ces produits, ou il vous reste des chutes de fabrication ? Dans les deux cas, un message suffit."}
 lines:
   eyebrow: Notre activité
   title: Une seule chaîne, de la collecte au produit fini

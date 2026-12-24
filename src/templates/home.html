@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% block main %}
-{% set h = page.get('hero') %}
+{% set h = page.get('hero') %}{% set bg = cycler('', ' alt') %}
 <section class="hero"><canvas class="hero-canvas" aria-hidden="true"></canvas><div class="hero-fade" aria-hidden="true"></div>
 <div class="wrap hero-grid">
 <div class="hero-l">
@@ -16,41 +16,48 @@
 <div class="ticker" aria-hidden="true"><div class="ticker-t">{% for _ in range(2) %}{% for l, hi in site.ticker %}<span{{ ' class="hi"' if hi }}><i></i>{{ l }}</span>{% endfor %}{% endfor %}</div></div>
 
 {% set a = page.get('paths') %}
-<section class="section" id="about"><div class="wrap">{{ m.head(a.eyebrow, a.title, a.intro) }}
+<section class="section{{ bg.next() }}" id="about"><div class="wrap">{{ m.head(a.eyebrow, a.title, a.intro) }}
 <div class="grid3">{% for c in a.cards %}<a class="card link" href="{{ link(c.url, lang) }}"><span class="card-i">{{ m.icon(c.icon) }}</span><h3>{{ c.title }}</h3><p>{{ c.text|md }}</p><span class="go">{{ c.link }}{{ m.icon('arrow') }}</span></a>{% endfor %}</div>
 </div></section>
 
 {% set x = page.get('explorer') %}
-<section class="section alt" id="polymers"><div class="wrap">{{ m.head(x.eyebrow, x.title, x.intro) }}
+<section class="section{{ bg.next() }}" id="polymers"><div class="wrap">{{ m.head(x.eyebrow, x.title, x.intro) }}
 {{ m.explorer(t, lang, core=True) }}
 <p class="after"><a class="go" href="{{ link('/polymers/', lang) }}">{{ x.all }}{{ m.icon('arrow') }}</a><a class="go" href="{{ link('/materials-data/', lang) }}">{{ t.footer.data }}{{ m.icon('arrow') }}</a></p>
 </div></section>
 
 {% set fb = page.get('fibers') %}
-<section class="section" id="fibres"><div class="wrap">{{ m.head(fb.eyebrow, fb.title, fb.intro) }}
+<section class="section{{ bg.next() }}" id="fibres"><div class="wrap">{{ m.head(fb.eyebrow, fb.title, fb.intro) }}
 <div class="fiber-grid">{% for c in fb.cards %}<a class="fcard" href="{{ link(c.url, lang) }}">{% if c.fig is defined %}<div class="fig"><b>{{ c.fig.v }}</b><span>{{ c.fig.k }}</span></div>{% elif c.photo is defined %}{{ m.photo(c.photo, sizes='(max-width: 700px) 100vw, 25vw', cap=False) }}{% endif %}<div><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div></a>{% endfor %}</div>
 </div></section>
 
+{% set ap = page.get('applications') %}
+<section class="section{{ bg.next() }}" id="applications"><div class="wrap">{{ m.head(ap.eyebrow, ap.title, ap.intro) }}
+<div class="grid3">{% for g in applications(lang) %}<div class="card"><h3><a href="{{ link('/applications/', lang) }}#{{ g.id }}">{{ g.title }}</a></h3><ul class="links">{% for r in g.rows %}<li><a href="{{ link(r.key, lang) }}"{% if is_en(r.key, lang) %} hreflang="en"{% endif %}>{{ r.name }}</a></li>{% endfor %}</ul></div>{% endfor %}
+<div class="card both"><h3>{{ ap.card.title }}</h3><p>{{ ap.card.text }}</p><a class="btn btn-primary" href="#inquiry" data-topic="buy"><span>{{ t.app.ask }}</span></a><a class="btn btn-ghost" href="#inquiry" data-topic="sell">{{ m.icon('camera') }}<span>{{ t.app.offer }}</span></a></div></div>
+<p class="after"><a class="go" href="{{ link('/applications/', lang) }}">{{ t.app.all }}{{ m.icon('arrow') }}</a></p>
+</div></section>
+
 {% set l = page.get('lines') %}
-<section class="section alt" id="capabilities"><div class="wrap">{{ m.head(l.eyebrow, l.title, l.intro) }}
+<section class="section{{ bg.next() }}" id="capabilities"><div class="wrap">{{ m.head(l.eyebrow, l.title, l.intro) }}
 <div class="grid3">{% for c in l.cards %}<a class="card link" href="{{ link(c.url, lang) }}"><span class="card-i">{{ m.icon(c.icon) }}</span><p class="card-n">0{{ loop.index }}</p><h3>{{ c.title }}</h3><p>{{ c.text|md }}</p><ul class="tags">{% for g in c.tags %}<li>{{ g|term }}</li>{% endfor %}</ul></a>{% endfor %}</div>
 </div></section>
 
 {% set r = page.get('routes') %}
-<section class="section" id="recycling"><div class="wrap">{{ m.head(r.eyebrow, r.title, r.intro) }}
+<section class="section{{ bg.next() }}" id="recycling"><div class="wrap">{{ m.head(r.eyebrow, r.title, r.intro) }}
 <div class="grid3 routes">{% for c in r['items'] %}<div class="card route r{{ loop.index }}"><p class="card-n">{{ t.route }} {{ loop.index }}</p><h3>{{ c.title }}</h3><p>{{ c.text|md }}</p>{% if c.steps is defined %}<ol class="flow">{% for s in c.steps %}<li>{{ s }}</li>{% endfor %}</ol>{% endif %}</div>{% endfor %}</div>
 {% if page.get('quality') %}{% set q = page.get('quality') %}<div class="quality"><div><p class="label">{{ q.eyebrow }}</p><h3 class="h3">{{ q.title }}</h3></div>{% for i in q['items'] %}<div><p class="metric">{{ i.metric }}</p><p><b>{{ i.title }}{{ '：' if lang in ('zh', 'ja') else ':' if lang == 'ko' else '.' }}</b> {{ i.text }}</p></div>{% endfor %}</div>{% endif %}
 <p class="after"><a class="go" href="{{ link('/recycling/', lang) }}">{{ r.more }}{{ m.icon('arrow') }}</a></p>
 </div></section>
 
 {% if page.get('tools') %}{% set q = page.get('tools') %}
-<section class="section alt" id="library"><div class="wrap">{{ m.head(q.eyebrow, q.title, q.intro) }}
+<section class="section{{ bg.next() }}" id="library"><div class="wrap">{{ m.head(q.eyebrow, q.title, q.intro) }}
 {{ m.thermal_map(t, lang) }}
 <div class="grid3 mt">{% for c in q.cards %}<a class="card link" href="{{ link(c.url, lang) }}"><p class="card-k">{{ c.kicker }}</p><h3>{{ c.title }}</h3><p>{{ c.text }}</p></a>{% endfor %}</div>
 </div></section>{% endif %}
 
 {% set n = page.get('network') %}
-<section class="section" id="global"><div class="wrap">{{ m.head(n.eyebrow, n.title, n.intro) }}
+<section class="section{{ bg.next() }}" id="global"><div class="wrap">{{ m.head(n.eyebrow, n.title, n.intro) }}
 <div class="grid4">{% for c in n.regions %}<div class="card"><p class="card-k">{{ c.kicker }}</p><h3>{{ c.name }}</h3><p>{{ c.text }}</p></div>{% endfor %}</div>
 <p class="after"><a class="go" href="{{ link('/global-network/', lang) }}">{{ n.more }}{{ m.icon('arrow') }}</a></p>
 </div></section>

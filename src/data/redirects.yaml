@@ -61,3 +61,25 @@ redirects:
   - {from: /fire-blankets, to: /products/fire-blankets-nonwovens/}
   - {from: /semi-finished-products, to: /products/}
   - {from: /producer-by-products, to: /by-products/}
+  # Applications
+  - {from: /industries, to: /applications/}
+  - {from: /uses, to: /applications/}
+  - {from: /markets, to: /applications/}
+  - {from: /application, to: /applications/}
+  - {from: /brake-pads, to: /applications/brake-pads-friction-linings/}
+  - {from: /friction-materials, to: /applications/brake-pads-friction-linings/}
+  - {from: /bearings, to: /applications/bearings-bushings-wear-parts/}
+  - {from: /gears, to: /applications/gears-drive-parts/}
+  - {from: /seals, to: /applications/seals-piston-rings-valve-seats/}
+  - {from: /gaskets, to: /applications/gaskets-compression-packing/}
+  - {from: /oil-gas, to: /applications/oil-gas-parts/}
+  - {from: /semiconductor, to: /applications/semiconductor-parts/}
+  - {from: /filtration, to: /applications/membranes-filtration/}
+  - {from: /connectors, to: /applications/connectors-electronics/}
+  - {from: /batteries, to: /applications/batteries-electric-vehicles/}
+  - {from: /esd, to: /applications/esd-conductive-plastics/}
+  - {from: /ballistic-vest-recycling, to: /applications/ballistic-armor/}
+  - {from: /body-armor-recycling, to: /applications/ballistic-armor/}
+  - {from: /aerospace, to: /applications/aircraft-parts/}
+  - {from: /3d-printing, to: /applications/3d-printing/}
+  - {from: /medical, to: /applications/medical-devices/}

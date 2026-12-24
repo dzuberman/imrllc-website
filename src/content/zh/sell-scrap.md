@@ -102,7 +102,7 @@ buy_table:
     forms: 纱线、织物、防弹片、毡和非织造布边料
     notes: 请注明涂层和年限
     lot: 请询问
-  note: POM、PC、PMMA 等工程塑料由我们的[贸易部门](/trading/)处理。有稳定副产品的聚合物生产商请参阅[副产品收购](/by-products/)。
+  note: "POM、PC、PMMA 等工程塑料由我们的[贸易部门](/trading/)处理。有稳定副产品的聚合物生产商请参阅[副产品收购](/by-products/)。不清楚材料名称？请在[应用](/applications/)中查找您生产的产品。"
 prepare:
   eyebrow: 卖出更好的价格
   title: 提升废料价值的五个习惯

@@ -16,10 +16,10 @@ cards:
   - {title: Granules and regrind, url: /polymers/, fig: {v: DSC · TGA · MFI, k: checked on every lot}, text: "Recovered PEEK, PEKK, PEI, sulfones, PPS and melt-processable fluoropolymers, tested lot by lot.", tags: [Regrind, Granule, CoA]}
   - {title: Compounds, url: /compounding/, fig: {v: 10–40%, k: carbon fiber by weight}, text: "Carbon-fiber, glass-fiber, wear and ESD grades from recovered, virgin or blended resin.", tags: [CF 10–40%, GF, PTFE, ESD]}
   - {title: Chopped and milled fiber, url: /fibers/carbon-fiber/, fig: {v: 0.1–12 mm, k: cut length}, text: "Oversized carbon fiber, para-aramid and hybrid bundles, cut from 0.1 to 12 mm.", tags: [Carbon, Kevlar®, Hybrid]}
-  - {title: Polymer rods, url: /products/polymer-rods/, fig: {v: PEEK · PESU · PPS, k: rods for machining}, text: "PEEK, PESU, PPS and other high-performance rods for machining.", tags: [PEEK, PESU, PPS]}
+  - {title: "Rods, sheets, semi-finished", url: /products/polymer-rods/, fig: {v: PEEK · PESU · PPS, k: rods for machining}, text: "Rods for machining in PEEK, PESU, PPS and other polymers. Sheets and other shapes on request.", tags: [PEEK, PESU, PPS]}
   - {title: "Fire blankets, nonwovens, yarns", url: /products/fire-blankets-nonwovens/, fig: {v: LOI > 45, k: oxygen index of preox fiber}, text: "Para-aramid, preox, PBO, PBI and phenolic fibers, needled and spun into heat protection.", tags: [Preox, Para-aramid, PBI]}
   - {title: Micronized powders, url: /products/micronized-powders/, fig: {v: "PTFE · PAI · PI · PBI", k: four powder families}, text: "PTFE, PAI, polyimide and PBI powders that add slip, wear and heat resistance.", tags: [PTFE, PAI, Vespel®, PBI]}
-related: [/materials-data/, /library/regrind-vs-repelletized-granule/, /tools/]
+related: [/applications/, /materials-data/, /library/regrind-vs-repelletized-granule/]
 ---
 ## Regrind, granule or compound?
 

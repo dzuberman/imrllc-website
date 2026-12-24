@@ -102,7 +102,7 @@ buy_table:
     forms: 실, 직물, 방탄 패널, 펠트·부직포 자투리
     notes: 코팅과 사용 연수를 알려 주세요
     lot: 문의
-  note: POM, PC, PMMA 같은 엔지니어링 플라스틱은 [트레이딩](/trading/)에서 다룹니다. 부산물이 정기적으로 나오는 제조사는 [부산물 매입](/by-products/)을 참고하세요.
+  note: "POM, PC, PMMA 같은 엔지니어링 플라스틱은 [트레이딩](/trading/)에서 다룹니다. 부산물이 정기적으로 나오는 제조사는 [부산물 매입](/by-products/)을 참고하세요. 소재 이름을 모르시면 [용도](/applications/)에서 만드시는 제품을 찾아보세요."
 prepare:
   eyebrow: 더 좋은 가격을 위해
   title: 스크랩의 가치를 높이는 다섯 가지 습관

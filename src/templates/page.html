@@ -11,6 +11,7 @@
 </aside>
 </div></section>
 {% if page.get('gallery') %}<section class="section alt"><div class="wrap"><div class="gallery">{% for g in page.get('gallery') %}{{ m.photo(g, sizes='(max-width: 700px) 100vw, 33vw') }}{% endfor %}</div></div></section>{% endif %}
+{{ m.used_strip(t, lang, page) }}
 {% if page.get('faq') %}<section class="section"><div class="wrap narrow">{{ m.head('FAQ', page.get('faq_title') or t.faq_title) }}{{ m.faq_list(page.get('faq')) }}</div></section>{% endif %}
 {% include '_related.html' %}
 {% endblock %}

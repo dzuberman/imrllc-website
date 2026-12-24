@@ -11,5 +11,5 @@ eyebrow: Polymer explorer
 h1: Every polymer we handle
 lead: Open a family for its key data and grades, then go to its page for scrap forms, look-alikes and the recycling route. All values come from producers' datasheets.
 actions: [{label: Send photos, url: /contact/}, {label: Identify unknown scrap, url: /tools/}]
-related: [/materials-data/, /tools/, /library/identify-plastic-scrap/]
+related: [/applications/, /materials-data/, /library/identify-plastic-scrap/]
 ---

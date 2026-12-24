@@ -9,7 +9,7 @@ at_a_glance: At a glance
 related: Related pages
 route: Route
 faq_title: Questions we get
-nav: {polymers: Polymers, fibers: Fibers, recycling: Recycling, compounding: Compounding, products: Products, library: Library, about: About}
+nav: {polymers: Polymers, fibers: Fibers, recycling: Recycling, compounding: Compounding, products: Products, applications: Applications, library: Library, about: About}
 fibers: {carbon: Carbon fiber, aramid: "Para-aramid · Kevlar®", pbo: "PBO · Zylon®", preox: Preox · oxidized PAN, other: Other technical fibers}
 explorer:
   filter: Filter by family
@@ -87,6 +87,8 @@ form:
   location_hint: City, state or country
   message: Anything else
   message_hint: Form, condition, what it was in contact with, timing
+  # shown instead when the visitor asks for material
+  need: {photos: "Add a drawing, datasheet or photo of the part", place: "Deliver to", more: "Part or process, temperature, contact media, form you need, standards to meet"}
   submit: Send
   privacy: 'We use your details only to answer you. <a href="/privacy/">Privacy notice</a>'
   sending: Sending …
@@ -114,5 +116,22 @@ footer:
   tm: "All brand names and trademarks are the property of their respective owners. IRM LLC and GCMG S.L. are not affiliated with, endorsed by, or authorized distributors of any supplier named on this site; trade names are used for identification only."
   rights: All rights reserved.
   group: 'Part of the GCMG group, Global Consulting & Manufacturing Group'
+app:
+  filter: "Filter by material"
+  used: "Used in"
+  all: "All applications"
+  ask: "Ask for material"
+  offer: "Offer your scrap"
+  need: "You need material"
+  have: "You have leftovers"
+  fit_label: "Materials"
+  fit_title: "Materials that fit"
+  fit_cols: ["Material", "What we supply", "Why it is used here", "Watch out"]
+  waste_label: "Scrap and by-products"
+  waste_title: "What is left over, and what it becomes"
+  waste_cols: ["Where it arises", "What is left over", "How to keep its value", "What it becomes"]
+  lots: "Typical minimum lots are listed under [sell scrap](/sell-scrap/). Smaller or unusual quantities: just ask."
+  contact_title: "Ask for material, or offer yours."
+  contact_text: "Tell us what you make and what you need or have left over. A few photos, a drawing or the grade name are enough to start. We reply within 24 hours."
 terms: {}
 photos: {}

@@ -5,7 +5,7 @@
 <p class="label">{{ page.get('eyebrow') or page.get('short') }}</p>
 <h1 class="h1">{{ page.get('h1') or page.get('title') }}{% if (page.get('h1') or page.get('title'))[-1] not in '?!.？。' and lang not in ('zh', 'ja') %}<span class="stop">.</span>{% endif %}</h1>
 {% if page.get('lead') %}<p class="lead">{{ page.get('lead')|md }}</p>{% endif %}
-{% if page.get('actions') %}{{ m.actions(page.get('actions'), lang) }}{% elif page.get('template') == 'material' %}{{ m.actions([{'label': t.send_photos, 'url': '#inquiry'}, {'label': t.data.label, 'url': '#data' if page.get('rows') else '#deal'}], lang) }}{% endif %}
+{% if page.get('actions') %}{{ m.actions(page.get('actions'), lang) }}{% elif page.get('template') == 'application' %}{{ m.actions([{'label': t.app.ask, 'url': '#inquiry', 'topic': 'buy'}, {'label': t.app.offer, 'url': '#inquiry', 'topic': 'sell'}], lang) }}{% elif page.get('template') == 'material' %}{{ m.actions([{'label': t.send_photos, 'url': '#inquiry'}, {'label': t.data.label, 'url': '#data' if page.get('rows') else '#deal'}], lang) }}{% endif %}
 </div>
 {% if page.get('plate') %}{% set pl = page.get('plate') %}
 <aside class="plate" aria-label="{{ pl.title }}"><p class="plate-t">{{ pl.title }}</p><p class="plate-s">{{ pl.sub }}</p>

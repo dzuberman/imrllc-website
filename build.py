@@ -164,6 +164,32 @@ def main() -> int:
         kids = [p for p in pages if p.lang == "en" and p.key.startswith(prefix) and p.key != prefix]
         return sorted(kids, key=lambda p: (p.get("order", 99), p.get("title")))
 
+    # ── applications: one index per language, and "used in" links for every material page ──
+    app_data = load_yaml(DATA / "applications.yaml")
+    apps = children("/applications/")
+
+    def app_links(p) -> set:
+        """Pages an application refers to in its materials table and in "what we supply"."""
+        return {r[1] for r in p.get("fit", [])} | set(re.findall(r"\]\((/[^)#]+)", " ".join(p.get("make", {}).get("items", []))))
+
+    def applications(lang: str) -> list[dict]:
+        hub, out = page_for("/applications/", lang), []
+        for g in hub.get("groups"):
+            rows = []
+            for p in (a for a in apps if a.get("group") == g["id"]):
+                slug = p.key.strip("/").split("/")[-1]
+                own = hub.get("rows", {}).get(slug)
+                if lang != "en" and hub.lang == lang and not own:
+                    raise SystemExit(f"{lang}/applications/index.md: row {slug!r} missing")
+                name, offer, take = own or (p.get("short"), p.get("offer"), p.get("take"))
+                rows.append({"key": p.key, "slug": slug, "name": name, "offer": offer, "take": take,
+                             "mats": [f["id"] for f in app_data["filters"] if app_links(p) & set(f["pages"])]})
+            out.append({**g, "rows": rows})
+        return out
+
+    def used_in(key: str) -> list:
+        return [p for p in apps if key in app_links(p)]
+
     fam_rows = {r["id"]: r for f in materials["families"] for r in f["rows"]}
     fib_rows = {r["id"]: r for r in materials["fibers"]}
     photos = load_yaml(DATA / "photos.yaml")
@@ -207,7 +233,7 @@ def main() -> int:
     env.globals.update(site=site, materials=materials, polymers=polymers, faq=faq, network=network, i18n=i18n,
                        langs=langs, lang_meta=lang_meta, asset=lambda p: assets.get(p, "/assets/" + p), link=link,
                        is_en=is_en, page_for=page_for, by_key=by_key, children=children, fam_rows=fam_rows,
-                       fib_rows=fib_rows, photos=photos, thermal=thermal_rows(materials))
+                       fib_rows=fib_rows, photos=photos, applications=applications, used_in=used_in, app_data=app_data, thermal=thermal_rows(materials))
 
     for p in pages:
         now["lang"] = p.lang
@@ -252,7 +278,8 @@ def main() -> int:
             "> US buyer, recycler and compounder of high-performance polymers and technical fibers: PEEK, PEKK, PEI, PAI, polyimide, PBI, "
             "sulfones, PPS, LCP, fluoropolymers, carbon fiber, para-aramid, PBO and preox. Part of the GCMG group.", "",
             f"Contact: {site['email']} · photo inquiries: {site['base_url']}/contact/", ""]
-    for title, prefix in (("Polymers", "/polymers/"), ("Fibers", "/fibers/"), ("Products", "/products/"), ("Guides", "/library/")):
+    for title, prefix in (("Polymers", "/polymers/"), ("Fibers", "/fibers/"), ("Products", "/products/"),
+                          ("Applications: material supplied and scrap bought", "/applications/"), ("Guides", "/library/")):
         llms.append(f"## {title}")
         llms += [f"- [{p.get('title')}]({site['base_url']}{p.url}): {p.get('description', '')}" for p in children(prefix)] + [""]
     (DIST / "llms.txt").write_text("\n".join(llms), encoding="utf-8")

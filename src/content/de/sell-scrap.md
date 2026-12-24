@@ -102,7 +102,7 @@ buy_table:
     forms: Garn, Gewebe, Schutzpakete, Filz- und Vliesreste
     notes: Beschichtung und Alter angeben
     lot: Auf Anfrage
-  note: 'Technische Kunststoffe wie POM, PC und PMMA laufen über unseren [Handel](/trading/). Polymerhersteller mit regelmäßigen Nebenprodukten: siehe [Abnahme von Nebenprodukten](/by-products/).'
+  note: "Technische Kunststoffe wie POM, PC und PMMA laufen über unseren [Handel](/trading/). Polymerhersteller mit regelmäßigen Nebenprodukten: siehe [Abnahme von Nebenprodukten](/by-products/). Sie wissen nicht, wie Ihr Material heißt? Suchen Sie Ihr Produkt unter [Anwendungen](/applications/)."
 prepare:
   eyebrow: Besserer Preis
   title: Fünf Gewohnheiten, die den Wert erhöhen

@@ -37,6 +37,11 @@ fibers:
     - {title: "Para-aramid · Kevlar®", url: /fibers/para-aramid-kevlar/, photo: aramid-oversized, text: "Short-cut, pulp, yarn and nonwovens from bobbins, offcuts and vests."}
     - {title: "PBO · Zylon®", url: /fibers/pbo-zylon/, fig: {v: 650 °C, k: decomposition temperature}, text: "One of the strongest organic fibers. Reused where heat matters more than strength."}
     - {title: Preox · oxidized PAN, url: /fibers/preox-opan/, fig: {v: LOI > 45, k: oxygen index}, text: "Does not melt, drip or burn in air. For blankets, felts and yarns."}
+applications:
+  eyebrow: "Applications"
+  title: "What is it for?"
+  intro: "Our material goes into these products, and making them leaves scrap that we buy. Open yours to see both sides."
+  card: {title: "Two sides of the same part", text: "You need material for one of these products, or you have leftovers from making it? Either way, one message is enough."}
 lines:
   eyebrow: What we do
   title: One chain from collection to finished product

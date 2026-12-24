@@ -1,0 +1,32 @@
+{# One application, two visitors: whoever makes or uses the product (buys material) and whoever has leftovers from it (sells scrap). #}
+{% extends 'base.html' %}
+{% block schema %}{% if page.get('faq') %}{{ m.faq_schema(page.get('faq')) }}{% endif %}{% endblock %}
+{% block main %}
+{% include '_pagehead.html' %}
+<section class="hooks" id="deal"><div class="wrap hooks-grid">
+{% for k, topic, h in [('need', 'buy', page.get('make')), ('have', 'sell', page.get('left'))] %}<div class="hook {{ topic }}">
+<p class="label">{{ t.app[k] }}</p><h2 class="h3">{{ h.title }}</h2><p>{{ h.text|md }}</p>
+<p class="mini">{{ t.deal.supply if topic == 'buy' else t.deal.buy }}</p><ul class="ticks">{% for x in h['items'] %}<li>{{ x|md }}</li>{% endfor %}</ul>
+<a class="btn {{ 'btn-primary' if topic == page.get('preset', 'buy') else 'btn-ghost' }}" href="#inquiry" data-topic="{{ topic }}">{% if topic == 'sell' %}{{ m.icon('camera') }}{% endif %}<span>{{ t.app.ask if topic == 'buy' else t.app.offer }}</span></a>
+</div>{% endfor %}
+</div></section>
+<section class="section" id="materials"><div class="wrap">{{ m.head(t.app.fit_label, t.app.fit_title) }}
+<div class="table-wrap" role="region" tabindex="0" aria-label="{{ t.app.fit_title }}"><table class="data stack four"><thead><tr>{% for c in t.app.fit_cols %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead><tbody>
+{% for r in page.get('fit') %}<tr><th scope="row"><a href="{{ link(r[1], lang) }}">{{ r[0] }}</a></th><td data-l="{{ t.app.fit_cols[1] }}">{{ r[2] }}</td><td data-l="{{ t.app.fit_cols[2] }}">{{ r[3] }}</td><td data-l="{{ t.app.fit_cols[3] }}">{{ r[4] }}</td></tr>{% endfor %}
+</tbody></table></div></div></section>
+<section class="section alt" id="leftovers"><div class="wrap">{{ m.head(t.app.waste_label, t.app.waste_title) }}
+<div class="table-wrap" role="region" tabindex="0" aria-label="{{ t.app.waste_title }}"><table class="data stack four"><thead><tr>{% for c in t.app.waste_cols %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead><tbody>
+{% for r in page.get('waste') %}<tr><th scope="row">{{ r[0] }}</th><td data-l="{{ t.app.waste_cols[1] }}">{{ r[1] }}</td><td data-l="{{ t.app.waste_cols[2] }}">{{ r[2] }}</td><td data-l="{{ t.app.waste_cols[3] }}">{{ r[3] }}</td></tr>{% endfor %}
+</tbody></table></div><p class="fine">{{ t.app.lots|md }}</p></div></section>
+<section class="section"><div class="wrap body-grid">
+<div class="prose">{{ page.body_html }}</div>
+<aside class="side">
+{% if page.get('photo') and page.get('plate') %}{{ m.photo(page.get('photo'), sizes='320px') }}{% endif %}
+{% if page.toc|length > 2 %}<nav class="box toc" aria-label="{{ t.on_page }}"><p class="mini">{{ t.on_page }}</p><ul>{% for id, n in page.toc %}<li><a href="#{{ id }}">{{ n|safe }}</a></li>{% endfor %}</ul></nav>{% endif %}
+{% for g in applications(lang) if g.id == page.get('group') %}<nav class="box toc" aria-label="{{ g.title }}"><p class="mini">{{ g.title }}</p><ul>{% for r in g.rows if r.key != page.key %}<li><a href="{{ link(r.key, lang) }}">{{ r.name }}</a></li>{% endfor %}<li><a class="more" href="{{ link('/applications/', lang) }}">{{ t.app.all }}</a></li></ul></nav>{% endfor %}
+</aside>
+</div></section>
+{% if page.get('faq') %}<section class="section alt"><div class="wrap narrow">{{ m.head('FAQ', page.get('faq_title') or t.faq_title) }}{{ m.faq_list(page.get('faq')) }}</div></section>{% endif %}
+{{ m.contact_block(t, lang, page, preset=page.get('preset', 'buy'), title=t.app.contact_title, text=t.app.contact_text) }}
+{% include '_related.html' %}
+{% endblock %}

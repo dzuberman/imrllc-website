@@ -19,5 +19,5 @@ cards:
   - {title: Preox · oxidized PAN, url: /fibers/preox-opan/, fig: {v: LOI > 45, k: does not burn in air}, text: "The halfway stage between acrylic and carbon fiber. For fire blankets, welding protection and felts.", tags: [LOI 45–50, Staple, Felt]}
   - {title: Hybrid bundles, url: /fibers/carbon-fiber/, photo: hybrid-bundles, text: "Carbon and para-aramid held in one bundle: stiffness from one, toughness and wear from the other.", tags: [CF + aramid, 6 mm shown]}
   - {title: Other technical fibers, url: /fibers/specialty-fibers/, fig: {v: "7", k: "more fiber types, from PBI to basalt"}, text: "PBI, meta-aramid, phenolic, P84, LCP fiber, UHMWPE, basalt and glass.", tags: [PBI, Nomex®, Kynol™, P84®]}
-related: [/library/carbon-fiber-sizing-oversizing-chopping/, /products/fire-blankets-nonwovens/, /compounding/]
+related: [/applications/, /library/carbon-fiber-sizing-oversizing-chopping/, /products/fire-blankets-nonwovens/]
 ---
